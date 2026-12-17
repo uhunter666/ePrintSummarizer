@@ -18,6 +18,7 @@ HTML_TEMPLATE = """\
 <html>
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body {{
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -42,8 +43,12 @@ h2 {{
 h3 {{
     color: #34495e;
     margin-top: 20px;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 28px;
 }}
 blockquote {{
+    content-visibility: auto;
+    contain-intrinsic-size: auto 140px;
     border-left: 4px solid #3498db;
     margin: 10px 0;
     padding: 8px 16px;
