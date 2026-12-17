@@ -1,6 +1,7 @@
 """Markdown to HTML conversion and email sending."""
 
 import logging
+import re
 import smtplib
 import ssl
 from email.mime.multipart import MIMEMultipart
@@ -15,13 +16,14 @@ logger = logging.getLogger(__name__)
 # HTML email template with inline CSS for email client compatibility
 HTML_TEMPLATE = """\
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body {{
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+        "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
     line-height: 1.6;
     color: #333;
     max-width: 800px;
@@ -43,12 +45,20 @@ h2 {{
 h3 {{
     color: #34495e;
     margin-top: 20px;
+}}
+/* Lazy-render whole paper entries (h3 + ul + blockquote + hr) rather than
+   tiny pieces; the size estimate is the measured average entry height so the
+   scrollbar barely moves when an entry is rendered for the first time. */
+.paper {{
     content-visibility: auto;
-    contain-intrinsic-size: auto 28px;
+    contain-intrinsic-size: auto 530px;
+}}
+@media (max-width: 600px) {{
+    .paper {{
+        contain-intrinsic-size: auto 730px;
+    }}
 }}
 blockquote {{
-    content-visibility: auto;
-    contain-intrinsic-size: auto 140px;
     border-left: 4px solid #3498db;
     margin: 10px 0;
     padding: 8px 16px;
@@ -75,6 +85,9 @@ ul {{
 }}
 li {{
     margin: 4px 0;
+}}
+li > p {{
+    margin: 0;
 }}
 em {{
     color: #7f8c8d;
@@ -118,6 +131,15 @@ def convert_md_to_html(md_content: str) -> str:
     html_body = html_body.replace(
         "[推荐]",
         '<span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span>',
+    )
+
+    # Wrap each paper (from its <h3> to the closing <hr />) in a section so
+    # content-visibility can skip whole entries while scrolling
+    html_body = re.sub(
+        r"(<h3>.*?<hr />)",
+        r'<section class="paper">\1</section>',
+        html_body,
+        flags=re.S,
     )
 
     return HTML_TEMPLATE.format(content=html_body)
