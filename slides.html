@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 编程实战：从需求到产品</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css">
+<style>
+  .reveal { font-family: "Source Han Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+  .reveal h1 { font-size: 2.0em; }
+  .reveal h2 { font-size: 1.5em; color: #58a6ff; }
+  .reveal h3 { font-size: 1.2em; color: #79c0ff; }
+  .reveal li { margin-bottom: 0.4em; font-size: 0.85em; }
+  .reveal code { color: #ff7b72; background: #161b22; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; }
+  .reveal pre code { font-size: 0.65em; line-height: 1.4; }
+  .reveal .small { font-size: 0.7em; color: #8b949e; }
+  .reveal .highlight { color: #ffa657; font-weight: bold; }
+  .reveal .green { color: #3fb950; }
+  .reveal .blue { color: #58a6ff; }
+  .reveal .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: center; margin-top: 30px; }
+  .reveal .stat-box { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 20px; }
+  .reveal .stat-num { font-size: 2em; font-weight: bold; color: #58a6ff; }
+  .reveal .stat-label { font-size: 0.75em; color: #8b949e; margin-top: 5px; }
+  .reveal .flow-box { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 12px 20px; margin: 8px 0; display: inline-block; }
+  .reveal .flow-arrow { font-size: 1.5em; color: #3fb950; margin: 0 5px; }
+  .reveal .chat { text-align: left; max-width: 700px; margin: 0 auto; }
+  .reveal .chat-human { background: #1a3a2a; border-left: 4px solid #3fb950; padding: 10px 16px; margin: 12px 0; border-radius: 0 8px 8px 0; font-size: 0.8em; }
+  .reveal .chat-ai { background: #1a2a3a; border-left: 4px solid #58a6ff; padding: 10px 16px; margin: 12px 0; border-radius: 0 8px 8px 0; font-size: 0.8em; }
+  .reveal .chat-label { font-weight: bold; margin-bottom: 4px; }
+  .reveal .chat-label.human { color: #3fb950; }
+  .reveal .chat-label.ai { color: #58a6ff; }
+  .reveal .timeline { text-align: left; max-width: 650px; margin: 0 auto; }
+  .reveal .timeline-item { border-left: 3px solid #30363d; padding: 8px 0 8px 20px; margin: 0; font-size: 0.75em; position: relative; }
+  .reveal .timeline-item::before { content: ""; position: absolute; left: -7px; top: 14px; width: 11px; height: 11px; background: #58a6ff; border-radius: 50%; }
+  .reveal .timeline-date { color: #58a6ff; font-weight: bold; }
+  .reveal table { margin: 0 auto; font-size: 0.7em; }
+  .reveal table th { color: #58a6ff; border-bottom: 2px solid #30363d; }
+  .reveal table td, .reveal table th { padding: 8px 16px; }
+</style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+
+<!-- ==================== Slide 1: Title ==================== -->
+<section>
+  <h1>AI 编程实战</h1>
+  <h3>从一句话需求到自动运行的产品</h3>
+  <br>
+  <p class="small">以 ePrint 密码学论文自动摘要工具为例</p>
+  <p class="small">人类提需求 × Claude Code 写代码</p>
+</section>
+
+<!-- ==================== Slide 2: Problem ==================== -->
+<section>
+  <h2>痛点：每天那么多论文，谁看得过来？</h2>
+  <br>
+  <ul>
+    <li>IACR ePrint Archive 每天发布 <span class="highlight">10~30 篇</span>密码学论文</li>
+    <li>纯英文，摘要晦涩，筛选费时</li>
+    <li>想要：<span class="green">自动抓取 → 中文摘要 → 关键词推荐</span></li>
+  </ul>
+  <br><br>
+  <p>💡 能不能让 AI 帮我写一个工具来解决这个问题？</p>
+</section>
+
+<!-- ==================== Slide 3: What is AI Programming ==================== -->
+<section>
+  <h2>什么是 AI 编程？</h2>
+  <br>
+  <div style="display:flex; justify-content:center; align-items:center; gap:20px; flex-wrap:wrap;">
+    <div class="flow-box">🧑 人类<br><span class="small">提需求、做决策、验收</span></div>
+    <span class="flow-arrow">⇄</span>
+    <div class="flow-box">🤖 AI<br><span class="small">理解需求、写代码、调试</span></div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box">✅ 产品<br><span class="small">可运行的完整项目</span></div>
+  </div>
+  <br>
+  <ul>
+    <li><span class="highlight">不需要你会写代码</span>，但需要你能清楚描述想要什么</li>
+    <li>AI 不只是补全几行代码——它能完成<span class="green">架构设计、功能开发、Bug 修复、部署</span>的全流程</li>
+    <li>你的角色：<span class="blue">产品经理 + 验收测试员</span></li>
+  </ul>
+</section>
+
+<!-- ==================== Slide 4: Tool ==================== -->
+<section>
+  <h2>工具：Claude Code</h2>
+  <br>
+  <ul>
+    <li>Anthropic 官方的 <span class="highlight">命令行 AI 编程助手</span></li>
+    <li>能读写文件、运行命令、搜索代码、操作 Git</li>
+    <li>像结对编程——你说需求，它动手实现</li>
+    <li>通过<span class="green">自然语言对话</span>驱动整个开发过程</li>
+  </ul>
+  <br><br>
+  <pre><code>$ claude
+> 帮我写一个自动抓取 ePrint 论文并生成中文摘要的工具</code></pre>
+</section>
+
+<!-- ==================== Slide 5: Timeline ==================== -->
+<section>
+  <h2>项目开发时间线</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-date">2月28日</span> — 初始版本：一句话需求 → 完整项目骨架<br>
+      <span class="small">RSS抓取、LLM摘要、关键词匹配、Markdown报告、Streamlit界面</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">3月5日</span> — 修复 Bug："Streamlit界面模型名不对" → 定位+修复
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">3月8日~</span> — 每日自动运行，持续产出报告
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">3月22日</span> — 三个需求同时提出：<br>
+      <span class="small">① 新论文置顶 ② 开机自动运行+推送 ③ 修复GitHub Pages构建</span>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-date">3月24日</span> — 项目稳定运行，累计处理数百篇论文
+    </div>
+  </div>
+</section>
+
+<!-- ==================== Slide 6: Conversation Demo 1 ==================== -->
+<section>
+  <h2>真实对话：初始需求</h2>
+  <div class="chat">
+    <div class="chat-human">
+      <div class="chat-label human">👤 人类</div>
+      帮我写一个工具，自动抓取 IACR ePrint 的新论文，用本地大模型生成中文摘要，按关键词推荐感兴趣的论文
+    </div>
+    <div class="chat-ai">
+      <div class="chat-label ai">🤖 Claude</div>
+      好的，我来设计项目结构...<br>
+      <span class="small">→ 创建了 9 个源文件、配置文件、Streamlit 界面<br>
+      → 总计约 1900 行代码，一次对话完成</span>
+    </div>
+  </div>
+  <br>
+  <p class="small">一句话 → 完整可运行项目，包含 RSS解析、网页爬取、LLM调用、报告生成、Web界面</p>
+</section>
+
+<!-- ==================== Slide 7: Conversation Demo 2 ==================== -->
+<section>
+  <h2>真实对话：迭代改进</h2>
+  <div class="chat">
+    <div class="chat-human">
+      <div class="chat-label human">👤 人类</div>
+      新论文放页面上面，旧的在下面，看新论文不用往下拉很长
+    </div>
+    <div class="chat-ai">
+      <div class="chat-label ai">🤖 Claude</div>
+      <span class="small">改好了。新抓取的论文会插入到报告头部，最新的在最上面。</span>
+    </div>
+  </div>
+  <div class="chat">
+    <div class="chat-human">
+      <div class="chat-label human">👤 人类</div>
+      推送到GitHub收到报错邮件，Pages build failed
+    </div>
+    <div class="chat-ai">
+      <div class="chat-label ai">🤖 Claude</div>
+      <span class="small">这是 GitHub Pages 默认用 Jekyll 处理导致的，添加 .nojekyll 文件就能修复。</span>
+    </div>
+  </div>
+  <br>
+  <p class="small">用日常语言描述问题 → AI 理解意图 → 精准修改代码</p>
+</section>
+
+<!-- ==================== Slide 8: Architecture ==================== -->
+<section>
+  <h2>AI 生成的项目架构</h2>
+  <br>
+  <div style="font-size:0.7em; text-align:left; max-width:600px; margin:0 auto; font-family:monospace; line-height:1.8;">
+    ePrintSummary/<br>
+    ├── <span class="blue">cli.py</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← 命令行入口<br>
+    ├── <span class="blue">app.py</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← Streamlit Web 界面<br>
+    ├── <span class="blue">scheduler.py</span> &nbsp;&nbsp;&nbsp;← 定时调度器<br>
+    ├── <span class="blue">autorun.sh</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← 开机自动运行<br>
+    ├── config.yaml &nbsp;&nbsp;&nbsp;&nbsp;← 配置文件<br>
+    └── src/eprint_summary/<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;├── <span class="green">fetcher.py</span> &nbsp;&nbsp;&nbsp;← RSS + 网页爬取<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;├── <span class="green">summarizer.py</span> ← LLM 中文摘要<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;├── <span class="green">keyword_matcher</span> ← 关键词推荐<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;├── <span class="green">report.py</span> &nbsp;&nbsp;&nbsp;&nbsp;← Markdown/HTML 报告<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;├── <span class="green">emailer.py</span> &nbsp;&nbsp;&nbsp;← 邮件推送<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;└── <span class="green">models.py</span> &nbsp;&nbsp;&nbsp;&nbsp;← 数据模型<br>
+  </div>
+  <br>
+  <p class="small">~1900 行代码 · 9 个模块 · 人类写了 0 行</p>
+</section>
+
+<!-- ==================== Slide 9: Stats ==================== -->
+<section>
+  <h2>项目成果</h2>
+  <div class="stat-grid">
+    <div class="stat-box">
+      <div class="stat-num">1936</div>
+      <div class="stat-label">总代码行数</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">0</div>
+      <div class="stat-label">人类手写代码行数</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">~25天</div>
+      <div class="stat-label">稳定自动运行</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">数百篇</div>
+      <div class="stat-label">已处理论文</div>
+    </div>
+  </div>
+  <br>
+  <p class="small">从第一句需求到持续运行的产品，全程自然语言驱动</p>
+</section>
+
+<!-- ==================== Slide 10: How to work with AI ==================== -->
+<section>
+  <h2>与 AI 编程协作的技巧</h2>
+  <br>
+  <table>
+    <tr><th>✅ 有效的做法</th><th>❌ 低效的做法</th></tr>
+    <tr><td>描述<b>目标和场景</b></td><td>直接说"写个函数"</td></tr>
+    <tr><td>发现 Bug 时<b>描述现象</b></td><td>自己猜测原因再提问</td></tr>
+    <tr><td>逐步迭代，<b>小步快跑</b></td><td>一次提出 20 个需求</td></tr>
+    <tr><td>提供<b>真实的错误信息</b></td><td>只说"它不工作了"</td></tr>
+    <tr><td>信任 AI 但<b>验证结果</b></td><td>盲目接受所有输出</td></tr>
+  </table>
+  <br>
+  <p class="small">核心原则：<span class="highlight">说清楚"要什么"</span>，让 AI 去想"怎么做"</p>
+</section>
+
+<!-- ==================== Slide 11: Pipeline ==================== -->
+<section>
+  <h2>人类 vs AI 的分工</h2>
+  <br>
+  <table>
+    <tr><th>人类做了什么</th><th>AI 做了什么</th></tr>
+    <tr><td>提出"抓论文做摘要"的想法</td><td>设计整体架构和模块划分</td></tr>
+    <tr><td>选定本地 Ollama + Qwen 模型</td><td>集成 LiteLLM 支持多种后端</td></tr>
+    <tr><td>"新论文放上面"</td><td>修改报告生成逻辑</td></tr>
+    <tr><td>转发报错邮件截图</td><td>诊断 Pages 构建问题并修复</td></tr>
+    <tr><td>"写个开机自动运行脚本"</td><td>写脚本 + 配置 systemd 服务</td></tr>
+    <tr><td>总计花费：几分钟对话</td><td>总计产出：1936 行代码</td></tr>
+  </table>
+</section>
+
+<!-- ==================== Slide 12: Takeaway ==================== -->
+<section>
+  <h2>关键启示</h2>
+  <br>
+  <ol>
+    <li><span class="highlight">AI 编程降低了创造的门槛</span><br>
+      <span class="small">不会写代码的人也能把想法变成可运行的工具</span></li>
+    <br>
+    <li><span class="highlight">人类的价值在于提出好问题</span><br>
+      <span class="small">知道"要解决什么问题"比"怎么写代码"更重要</span></li>
+    <br>
+    <li><span class="highlight">AI 编程是协作，不是替代</span><br>
+      <span class="small">人类把控方向和质量，AI 负责实现和细节</span></li>
+    <br>
+    <li><span class="highlight">领域知识 + AI = 超级个体</span><br>
+      <span class="small">懂密码学的研究者 + AI 编程 → 定制化研究工具</span></li>
+  </ol>
+</section>
+
+<!-- ==================== Slide 13: End ==================== -->
+<section>
+  <h1>谢谢！</h1>
+  <br>
+  <p>🔗 github.com/uhunter666/ePrintSummarizer</p>
+  <br>
+  <p class="small">这个幻灯片本身也是 AI 生成的 😄</p>
+</section>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+Reveal.initialize({
+  hash: true,
+  slideNumber: true,
+  transition: 'slide',
+  center: true,
+});
+</script>
+</body>
+</html>

@@ -152,19 +152,82 @@ def append_to_report(
 def generate_html_report(md_path: Path) -> Path:
     """Convert a Markdown report file to HTML and save alongside it.
 
-    Args:
-        md_path: Path to the .md report file.
-
-    Returns:
-        Path to the generated .html file.
+    Also writes one HTML file per month (YYYY-MM.html) plus an index.html,
+    because a single yearly page grows to several MB and freezes browsers.
     """
     from .emailer import convert_md_to_html
 
     md_content = md_path.read_text(encoding="utf-8")
     html_content = convert_md_to_html(md_content)
-
     html_path = md_path.with_suffix(".html")
     html_path.write_text(html_content, encoding="utf-8")
 
+    try:
+        _write_monthly_pages(md_path, md_content)
+    except Exception as exc:
+        logger.warning("monthly split failed: %s", exc)
+
     logger.info("HTML report generated: %s", html_path)
     return html_path
+
+
+def _write_monthly_pages(md_path: Path, md_content: str) -> None:
+    import re
+    from .emailer import convert_md_to_html
+
+    parts = re.split(r"(?=^## 更新: )", md_content, flags=re.M)
+    header, batches = parts[0], parts[1:]
+    m_year = re.search(r"eprint_(\d{4})", md_path.name)
+    year = m_year.group(1) if m_year else ""
+
+    by_month = {}
+    counts = {}
+    for b in batches:
+        m = re.match(r"## 更新: (\d{4}-\d{2})", b)
+        if not m:
+            continue
+        key = m.group(1)
+        by_month.setdefault(key, []).append(b)
+        n = re.search(r"新增 (\d+) 篇", b)
+        counts[key] = counts.get(key, 0) + (int(n.group(1)) if n else 0)
+
+    out_dir = md_path.parent
+    for key, blocks in by_month.items():
+        (out_dir / f"{key}.html").write_text(
+            convert_md_to_html(header + "".join(blocks)), encoding="utf-8"
+        )
+
+    rows = []
+    for key in sorted(by_month, reverse=True):
+        y, mo = key.split("-")
+        rows.append(
+            f'<li><a href="{key}.html">{y} 年 {int(mo)} 月</a> '
+            f'<span class="meta">{counts.get(key, 0)} 篇</span></li>'
+        )
+    latest = re.search(r"## 更新: ([0-9\- :]+)", md_content)
+    latest_txt = latest.group(1) if latest else ""
+    index = """<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IACR ePrint 论文摘要 __YEAR__</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.7; color: #333; max-width: 720px; margin: 0 auto; padding: 28px 20px; background: #f9f9f9; }
+h1 { color: #1a5276; border-bottom: 2px solid #1a5276; padding-bottom: 8px; }
+ul { list-style: none; padding: 0; }
+li { background: #fff; border: 1px solid #e3e8ee; border-radius: 6px; padding: 10px 14px; margin-bottom: 8px; }
+a { color: #1a5276; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+.meta { color: #888; font-size: 0.9em; margin-left: 8px; }
+.note { color: #666; font-size: 0.9em; }
+</style></head><body>
+<h1>IACR ePrint 论文摘要 · __YEAR__</h1>
+<p class="note">按月分页，打开更快。最近更新：__LATEST__。</p>
+<ul>
+__ROWS__
+</ul>
+<p class="note"><a href="eprint___YEAR__.html">完整版（单页，较慢）</a></p>
+</body></html>
+""".replace("__YEAR__", year).replace("__LATEST__", latest_txt).replace("__ROWS__", chr(10).join(rows))
+    (out_dir / "index.html").write_text(index, encoding="utf-8")
+    logger.info("monthly pages written: %d months", len(by_month))
