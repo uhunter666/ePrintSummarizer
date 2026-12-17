@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+        "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+h1 {
+    color: #1a5276;
+    border-bottom: 2px solid #1a5276;
+    padding-bottom: 8px;
+}
+h2 {
+    color: #2c3e50;
+    margin-top: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6px;
+}
+h3 {
+    color: #34495e;
+    margin-top: 20px;
+}
+/* Lazy-render whole paper entries (h3 + ul + blockquote + hr) rather than
+   tiny pieces; the size estimate is the measured average entry height so the
+   scrollbar barely moves when an entry is rendered for the first time. */
+.paper {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 530px;
+}
+@media (max-width: 600px) {
+    .paper {
+        contain-intrinsic-size: auto 730px;
+    }
+}
+blockquote {
+    border-left: 4px solid #3498db;
+    margin: 10px 0;
+    padding: 8px 16px;
+    background-color: #eaf2f8;
+    border-radius: 0 4px 4px 0;
+}
+blockquote strong {
+    color: #2c3e50;
+}
+a {
+    color: #2980b9;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+ul {
+    padding-left: 20px;
+}
+li {
+    margin: 4px 0;
+}
+li > p {
+    margin: 0;
+}
+em {
+    color: #7f8c8d;
+}
+code {
+    background-color: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+.recommended {
+    background-color: #fef9e7;
+    border-left: 4px solid #f39c12;
+    padding: 4px 12px;
+    margin: 4px 0;
+}
+</style>
+</head>
+<body>
+<h1>IACR ePrint 论文摘要 - 2026</h1>
+<blockquote>
+<p>密码学论文自动摘要，来源：<a href="https://eprint.iacr.org/2026/">IACR ePrint Archive</a><br />
+由 <a href="https://github.com/lym/ePrintSummary">ePrint Summary Tool</a> 生成</p>
+</blockquote>
+<hr />
+<h2>2026-12（第 6 / 6 页）</h2>
+<p class="nav"><a href="2026-12-5.html">← 上一页</a><a href="index.html">目录</a></p>
+<section class="paper"><h3>[2026/3096] Cryptanalysis of Higher-Dimensional Module Actions via Twisting and Genus Theory</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Jonathan Komada Eriksen, Riccardo Invernizzi, Alessandro Sferlazza, Parsa Tasbihgou, Frederik Vercauteren</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3096">论文</a> | <a href="https://eprint.iacr.org/2026/3096.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> Imaginary quadratic field 类群作用于椭圆曲线的结构已被推广至高维模块作用，其中 Robert 构造的秩 r 厄米特模块及 Shimura 类群作用分别试图规避 Kuperberg 算法或扩大群规模。</p>
+<p><strong>主要贡献:</strong> 本文利用 Galois 扭变（Galois twists）与 genus theory 对这两种高维模块作用进行了密码分析，揭示了其在量子亚指数时间下恢复秘密模块 Steinitz 类的可行性及 Shimura 构造的安全性局限。</p>
+<p><strong>达到效果:</strong> 对于秩 2 模块，通过复共轭扭变可在量子亚指数时间内利用 Kuperberg 算法获取部分信息并作为 DDH 区分器；对于 $C_2 \times C_2$ Galois 群的 Shimura 作用，扭变将问题降维至两个二次子域，使其安全性仅取决于较大类群而非乘积，从而否定了该构造的优势。</p>
+<p><strong>技术梗概:</strong> 研究核心结合了 Galois 扭变技术以改变模块结构及 genus theory 分析类群大小关系，进而评估高维模块作用在量子计算环境下的安全边界。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3097] Isogeny Transports of the Boneh-Franklin Map: Fibre Distributions and Explicit Inversion</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Daniil Sizikov, David Kumallagov</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3097">论文</a> | <a href="https://eprint.iacr.org/2026/3097.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 在椭圆曲线密码学中，Boneh-Franklin 映射的等置（isogeny）传输后的输出分布特性对于评估系统安全性至关重要，特别是当输入为独立均匀分布时，其总变差距离与均匀分布的偏差需被精确量化。</p>
+<p><strong>主要贡献:</strong> 本文证明了针对 $E_b:y^2=x^3+b$ 曲线（满足 $b\ eq0, q\equiv2\pmod3, p&gt;3$）的等置传输后，输出总和的总变差距离达到理论最优值 $(|J|-1)/(|J|q^s)$，并计算了奇数次素数阶等置的有理核。</p>
+<p><strong>达到效果:</strong> 研究揭示了三次映射中仅有一个核在理性点上构成双射，其输出纵坐标在非平方 $b$ 或 $p=5$ 时置换 $\mathbb F_q$，否则遗漏特定数量的值，同时确定了完整的纤维谱并给出了两种三次编码的显式逆运算。</p>
+<p><strong>技术梗概:</strong> 作者结合了代数几何中的光滑射影模型分析、有限域上的有理点计数以及等置核的明确构造技术，以推导输出分布公式并实现高效的解码算法。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3098] Separating the Discrete Logarithm and Computational Diffie–Hellman Assumptions</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Claudio Orlandi</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3098">论文</a> | <a href="https://eprint.iacr.org/2026/3098.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 早期研究已证明在特定条件下离散对数（DL）与计算Diffie-Hellman（CDH）假设等价，但学界尚未找到显式的循环群构造能分离这两个假设。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种基于素数阶循环群的简单构造方法，生成了一个阶为 $p^2$ 的新循环群，在该群中 CDH 问题变得容易，而 DL 问题的难度与原群保持一致。</p>
+<p><strong>达到效果:</strong> 该构造成功实现了两个假设的分离：在保持离散对数假设成立的前提下，使计算 Diffie-Hellman 假设不再成立。</p>
+<p><strong>技术梗概:</strong> 通过从任意素数阶循环群构建更高阶循环群的技术手段，利用群结构特性调整 CDH 问题的可解性而不影响 DL 问题的计算复杂度。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3101] MegaBight: GPV Signatures from Binary Codes</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Kévin Carrier, Sana Challi, Thomas Debris-Alazard</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3101">论文</a> | <a href="https://eprint.iacr.org/2026/3101.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 基于二进制码的全域哈希（FDH）签名方案 SURF 因受限于二元域的 Hull 攻击而失效，虽随后转向三元域的 Wave 方案规避了该问题，但牺牲了参数效率。</p>
+<p><strong>主要贡献:</strong> 本文提出了 MegaBight 新家族方案，通过构建由三个二进制码生成的广义 $(U,U+V,U+V+W)$ 码结构，在回归二元域的同时有效抵御 Hull 攻击，并设计了带拒绝采样的解码算法以证明 GPV 框架所需的平均原像采样性质。</p>
+<p><strong>达到效果:</strong> 该方案实现了约 128 位安全强度，签名长度为 676 字节，公钥大小为 7.35 MB，且具备极快的验证速度。</p>
+<p><strong>技术梗概:</strong> 核心技术包括利用多个二进制码构建广义线性码、结合拒绝采样技术证明平均原像采样属性，并将安全性归约至多目标随机二元码解码问题的困难性及公开码与随机码的不可区分性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3102] Low-Data-Complexity Linked Fault Analysis of BAKSHEESH with RARS-Based RISC-V Instruction-Set Validation</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Milkuri Raja Reddy, Dharavath Vikas, Bodhisatwa Mazumdar</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3102">论文</a> | <a href="https://eprint.iacr.org/2026/3102.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> BAKSHEESH 是一种轻量级分组密码，虽通过替换 S-box 降低了侧信道掩码成本，但未宣称对差分故障分析（DFA）具有抗性。</p>
+<p><strong>主要贡献:</strong> 本文针对 BAKSHEESH 提出了基于指令跳过故障模型的链接故障分析（LFA），具体实施了链接差分故障分析（LDFA）和链接无效故障分析（LIFA）。</p>
+<p><strong>达到效果:</strong> 实验表明，利用其线性扩散层和全轮密钥异或特性，仅需 31 个单故障密文即可将密钥搜索空间缩减至 $2^4$ 候选者，在 25 次独立随机密钥试验中成功率达 100%。</p>
+<p><strong>技术梗概:</strong> 研究采用了链接故障分析技术，结合等效子密钥剥离论证（equivalent-subkey peeling argument）及无效故障变体，揭示了其基于 1 比特旋转的密钥调度方案允许在单轮内完成全轮密钥恢复。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3104] ML-KEM’s Failure Probability is Tiny, Provably</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Damien Stehlé</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3104">论文</a> | <a href="https://eprint.iacr.org/2026/3104.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> ML-KEM (FIPS 203) 标准中声明的解密失败概率基于启发式假设，即将密文压缩错误视为独立均匀分布的舍入误差。</p>
+<p><strong>主要贡献:</strong> 本文在量子随机预言机模型下无需计算假设地证明了 ML-KEM 各参数集的实际失败概率上界，并首次针对导致现有方法退化的罕见加密随机性提出了简洁的处理方案。</p>
+<p><strong>达到效果:</strong> 研究证实 ML-KEM-512/768/1024 的解密失败概率分别不超过 $2^{-138.93}$、$2^{-164.86}$ 和 $2^{-174.96}$，其对应的加密方案 $\delta$-正确性界限与启发式估计值仅相差一位。</p>
+<p><strong>技术梗概:</strong> 该方法沿用了 Qayyum 等人及 Duriez 等人的思路并加以改进，构建了跨参数集一致且数值输入受限的简短证明，所有数值事实均已通过 Lean 4 形式化验证器进行内核级检查。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3105] Towards Asymptotically Optimal Pseudorandom Functions: Linear-Size Circuits with Exponentially Small Bias</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Itai Dinur, Yuval Ishai</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3105">论文</a> | <a href="https://eprint.iacr.org/2026/3105.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 伪随机函数（PRFs）是密码学与计算复杂性理论的核心对象，研究如何在最大化渐近安全性与效率之间取得平衡。</p>
+<p><strong>主要贡献:</strong> 本文构建了密钥长度为 O(n) 的伪随机函数族，实现了线性规模电路与指数级小偏差的同步优化，突破了此前仅支持常数阶独立性的限制。</p>
+<p><strong>达到效果:</strong> 该构造不仅保证了多项式时间内的线性规模布尔电路实现，还确保了真值表分布的非空奇偶性偏差至多为 2^{-2n}，即首输出位距离 n-阶独立分布的距离仅为 2^{-n}。</p>
+<p><strong>技术梗概:</strong> 研究遵循交替模数范式（alternating-moduli paradigm），通过结合 MOD_2、MOD_3 等模运算构建电路，并提供了针对此类候选函数的首个强伪随机性理论证明。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3106] How many quadratic APN functions are there in dimension eight?</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Emanuele Bellini</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3106">论文</a> | <a href="https://eprint.iacr.org/2026/3106.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 尽管已知存在数百万个定义在$\mathbb{F}_2^8$上的二次几乎完美非线性（APN）函数的扩展仿射（EA）等价类，但确切数量仍未确定，且现有采样方法受限于搜索过滤器偏差及各类别规模差异。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种名为“均匀采样器”的新算法，基于变量法构建并支持CPU与GPU实现，确保在采样过程中每个二次APN函数（仿射项除外）被抽取的期望次数与其所在类别的大小成正比。</p>
+<p><strong>达到效果:</strong> 通过执行1.04亿次抽样，研究发现了2,000,780个新的EA不等价类，结合不变量证明与独立抽样模型分析，将总类数估计为5,813,648，并证实已知APN类均非置换的CCZ等价类。</p>
+<p><strong>技术梗概:</strong> 该采样器利用二次APN函数的类不变量进行去重与计数，结合随机生成器xorshift64的偏差分析，确保了采样分布的均匀性及对线性自同构素数阶函数完备性的验证。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3107] Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Jiaqi Zheng, Zirui Chen, Xiaoyang Dong</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3107">论文</a> | <a href="https://eprint.iacr.org/2026/3107.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 针对现代 Transformer 块中双预 RMSNorm、残差连接及多头注意力与偏置 FFN 耦合的复杂架构，传统基于组件级分解的攻击因无法直接应用而失效，且现有有理极点查找方法在低精度算数下表现不稳定。</p>
+<p><strong>主要贡献:</strong> 本文提出了首个针对完整单重双预 RMSNorm 残差 Transformer 块的全流程密码分析提取攻击，该方案通过单一与精度无关的管道同时处理偏置 ReLU 和无偏 SwiGLU FFN，实现了从黑盒输入输出查询中恢复隐藏参数。</p>
+<p><strong>达到效果:</strong> 攻击在 FP64、FP32、FP16 及 BF16 等原生浮点实现上进行了端到端评估，成功解耦并恢复了块内的聚合注意力值映射、耦合前馈网络及所有有效注意力头，无需依赖不稳定的极点查找步骤。</p>
+<p><strong>技术梗概:</strong> 该方法采用四阶段解耦策略：首先从完整块响应中恢复聚合注意力值映射，其次利用单点前向桥提取耦合 FFN，接着通过成对反向输入合成注意力输出以在无极点查找情况下恢复所有有效注意力头，最后联合优化低秩头流形以精炼整个块。</p>
+</blockquote>
+<hr /></section>
+</body>
+</html>

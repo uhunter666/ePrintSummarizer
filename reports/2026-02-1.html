@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+        "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
     line-height: 1.6;
     color: #333;
     max-width: 800px;
@@ -27,12 +28,20 @@ h2 {
 h3 {
     color: #34495e;
     margin-top: 20px;
+}
+/* Lazy-render whole paper entries (h3 + ul + blockquote + hr) rather than
+   tiny pieces; the size estimate is the measured average entry height so the
+   scrollbar barely moves when an entry is rendered for the first time. */
+.paper {
     content-visibility: auto;
-    contain-intrinsic-size: auto 28px;
+    contain-intrinsic-size: auto 530px;
+}
+@media (max-width: 600px) {
+    .paper {
+        contain-intrinsic-size: auto 730px;
+    }
 }
 blockquote {
-    content-visibility: auto;
-    contain-intrinsic-size: auto 140px;
     border-left: 4px solid #3498db;
     margin: 10px 0;
     padding: 8px 16px;
@@ -60,6 +69,9 @@ ul {
 li {
     margin: 4px 0;
 }
+li > p {
+    margin: 0;
+}
 em {
     color: #7f8c8d;
 }
@@ -84,9 +96,9 @@ code {
 由 <a href="https://github.com/lym/ePrintSummary">ePrint Summary Tool</a> 生成</p>
 </blockquote>
 <hr />
-<h2>更新: 2026-02-28 12:30</h2>
-<p><em>新增 41 篇论文 (编号 95--394)</em></p>
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/249] Have Your CKAKE and Eat it, Too: Efficient, Composable KEM-Authenticated Key Exchange</h3>
+<h2>2026-02（第 1 / 1 页）</h2>
+<p class="nav"><a href="index.html">目录</a></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/249] Have Your CKAKE and Eat it, Too: Efficient, Composable KEM-Authenticated Key Exchange</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> post-quantum</p>
@@ -107,8 +119,8 @@ code {
 <p><strong>达到效果:</strong> 通过构造性密码学框架（CC），证明了该协议的可组合性和前向安全性，同时引入了一种通用方法来证明CC中的前向安全性。</p>
 <p><strong>技术梗概:</strong> 该协议采用了模块化设计，并结合了构造性密码学框架进行安全分析，确保了其在理论和实践上的双重优势。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/272] On the Complexity of Interactive Arguments</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/272] On the Complexity of Interactive Arguments</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> lattice</p>
@@ -129,8 +141,8 @@ code {
 <p><strong>达到效果:</strong> 结果表明，存在这样的归约意味着从单向函数到假设G的黑盒归约，超越了G所暗示的内容，简洁证人不可区分性的交互式论证与OWFs之间没有直接蕴含关系。</p>
 <p><strong>技术梗概:</strong> 技术上，通过定义假设依赖的完全黑盒归约(f, R)来分析，并证明其存在性意味着从单向函数到假设G的黑盒归约可能性。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/294] Post-Quantum Adaptor Signatures with Strong Security from Cryptographic Group Actions</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/294] Post-Quantum Adaptor Signatures with Strong Security from Cryptographic Group Actions</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> post-quantum</p>
@@ -151,8 +163,8 @@ code {
 <p><strong>达到效果:</strong> 通过这种构造方法，OR-CAS实现了在保持安全性的同时提高效率的目标，并满足了强安全性的要求。</p>
 <p><strong>技术梗概:</strong> 该技术利用CSI-FiSh作为基础构建块，结合群作用机制来实现适应性签名的高效与安全性。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/318] Distributed Monotone-Policy Encryption for DNFs from Lattices</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/318] Distributed Monotone-Policy Encryption for DNFs from Lattices</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> lattice</p>
@@ -173,8 +185,8 @@ code {
 <p><strong>达到效果:</strong> 该方案实现了透明设置，且密文大小为$\mathsf{poly}(\lambda, \log N)$，其中$N$表示DNF公式中的变量数量。这显著提高了系统的效率和实用性。</p>
 <p><strong>技术梗概:</strong> 通过利用分解的学习错误假设（LWE），本文提出了一个基于随机预言模型的分布式单调策略加密方案，有效解决了信任问题并优化了密文大小。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/366] Careful with the Ring: Enhanced Hybrid Decoding Attacks against Module/Ring-LWE</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/366] Careful with the Ring: Enhanced Hybrid Decoding Attacks against Module/Ring-LWE</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> lattice, homomorphic encryption</p>
@@ -195,8 +207,8 @@ code {
 <p><strong>达到效果:</strong> 实验结果表明，该方法在已知被破坏实例上比现有最佳方法快17至114倍。此外，作者还使用此新混合攻击估计了最新用于全同态加密方案的稀疏Ring-LWE参数集的实际安全性。</p>
 <p><strong>技术梗概:</strong> 通过结合猜测和解码步骤，并利用多项式环结构的特点，该研究提出了一种新的加速攻击技术。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/367] High-Precision Functional Bootstrapping for CKKS from Fourier Extension</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/367] High-Precision Functional Bootstrapping for CKKS from Fourier Extension</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> homomorphic encryption</p>
@@ -217,8 +229,8 @@ code {
 <p><strong>达到效果:</strong> 通过将该自举框架集成到OpenFHE平台，研究实现了密文计算精度提升10-27位，并将平均自举延迟降低了1.1-2倍。</p>
 <p><strong>技术梗概:</strong> 作者采用了一种新的Fourier扩展构造方法，使得扩展后的函数在Fourier近似意义上尽可能平滑，从而提高了整体的计算效率和准确性。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/372] Distributed Monotone-Policy Encryption with Silent Setup from Lattices</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/372] Distributed Monotone-Policy Encryption with Silent Setup from Lattices</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> lattice, post-quantum</p>
@@ -239,8 +251,8 @@ code {
 <p><strong>达到效果:</strong> 该方案支持任意表示为析取范式的单调政策，并提供了后量子时代去中心化访问控制的安全基础。</p>
 <p><strong>技术梗概:</strong> 通过利用格上的先进技术，如环签名和身份基密码系统，实现了一个安全且高效的无声设置过程。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/378] Information-Theoretic Network-Agnostic MPC with Polynomial Communication</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/378] Information-Theoretic Network-Agnostic MPC with Polynomial Communication</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> homomorphic encryption</p>
@@ -261,8 +273,8 @@ code {
 <p><strong>达到效果:</strong> 这些贡献显著降低了MPC中的通信开销，使其在实际应用中更加可行。</p>
 <p><strong>技术梗概:</strong> 通过引入新的信息论方法和改进的计算技术，实现了上述通信效率的提升。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/379] Pairing-based Functional Commitments for Circuits with Shorter Parameters</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/379] Pairing-based Functional Commitments for Circuits with Shorter Parameters</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> lattice</p>
@@ -283,8 +295,8 @@ code {
 <p><strong>达到效果:</strong> 达到的效果：该方案在公共参数大小和证明大小方面取得了显著改进，特别适用于宽度有限但深度可变的电路场景。</p>
 <p><strong>技术梗概:</strong> 技术梗概：核心在于一种针对二次函数的新链式FC方法，承诺基于幂基计算，并介绍了不同承诺基之间的切换技术。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/380] Lattice HD Wallets: Post-Quantum BIP32 Hierarchical Deterministic Wallets from Lattice Assumptions</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/380] Lattice HD Wallets: Post-Quantum BIP32 Hierarchical Deterministic Wallets from Lattice Assumptions</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> lattice, post-quantum</p>
@@ -305,8 +317,8 @@ code {
 <p><strong>达到效果:</strong> 这两种构造均证明了不可链接性和不可伪造性，并且在Rust中实现了。这是首次能够在后量子环境中恢复BIP32完整公共密钥衍生功能的HD钱包构建。</p>
 <p><strong>技术梗概:</strong> 通过修改Raccoon-G方案发布完整的高斯分布公钥，保持线性特性；利用Gaussians的性质确保派生密钥与新生成的密钥统计上接近。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/382] Multi-key Security in the Quantum World: Revisiting Tweakable Even-Mansour and FX</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/382] Multi-key Security in the Quantum World: Revisiting Tweakable Even-Mansour and FX</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> post-quantum</p>
@@ -327,8 +339,8 @@ code {
 <p><strong>达到效果:</strong> 对于TEM，在Q1MK模型下，破解需要至少$\Omega(2^{\kappa/3})$的经典与量子查询；对于FX，在Q1MK模型下使用$(\kappa + n)$位密钥时，破解需要至少$\Omega(2^{(\kappa + n - u)/3})$的经典与量子查询。</p>
 <p><strong>技术梗概:</strong> 安全证明基于Alagic等人在EUROCRYPT 2022中引入的混合论证技术，并对FX构造的安全性进行了重新分析和加强。</p>
 </blockquote>
-<hr />
-<h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/390] Succinct Arguments for BatchQMA and Friends under 6 Rounds</h3>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/390] Succinct Arguments for BatchQMA and Friends under 6 Rounds</h3>
 <ul>
 <li>
 <p><strong>匹配关键字:</strong> post-quantum</p>
@@ -349,8 +361,8 @@ code {
 <p><strong>达到效果:</strong> 结果表明，这些新系统在某些假设下实现了最优通信复杂度，且不依赖于批量大小或电路规模。</p>
 <p><strong>技术梗概:</strong> 技术上，主要创新在于提出了一种新的证明诚实性方法，无需重放作弊证明者，并引入了量子计算论证系统的直线部分可提取性概念。</p>
 </blockquote>
-<hr />
-<h3>[2026/95] Tropical cryptography IV: Digital signatures and secret sharing with arbitrary access structure</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/95] Tropical cryptography IV: Digital signatures and secret sharing with arbitrary access structure</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Dima Grigoriev, Chris Monico, Vladimir Shpilrain</p>
@@ -368,8 +380,8 @@ code {
 <p><strong>达到效果:</strong> 该研究成功地将复杂计算问题应用于实际的安全协议中，并验证了其在效率和安全性上的优势。</p>
 <p><strong>技术梗概:</strong> 通过定义特定的热带矩阵乘法运算及其分解难题，作者设计了一套基于此难题的加密机制。</p>
 </blockquote>
-<hr />
-<h3>[2026/151] Non-Complete Set Coverings for Higher Order Threshold Implementations</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/151] Non-Complete Set Coverings for Higher Order Threshold Implementations</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Oriol Farràs, Óscar Fidalgo, Carlos Andres Lara-Nino</p>
@@ -387,8 +399,8 @@ code {
 <p><strong>达到效果:</strong> 研究提出了适用于$t=3,d=2$的最优NCSC，并且对于$t=3,d=3$和$t=4,d=2$的情况也提供了接近下界大小的NCSCs。</p>
 <p><strong>技术梗概:</strong> 通过引入新的组合性质并开发用于搜索小基数NCSC的新算法，实现了上述贡献。</p>
 </blockquote>
-<hr />
-<h3>[2026/260] Investigating the Wedge Map on SNOVA</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/260] Investigating the Wedge Map on SNOVA</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Po-En Tseng, Lih-Chung Wang, Peigen Li, Yen-Liang Kuan</p>
@@ -406,8 +418,8 @@ code {
 <p><strong>达到效果:</strong> 这项代数分析为SNOVA的空间几何提供了严格的理解，验证了特定参数集的安全性，并为进一步确保结构安全性提供依据。</p>
 <p><strong>技术梗概:</strong> 采用提升技术将公钥从矩阵环转换到扩展域的等效表示，并通过生成函数明确表征楔形映射的核心维度。</p>
 </blockquote>
-<hr />
-<h3>[2026/276] On the conversion of module representations for higher dimensional supersingular isogenies</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/276] On the conversion of module representations for higher dimensional supersingular isogenies</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Aurel Page, Damien Robert, Julien Soumier</p>
@@ -425,8 +437,8 @@ code {
 <p><strong>达到效果:</strong> 该算法通过解决矩阵环上 quaternion 计划的理想主问题，并结合更高维度的 Clapotis 算法的推广实现。</p>
 <p><strong>技术梗概:</strong> 技术梗概包括利用模表示计算同构和解决 Principal Ideal Problem 的子程序，以及对 KLPT$^2$ 算法输出度进行降低的技术。</p>
 </blockquote>
-<hr />
-<h3>[2026/287] Network-Agnostic Multidimensional Approximate Agreement with Optimal Resilience</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/287] Network-Agnostic Multidimensional Approximate Agreement with Optimal Resilience</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Diana Ghinea, Darya Melnyk, Tijana Milentijević</p>
@@ -444,8 +456,8 @@ code {
 <p><strong>达到效果:</strong> 达到的效果是在网络-无关模型下，为多维近似一致问题(D-AA)提供了更严格的确定性协议边界条件，特别是在D&gt;1的情况下。</p>
 <p><strong>技术梗概:</strong> 技术梗概：通过强化网络-无关的Gather原语，并确保参与方值的数量具有全局结构性质来解决先前协议中的不对称性问题。</p>
 </blockquote>
-<hr />
-<h3>[2026/320] Statistically Secure Asynchronous MPC with Linear Communication and $\mathcal{O}(n^5)$ Additive Overhead</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/320] Statistically Secure Asynchronous MPC with Linear Communication and $\mathcal{O}(n^5)$ Additive Overhead</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Xiaoyu Ji, Yifan Song</p>
@@ -463,8 +475,8 @@ code {
 <p><strong>达到效果:</strong> 达到的效果：在最差情况下，该协议的附加开销为$\mathcal{O}((\kappa+n)n^4\log\kappa)$，甚至超越了最优同步结果当$n \geq \sqrt{\kappa\log\kappa}$时。</p>
 <p><strong>技术梗概:</strong> 技术梗概：通过新方法生成Beaver三元组实现了每组线性通信量和$\mathcal{O}(n^{5})$附加开销。</p>
 </blockquote>
-<hr />
-<h3>[2026/336] How to Build a Short-Input Random Oracle from Public Random Permutations</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/336] How to Build a Short-Input Random Oracle from Public Random Permutations</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Ritam Bhaumik, Nilanjan Datta, Avijit Dutta, Ashwin Jha, Sougata Mandal, Bart Mennink, Hrithik Nandi, Yaobin Shen</p>
@@ -482,8 +494,8 @@ code {
 <p><strong>达到效果:</strong> 达到的效果包括重新评估现有证明的有效性，揭示其局限性，并提出潜在有效的构造方案，为构建并行化的短输入随机预言机提供了新的视角。</p>
 <p><strong>技术梗概:</strong> 技术梗概：通过深入分析和分类所有双调用RP到RF构造，引入了“链接攻击”来评估它们的区分性。同时证明了某些构造在独立置换实例化下可实现超越生日边界的安全性。</p>
 </blockquote>
-<hr />
-<h3>[2026/339] $\mathsf{Spectra}$: Interval-Agnostic Vector Range Argument for Unstructured Range Assertions</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/339] $\mathsf{Spectra}$: Interval-Agnostic Vector Range Argument for Unstructured Range Assertions</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Hao Gao, Qianhong Wu, Bo Qin, Fudong Wu, Zhenyang Ding, Zhiguo Wan</p>
@@ -501,8 +513,8 @@ code {
 <p><strong>达到效果:</strong> 该协议实现了简洁的通信量和验证者时间复杂度，并且其证明者的计算成本与单个区间的情况相当，即使每个$\mathsf{R}_i$包含多个区间。</p>
 <p><strong>技术梗概:</strong> 通过引入$\mathsf{RangeLift}$编译器将结构化向量范围论证提升至支持未结构化范围断言，并基于$\mathsf{KZG}$矢量承诺方案设计了具体实现。</p>
 </blockquote>
-<hr />
-<h3>[2026/358] Round-Based Approximation of (Higher-Order) Differential-Linear Correlation</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/358] Round-Based Approximation of (Higher-Order) Differential-Linear Correlation</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Kai Hu, Zhongfeng Niu, Meiqin Wang</p>
@@ -520,8 +532,8 @@ code {
 <p><strong>达到效果:</strong> 这种方法显著提高了对\ascon等算法中差分-线性相关性的估计精度，同时发现了更长轮次的差分-线性区分器。</p>
 <p><strong>技术梗概:</strong> 通过分析相关矩阵和2-wise形式来推导相关传播定理，并利用这些理论进行近似计算。</p>
 </blockquote>
-<hr />
-<h3>[2026/368] Additions, Multiplications, and the Interaction In-Between: Optimizing MPC Protocols via Leveled Linear Secret Sharing</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/368] Additions, Multiplications, and the Interaction In-Between: Optimizing MPC Protocols via Leveled Linear Secret Sharing</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Andreas Brüggemann, Thomas Schneider, Maximilian Stillger</p>
@@ -539,8 +551,8 @@ code {
 <p><strong>达到效果:</strong> 这种方法使得可以在任何域中执行乘法运算，并且仅需在下一次乘法之前进行交互升级，从而提高了三方复制计算等场景下的性能。</p>
 <p><strong>技术梗概:</strong> 非互动的乘法操作用于从一种秘密共享切换到另一种，而互动的升级过程则在必要时放置于后续乘法之前。</p>
 </blockquote>
-<hr />
-<h3>[2026/369] Issuer-Hiding for BBS Anonymous Credentials via Randomizable Keys</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/369] Issuer-Hiding for BBS Anonymous Credentials via Randomizable Keys</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Andrea Flamini, Karla Friedrichs, Anja Lehmann</p>
@@ -558,8 +570,8 @@ code {
 <p><strong>达到效果:</strong> 该方案能够在保持展示信息紧凑的同时实现发行人的匿名性，提高了隐私保护水平并简化了密钥管理流程。</p>
 <p><strong>技术梗概:</strong> 通过随机化BBS公钥和相应调整签名的方法来实现发行人隐藏功能，并认为这一技术具有独立的研究价值。</p>
 </blockquote>
-<hr />
-<h3>[2026/370] Round-Optimal Byzantine Agreement without Trusted Setup</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/370] Round-Optimal Byzantine Agreement without Trusted Setup</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Diana Ghinea, Ivana Klasovitá, Chen-Da Liu-Zhang</p>
@@ -577,8 +589,8 @@ code {
 <p><strong>达到效果:</strong> 这些协议达到了与Karlin和Yao及Chor等人的下界匹配的轮次复杂度，显著减少了信任设置的需求。</p>
 <p><strong>技术梗概:</strong> 研究采用了新颖的技术来实现无信任设置下的最优轮次拜占庭共识，包括基于Bulletin-board公钥基础设施的设计方法。</p>
 </blockquote>
-<hr />
-<h3>[2026/371] A Modular Approach to Succinct Arguments for QMA</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/371] A Modular Approach to Succinct Arguments for QMA</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> James Bartusek, Jiahui Liu, Giulio Malavolta</p>
@@ -596,8 +608,8 @@ code {
 <p><strong>达到效果:</strong> 该研究首次在无需依赖学习误差难题的前提下实现了量子证明系统的简洁性与高效性。</p>
 <p><strong>技术梗概:</strong> 作者通过两步方法，首先设计基于盲态准备协议的经典验证QMA论证系统，然后引入通用通信压缩编译器以进一步优化系统。</p>
 </blockquote>
-<hr />
-<h3>[2026/373] Partially Non-Interactive Two-Round Threshold and Multi-Signatures with Tighter and Adaptive Security</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/373] Partially Non-Interactive Two-Round Threshold and Multi-Signatures with Tighter and Adaptive Security</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Yanbo Chen</p>
@@ -615,8 +627,8 @@ code {
 <p><strong>达到效果:</strong> 该方案在对抗非代数对手时提供了更紧的安全保证，优于所有先前的部分非交互式方案。</p>
 <p><strong>技术梗概:</strong> 通过将HBMS及其变体部分转换为非交互式方式来实现上述目标。</p>
 </blockquote>
-<hr />
-<h3>[2026/375] Liquid Democracy With Two Opposing Factions</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/375] Liquid Democracy With Two Opposing Factions</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Krishnendu Chatterjee, Seth Gilbert, Stefan Schmid, Jakub Svoboda, Michelle Yeo</p>
@@ -634,8 +646,8 @@ code {
 <p><strong>达到效果:</strong> 达到的效果：该研究揭示了在不确定性和对抗性环境下，liquid democracy的有效性及局限性，并为实际应用提供理论指导。</p>
 <p><strong>技术梗概:</strong> 技术梗概：通过假设n个选民进行二元议题投票，基于相同偏好的选民形成阵营，并设计了一个涉及最少互动和通信的分布式算法来决定近似最优的投票代理策略。</p>
 </blockquote>
-<hr />
-<h3>[2026/376] Is PSI Really Faster Than PSU? Achieving Efficient PSU with Invertible Bloom Filters</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/376] Is PSI Really Faster Than PSU? Achieving Efficient PSU with Invertible Bloom Filters</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Lucas Piske, Ni Trieu</p>
@@ -653,8 +665,8 @@ code {
 <p><strong>达到效果:</strong> 该协议在局域网设置下，对于集合大小从$2^{14}$到$2^{20}$范围内的数据，在运行时间上与最先进的PSI相当，同时在局域网和广域网场景中分别比之前的工作快了10倍以上，并且保持线性计算和通信复杂度。</p>
 <p><strong>技术梗概:</strong> 该技术利用了每个参与者IBLT及其并集之间的结构不变量，仅通过Oblivious Transfer（OT）和Oblivious Pseudorandom Function（OPRF）进行等式检查来安全实现此功能，确保泄露的信息仅限于并集。</p>
 </blockquote>
-<hr />
-<h3>[2026/377] Perfectly Secure Network-Agnostic MPC Comes for Free</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/377] Perfectly Secure Network-Agnostic MPC Comes for Free</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Xiaoyu Ji, Chen-Da Liu-Zhang, Yifan Song</p>
@@ -672,8 +684,8 @@ code {
 <p><strong>达到效果:</strong> 达到的效果：该协议实现了期望通信复杂度为$\mathcal{O}((|C|n + (D+C_I)n^2 + n^6)\log n)$比特，其中$|C|$表示电路大小，$D$表示深度，$C_I$表示输入大小。</p>
 <p><strong>技术梗概:</strong> 技术梗概：通过一个编译器，在黑盒方式下利用同步和异步三元组生成协议来生成网络无感知设置下的Beaver三元组。</p>
 </blockquote>
-<hr />
-<h3>[2026/381] Multi-Committee MPC: From Unanimous to Identifiable Abort</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/381] Multi-Committee MPC: From Unanimous to Identifiable Abort</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Lichun Li, Hongqing Liu, Jiawei Ni, Chaoping Xing, Chen Yuan</p>
@@ -691,8 +703,8 @@ code {
 <p><strong>达到效果:</strong> 达到的效果是，在相同恶意参与者比例的情况下，该协议相比其他方案具有最小的实际总通信复杂度。进一步改进后，实现了可识别中断机制下的恒定通信复杂度MPC协议。</p>
 <p><strong>技术梗概:</strong> 技术梗概：通过多委员会结构和手递门电路设计来平衡各参与者的通信负担，并结合电路依赖预处理和增量检查提高在线效率。</p>
 </blockquote>
-<hr />
-<h3>[2026/383] HCTR$^{++}$ : A Beyond Birthday Bound Secure HCTR2 Variant</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/383] HCTR$^{++}$ : A Beyond Birthday Bound Secure HCTR2 Variant</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Gülnihal Öztürk, Onur Koçak, Oğuz Yayla</p>
@@ -710,8 +722,8 @@ code {
 <p><strong>达到效果:</strong> 该研究通过设计和实现一种新的BBB-安全模式，为标准制定工作做出了贡献，提高了现有加密算法的安全性边界。</p>
 <p><strong>技术梗概:</strong> 文章首先介绍了XORP、TBCs和Fresh Rekeying等技术，并在此基础上对HCTR2的操作机制进行了讨论，最终提出了一个BBB-安全的构造方案。</p>
 </blockquote>
-<hr />
-<h3>[2026/384] The Structured Generic-Group Model</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/384] The Structured Generic-Group Model</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Henry Corrigan-Gibbs, Alexandra Henzinger, David J. Wu</p>
@@ -729,8 +741,8 @@ code {
 <p><strong>达到效果:</strong> 研究表明，此类算法在特定条件下必须运行时间至少为某个最小值。</p>
 <p><strong>技术梗概:</strong> 通过精确定义结构利用方式并分析其复杂度来实现上述结果。</p>
 </blockquote>
-<hr />
-<h3>[2026/385] Bridging Privacy and Utility: A Verifiable Framework for Data Valuation via Zero-Knowledge Proofs</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/385] Bridging Privacy and Utility: A Verifiable Framework for Data Valuation via Zero-Knowledge Proofs</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Ruibang Liu, Minyu Chen, Dengji Ma, Guoqiang Li</p>
@@ -748,8 +760,8 @@ code {
 <p><strong>达到效果:</strong> 实验结果表明，通过优化批量大小，ZK-DV实现了2.7倍的证明生成速度提升，同时保持了量化精度。</p>
 <p><strong>技术梗概:</strong> ZK-DV的设计结合了模型训练和估值逻辑：构建了一个特殊的算术电路，将估值逻辑整合到反向传播中，从中间梯度中提取边际效用分数。该设计通过GKR协议与混合承诺策略实现，并通过批量处理摊薄了高昂的加密开销。</p>
 </blockquote>
-<hr />
-<h3>[2026/386] Determining those Boolean functions whose restrictions to affine spaces are plateaued</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/386] Determining those Boolean functions whose restrictions to affine spaces are plateaued</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Claude Carlet, Darrion Thornburgh</p>
@@ -767,8 +779,8 @@ code {
 <p><strong>达到效果:</strong> 通过这一研究，作者将布尔函数按照其在不同维度仿射子空间上的表现进行了分类，并揭示了这些分类之间的包含关系。</p>
 <p><strong>技术梗概:</strong> 利用代数度和仿射扩展的概念，作者证明并分类了满足特定条件的布尔函数。</p>
 </blockquote>
-<hr />
-<h3>[2026/387] A Comprehensive Break of the Tropical Matrix-Based Signature Scheme</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/387] A Comprehensive Break of the Tropical Matrix-Based Signature Scheme</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Sopan Chavhan, Shrikant Chaudhari</p>
@@ -786,8 +798,8 @@ code {
 <p><strong>达到效果:</strong> 这些攻击表明该方案未能实现标准的不可伪造性和密钥保密性等安全属性。</p>
 <p><strong>技术梗概:</strong> 通过利用签名方程式的代数性质而非直接求解NP难问题，作者设计了多项基于SMT的关键恢复攻击方法。</p>
 </blockquote>
-<hr />
-<h3>[2026/388] Necessary and Sufficient Conditions for the Existence of Ideal Linear Secret Sharing Schemes for Arbitrary Access Structures</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/388] Necessary and Sufficient Conditions for the Existence of Ideal Linear Secret Sharing Schemes for Arbitrary Access Structures</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Zheng Chen, Qiuxia Xu, Chunming Tang</p>
@@ -805,8 +817,8 @@ code {
 <p><strong>达到效果:</strong> 通过上述方法，研究者得出了一个等价命题：对于给定的$\Gamma_{\min}$，存在对应的理想线性码当且仅当其可由有限域$\mathbb{F}_q$上的可表示的丛结构所代表。</p>
 <p><strong>技术梗概:</strong> 研究采用线性代数中的矩阵理论和线性码作为主要工具来构造实现特定访问结构的理想线性秘密共享方案。</p>
 </blockquote>
-<hr />
-<h3>[2026/389] Towards Accountability for Anonymous Credentials</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/389] Towards Accountability for Anonymous Credentials</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Shailesh Mishra, Martin Burkhart</p>
@@ -824,8 +836,8 @@ code {
 <p><strong>达到效果:</strong> 该框架通过确保只有在有合理依据的情况下，警察才能请求法官颁发搜查令并获取更多信息，从而在保护隐私的同时实现问责制。</p>
 <p><strong>技术梗概:</strong> CFT被附加到每个凭证展示中，当执法机构有合理依据时可申请法官签发搜查令以获取更多个人信息。</p>
 </blockquote>
-<hr />
-<h3>[2026/391] Zero-Knowledge IOPPs for Constrained Interleaved Codes</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/391] Zero-Knowledge IOPPs for Constrained Interleaved Codes</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Alessandro Chiesa, Giacomo Fenzi, Guy Weissenberg</p>
@@ -843,8 +855,8 @@ code {
 <p><strong>达到效果:</strong> 该方法在保持与非零知识状态相同效率的同时，提供了隐私保护，使得验证者无法获取额外的信息。</p>
 <p><strong>技术梗概:</strong> 通过设计并组合零知识求和检查IOR和代码切换IOR等关键技术，克服了多个挑战，并提出了新的概念和协议。</p>
 </blockquote>
-<hr />
-<h3>[2026/392] Fast cube roots in Fp2 via the algebraic torus</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/392] Fast cube roots in Fp2 via the algebraic torus</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Youssef El Housni</p>
@@ -862,8 +874,8 @@ code {
 <p><strong>达到效果:</strong> 该方法在所有实际应用场景中都证明了有效性，并且在六个不同的素数上实现了 $1.6$ 到 $2.3$ 倍的速度提升。</p>
 <p><strong>技术梗概:</strong> 算法利用了代数 torus 和 Lucas 序列，将 $\mathbb{F}_{p^2}$ 上的运算转换为 $\mathbb{F}_p$ 中的操作，并通过开源库 $\texttt{gnark-crypto}$ 实现。</p>
 </blockquote>
-<hr />
-<h3>[2026/393] VROOM: Accelerating (Almost All) Number-Theoretic Cryptography Using Vectorization and the Residue Number System</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/393] VROOM: Accelerating (Almost All) Number-Theoretic Cryptography Using Vectorization and the Residue Number System</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Simon Langowski, Kaiwen He, Srini Devadas</p>
@@ -881,8 +893,8 @@ code {
 <p><strong>达到效果:</strong> 通过减少模算术的延迟，加速了RSA-4096签名验证和生成，分别提高了4.0倍和1.3倍，以及BLS签名验证速度提升了3.43倍。这些改进直接促进了实际应用中的TLS和其他密码学部署。</p>
 <p><strong>技术梗概:</strong> 该方法结合了向量化技术和剩余数系统(RNS)，通过自然对齐算术运算与宽向量单元来优化模运算，并战略性地消除冗余指令，从而显著提高了效率。</p>
 </blockquote>
-<hr />
-<h3>[2026/394] SQISign on ARM</h3>
+<hr /></section>
+<section class="paper"><h3>[2026/394] SQISign on ARM</h3>
 <ul>
 <li>
 <p><strong>作者:</strong> Luca De Feo, Li-Jie Jian, Ting-Yuan Wang, Bo-Yin Yang</p>
@@ -900,6 +912,6 @@ code {
 <p><strong>达到效果:</strong> 结合Qlapoti算法改进后，在NIST安全级别I下签名速度提升了超过2.24倍，为后续基于向量化的SQIsign优化提供了参考。</p>
 <p><strong>技术梗概:</strong> 针对二维isogeny链计算进行了特定的有限域算术和椭圆曲线操作实现，并通过NEON指令集进行加速。</p>
 </blockquote>
-<hr />
+<hr /></section>
 </body>
 </html>

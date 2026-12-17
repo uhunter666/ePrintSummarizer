@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+        "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+h1 {
+    color: #1a5276;
+    border-bottom: 2px solid #1a5276;
+    padding-bottom: 8px;
+}
+h2 {
+    color: #2c3e50;
+    margin-top: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6px;
+}
+h3 {
+    color: #34495e;
+    margin-top: 20px;
+}
+/* Lazy-render whole paper entries (h3 + ul + blockquote + hr) rather than
+   tiny pieces; the size estimate is the measured average entry height so the
+   scrollbar barely moves when an entry is rendered for the first time. */
+.paper {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 530px;
+}
+@media (max-width: 600px) {
+    .paper {
+        contain-intrinsic-size: auto 730px;
+    }
+}
+blockquote {
+    border-left: 4px solid #3498db;
+    margin: 10px 0;
+    padding: 8px 16px;
+    background-color: #eaf2f8;
+    border-radius: 0 4px 4px 0;
+}
+blockquote strong {
+    color: #2c3e50;
+}
+a {
+    color: #2980b9;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+ul {
+    padding-left: 20px;
+}
+li {
+    margin: 4px 0;
+}
+li > p {
+    margin: 0;
+}
+em {
+    color: #7f8c8d;
+}
+code {
+    background-color: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+.recommended {
+    background-color: #fef9e7;
+    border-left: 4px solid #f39c12;
+    padding: 4px 12px;
+    margin: 4px 0;
+}
+</style>
+</head>
+<body>
+<h1>IACR ePrint 论文摘要 - 2026</h1>
+<blockquote>
+<p>密码学论文自动摘要，来源：<a href="https://eprint.iacr.org/2026/">IACR ePrint Archive</a><br />
+由 <a href="https://github.com/lym/ePrintSummary">ePrint Summary Tool</a> 生成</p>
+</blockquote>
+<hr />
+<h2>2026-04（第 4 / 4 页）</h2>
+<p class="nav"><a href="2026-04-3.html">← 上一页</a><a href="index.html">目录</a></p>
+<section class="paper"><h3>[2026/642] SoK: The Weakest-Link Principle in Public Key Infrastructures and Modern Mitigation Strategies</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Kertis Mwanza, Carsten Köhn</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/642">论文</a> | <a href="https://eprint.iacr.org/2026/642.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 随着数字转型的加速，通过层次结构公钥基础设施（PKI）保护通信变得越来越关键。然而，这种基于中心化的信任架构本身存在固有的脆弱性。</p>
+<p><strong>主要贡献:</strong> 本文系统地分析了层次PKI的安全威胁，并提出了基于最弱环节原则的主要贡献，强调整个生态系统仅由其最薄弱的部分决定其安全性。</p>
+<p><strong>达到效果:</strong> 研究揭示了传统撤销机制（如CRL和OCSP）的显著操作性和隐私缺陷，并通过采用分散化的、可验证的协议来应对这些漏洞。</p>
+<p><strong>技术梗概:</strong> 我们评估了证书透明度（CT）作为核心缓解策略，展示了如何使用附录式梅克尔树使错误发行公开可见并进行加密审计。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/644] Ordered Multi-Signatures from the DL Assumption</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Keisuke Hara, Keisuke Tanaka, Masayuki Tezuka</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/644">论文</a> | <a href="https://eprint.iacr.org/2026/644.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 研究背景：有序多重签名允许多个签署者顺序签署共同消息，并且任何人都可以使用公钥列表验证签署者的签署顺序。现有方案的安全性证明基于更强的假设，旨在提供更可靠的安全保障。</p>
+<p><strong>主要贡献:</strong> 主要贡献：提出了首个基于离散对数假设（DL）的有序多重签名方案，通过泛化Baum等人提出的方案并利用线性哈希函数族实现这一目标。</p>
+<p><strong>达到效果:</strong> 达到的效果：该方案的安全性证明基于线性哈希函数的代数单次预象抗性属性，在随机预言模型中成立。使用满足此属性的特定线性哈希函数，实现了首个基于DL假设的有序多重签名方案。</p>
+<p><strong>技术梗概:</strong> 技术梗概：通过泛化现有的有序多重签名方案，并利用线性哈希函数族和其代数单次预象抗性属性来证明安全性，最终构造了首个基于DL假设的安全方案。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/645] Toward Provable Security in Anamorphic Extension: New Constructions and Analysis</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Nabanita Chakraborty, Ratna Dutta</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/645">论文</a> | <a href="https://eprint.iacr.org/2026/645.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 在接收方密钥可能被敌手获取的独裁环境下，anamorphic加密允许安全通信。其扩展（AE）增强了这一范式，提供了一种隐蔽通信的能力，同时接收方可以否认这种通信的存在。</p>
+<p><strong>主要贡献:</strong> 作者提出了两种基于数论假设的AE构造：一种是基于Goldwasser-Micali PKE和另一种基于Benaloh PKE，并证明了它们在安全伪随机函数假设下的IND-NA安全性。</p>
+<p><strong>达到效果:</strong> 这两种AE都实现了自然鲁棒性，具有较小的关键大小、较低的计算成本（主要涉及PRF和模运算）、较高的带宽率以及较低的anamorphic开销。</p>
+<p><strong>技术梗概:</strong> 通过引入基于Goldwasser-Micali PKE和Benaloh PKE的具体构造，并证明在安全伪随机函数假设下的IND-NA安全性，作者展示了AE的有效性和效率。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/646] On Optimal Information-Theoretic Security in Symmetric Encryption under Low-Entropy Keys</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Haibo Cheng, Haijie Su, Dongyi Li, Wenting Li, Ping Wang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/646">论文</a> | <a href="https://eprint.iacr.org/2026/646.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 研究探讨了在低熵密钥（如密码和生物特征）下对称加密的信息论安全性水平，特别是在经典的安全性概念如完美秘密性和熵安全通常无法实现的情况下。</p>
+<p><strong>主要贡献:</strong> 贡献在于提出了适用于低熵密钥的随机化加密方案，并确定了保证密钥保密性和消息保密性的必要及充分条件。</p>
+<p><strong>达到效果:</strong> 研究结果表明，在密钥保密性方面，最优可实现的安全水平为$C$对密钥的信息量仅提供微不足道的信息；在消息保密性方面，攻击者成功概率的上限为$p_{\max}+\mathsf{negl}(|C|)$。</p>
+<p><strong>技术梗概:</strong> 技术上采用了同态密码和蜜罐加密的方法，并通过构造特定方案来实现最优安全性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/648] Synthesis of RTL-based Characterization Programs for Fault Injection</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Jonah Alle Monne, Guillaume Bouffard, Damien Couroussé, Mathieu Jan</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/648">论文</a> | <a href="https://eprint.iacr.org/2026/648.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 故障注入攻击对嵌入式设备的安全构成了重大威胁，现有方法难以全面捕捉微架构层面的故障模型。</p>
+<p><strong>主要贡献:</strong> 提出了一种自动化方法，通过模型检查算法合成特定于目标微架构故障模型的表征程序。</p>
+<p><strong>达到效果:</strong> 该方法在两个RISC-V处理器内核上成功识别了约70%的微架构信号中的位翻转故障，并为CV32E40P的25%控制信号合成了精确归因程序。</p>
+<p><strong>技术梗概:</strong> 采用模型检查算法合成表征程序，评估额外揭示的故障模型，提高微架构层面故障分析的精度和效率。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/652] Counting and recovering the quadratic relations of a vectorial function</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Irene Villa</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/652">论文</a> | <a href="https://eprint.iacr.org/2026/652.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 研究旨在探讨如何利用CCZ变换掩盖多变量方案中的二次核心映射，并分析由此产生的四次系统。</p>
+<p><strong>主要贡献:</strong> 作者提出了一种方法，用于研究掩码函数的输入与输出之间的二次关系，并将其推广到任何CCZ变换（任意二次映射）。</p>
+<p><strong>达到效果:</strong> 该方法提供了判断一个函数是否能与二次映射CCZ等价以及两个函数之间是否存在CCZ等价性的必要条件。</p>
+<p><strong>技术梗概:</strong> 通过分析掩码函数的输入输出之间的二次关系，作者提出了一种技术来检测和利用这些关系以研究函数间的CCZ等价性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/653] Random Robust Secret Sharing with Perfect Privacy and its Applications</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Mohammad Hassan Ameri, Jeremiah Blocki</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/653">论文</a> | <a href="https://eprint.iacr.org/2026/653.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 秘密共享方案允许多个参与者共同持有秘密信息的份额，任何指定数量的份额可以重建原始秘密，而不足此数量的份额则不提供关于秘密的信息。然而，现有的方案如Shamir秘密共享在面对随机份额损坏时缺乏鲁棒性。</p>
+<p><strong>主要贡献:</strong> 作者提出了Random Robust Secret Sharing with Perfect Privacy (RRSS)，该方案同时保持了(t-1)-完美隐私和对随机损坏份额的鲁棒性。</p>
+<p><strong>达到效果:</strong> 通过RRSS，即使多达n-t个独立随机损坏的份额也能以高概率恢复秘密，从而解决了Shamir秘密共享在面对随机损坏时的问题。</p>
+<p><strong>技术梗概:</strong> 该方案通过引入新的构造方法来实现(t-1)-完美隐私和鲁棒性之间的平衡，确保了在部分份额损坏的情况下仍能正确重建秘密。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/654] Tighter Bounds for the Oblivious Bit-Fixing Inner Product Extractor on Biased Seeds</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Jack Doerner, Lawrence Roy</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/654">论文</a> | <a href="https://eprint.iacr.org/2026/654.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 研究背景：内积提取器(IPE)是密码学中用于从种子和源向量生成共享随机性的重要工具。现有分析依赖于IPE的2-通用性，导致误差与种子偏差的平方根成正比。本文旨在通过改进分析方法减少这种依赖以获得更紧的误差边界。</p>
+<p><strong>主要贡献:</strong> 主要贡献：作者提出了一个提升的一般剩余哈希引理，用于证明几乎n-通用函数的影响，并通过这种方法绕过了普遍哈希的应用，从而获得了更紧的误差界。</p>
+<p><strong>达到效果:</strong> 达到的效果：相比现有结果，新的分析方法将误差与种子偏差的关系从平方根降低到了更低的幂次，为基于内积提取器的多方计算应用提供了更强的支持。</p>
+<p><strong>技术梗概:</strong> 技术梗概：通过证明一个提升的一般剩余哈希引理，并结合对IPE不满足4-通用性的输入数量进行限制，作者成功地减少了误差与种子偏差之间的关系。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/655] Fast and Efficient Perfectly Secure Network-Agnostic Secure Computation</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Gilad Asharov, Fatima Elsheimy, Gilad Stern</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/655">论文</a> | <a href="https://eprint.iacr.org/2026/655.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 现有的安全多方计算(MPC)协议在同步和异步网络模型中分别实现了高效的通信复杂性和快速的执行速度，但将两者结合在一起仍具有挑战性。</p>
+<p><strong>主要贡献:</strong> 本文提出了第一个在网络无关场景下实现完美安全性且预期轮次为O(D)的安全多方计算协议。</p>
+<p><strong>达到效果:</strong> 该协议在理想安全设置下的预期通信复杂度为O((Cn^2 + Dn^2 + n^4)log n)，相比现有最佳方案，对于小型电路的通信复杂性提高了约n^3倍。</p>
+<p><strong>技术梗概:</strong> 通过引入新的技术方法，本文解决了网络无关性和高效性之间的冲突，实现了在同步和异步模型下同时保持安全性和效率。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/656] Improved Codes and Decoders for HQC</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Sebastian Bitzer, Bharath Purtipli, Antonia Wachter-Zeh</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/656">论文</a> | <a href="https://eprint.iacr.org/2026/656.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> HQC是一种基于汉明准循环码的公钥加密系统，已被NIST选中进行标准化。</p>
+<p><strong>主要贡献:</strong> 研究提出了一个两级通用串联码，并开发了一种基于可靠性的外层解码框架。</p>
+<p><strong>达到效果:</strong> 通过这两项改进，公钥和密文大小最多可以减少4.34%。</p>
+<p><strong>技术梗概:</strong> 该研究利用了内部RM编码包含重复子代码的观察结果，并结合可靠性度量来优化解码过程。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/657] Game Theory Does Not Always Help: The Case of Statistical Multi-Party Coin Tossing</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Chen-Da Liu-Zhang, Elisaweta Masserova, João Ribeiro, Sri AravindaKrishnan Thyagarajan</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/657">论文</a> | <a href="https://eprint.iacr.org/2026/657.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 研究探讨了多方掷硬币协议在统计安全下的可行性，该协议涉及多个具有潜在冲突利益的参与方共同生成一个公平的随机位。</p>
+<p><strong>主要贡献:</strong> 作者证明，在$ t \geq n/2 $的恶意节点情况下，即使假设广播和有限轮次复杂度，也不存在统计安全性且基于博弈论的掷硬币协议（仅在$n=4$时例外）。此外，未广播的情况下，对于$t \geq n/3$和多项式轮次复杂度，同样没有计算安全性的博弈论掷硬币协议存在（仅当$n=6$时例外）。</p>
+<p><strong>达到效果:</strong> 这些结果填补了统计可行性景观中的空白，并表明在某些恶意节点数量下，博弈论方法无法克服密码学下的不可能性。</p>
+<p><strong>技术梗概:</strong> 通过改进现有的博弈论公平性框架来证明上述结论。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/658] Delegate: Coalition Proof Incentivized Outsourced Computation with Smart Contracts</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Osman Biçer, Alptekin Küpçü</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/658">论文</a> | <a href="https://eprint.iacr.org/2026/658.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 现有激励外包计算方案通过将行为设为系统的唯一纳什均衡来激励所有承包商进行诚实计算，但这些方案要么仅适用于两承包商情况，要么在多承包商情况下缺乏对完全合作联盟的安全证明。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种基于智能合约的多承包商激励外包计算协议Delegate，并通过承诺机制提出了一个通用可组合的回应提交协议来解决复制攻击问题。</p>
+<p><strong>达到效果:</strong> 该方案能够证明在面对联盟时的安全性，同时解决了之前解决方案仅能阻止但不能完全消除复制攻击的问题。</p>
+<p><strong>技术梗概:</strong> Delegate利用智能合约管理和承包商提交，并结合承诺技术确保响应提交的安全性和完整性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/659] Reformulating the SNOVA Signature Scheme</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Jintai Ding, Hao Guo, Yen-Liang Kuan, Jan Adriaan Leegwater, Peigen Li, Po-En Tseng, Lih-Chung Wang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/659">论文</a> | <a href="https://eprint.iacr.org/2026/659.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> SNOVA签名方案的原始形式在不同语言中的表述存在差异，本次研究旨在统一和优化这些表达方式，以增强其安全性和灵活性。</p>
+<p><strong>主要贡献:</strong> 作者提出了一种新的框架来重新构建SNOVA，并分析了新方案的安全性。该改革案允许更灵活地选择参数集，特别适用于奇数特征域，从而减小密钥大小并提高抗攻击能力。</p>
+<p><strong>达到效果:</strong> 通过使用新框架，研究团队成功设计了多个参数集，这些参数集的证书大小低于一千字节，并且在某些方面具有竞争力。</p>
+<p><strong>技术梗概:</strong> 研究采用了环方程形式、鞭打形式和张量形式来重新表述SNOVA，并基于此进行了安全分析。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/661] Pseudorandomness of UFLM: A Characterization via Its Linear Layer</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Tingting Guo, Peng Wang, Gang Liu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/661">论文</a> | <a href="https://eprint.iacr.org/2026/661.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 本文系统分析了在选择明文和选择密文攻击下，具有独立随机轮函数的双分支统一Feistel Lai Massey (UFLM)结构的安全性，特别关注其与随机置换的不可区分性。</p>
+<p><strong>主要贡献:</strong> 研究者证明了当$A_{12}$满秩时，UFLM需要最少轮数以实现CPA和CCA安全，并且达到最高的查询上限。此外，对于非满秩的情况，通过增加轮数也可以实现CPA和CCA安全性。</p>
+<p><strong>达到效果:</strong> 研究表明，对于具有足够轮数的UFLM，其查询界限主要由$A_{12}$的秩决定；而对于轮数不足的安全情况，则提出了最多需要四次查询的成功区分攻击。</p>
+<p><strong>技术梗概:</strong> 研究采用了矩阵理论中的参数$T(A_{12}^{    op}, A_{11}^{   op})$和$T(A_{12}, A_{22})$来确定UFLM的安全轮数，并通过分析这些参数的值来区分攻击。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/664] Expanders Meet Reed--Muller: Easy Instances of Noisy k-XOR</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Jarosław Błasiok, Paul Lou, Alon Rosen, Madhu Sudan</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/664">论文</a> | <a href="https://eprint.iacr.org/2026/664.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 研究背景：在噪声$k$-XOR问题中，给定一个向量$y \in \mathbb{F}_2^M$，需要区分它是均匀分布还是由线性约束和随机噪声生成。该问题的研究与图的扩张性质紧密相关，猜想良好的扩展性会导致计算复杂度下界。</p>
+<p><strong>主要贡献:</strong> 主要贡献：作者通过结合伪随机性和编码理论中的两个重要方向，构建了一类具有接近最优扩展性的显式图结构，使得在恒定噪声率$\eta = 1/3$的情况下，噪声$k$-XOR问题可以在多项式时间内求解。</p>
+<p><strong>达到效果:</strong> 达到的效果：证明了关于扩张性与计算复杂度下界之间关系的猜想是错误的，并提供了噪声$k$-XOR问题可多项式时间求解的具体实例。</p>
+<p><strong>技术梗概:</strong> 技术梗概：通过使用Guruswami, Umans和Vadhan提出的无损扩展器构建图结构，结合Reed-Muller码的大规模随机错误校正方法，实现了上述结果。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/665] Applications of Bruhat-Chevalley-Renner Decomposition to Metric-Aware Code-Based Cryptography</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Mahir Bilen Can, Eli Coe Naig</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/665">论文</a> | <a href="https://eprint.iacr.org/2026/665.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 本文旨在通过引入Niederreiter-Rosenbloom-Tsfasman (NRT) 和求和秩度量来扩展码基密码学的应用，超越传统的汉明度量，并利用Bruhat-Chevalley-Renner分解的线性等距群结构。</p>
+<p><strong>主要贡献:</strong> 贡献在于提出了基于NRT度量的内-外Niederreiter密码系统设计，并通过不变距离测试和轨道结构分析来增强系统的安全性。</p>
+<p><strong>达到效果:</strong> 结果证明了该矩阵码的距离保证，并提供了一种简单的两阶段解码器，同时保持了可解性并隐藏了结构信息。此外，将NRT和求和秩度量的综合解码问题归约为经典的汉明/秩解码问题，从而确保了公共综合征映射的一次性。</p>
+<p><strong>技术梗概:</strong> 技术上利用了Bruhat-Chevalley-Renner分解来设计内-外Niederreiter密码系统，并通过不变距离测试和轨道结构分析来提高系统的安全性。</p>
+</blockquote>
+<hr /></section>
+</body>
+</html>

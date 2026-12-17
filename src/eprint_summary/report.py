@@ -175,34 +175,46 @@ def _write_monthly_pages(md_path: Path, md_content: str) -> None:
     import re
     from .emailer import convert_md_to_html
 
+    PAGE_ENTRIES = 60
+
     parts = re.split(r"(?=^## 更新: )", md_content, flags=re.M)
     header, batches = parts[0], parts[1:]
     m_year = re.search(r"eprint_(\d{4})", md_path.name)
     year = m_year.group(1) if m_year else ""
 
     by_month = {}
-    counts = {}
     for b in batches:
         m = re.match(r"## 更新: (\d{4}-\d{2})", b)
         if not m:
             continue
-        key = m.group(1)
-        by_month.setdefault(key, []).append(b)
-        n = re.search(r"新增 (\d+) 篇", b)
-        counts[key] = counts.get(key, 0) + (int(n.group(1)) if n else 0)
+        by_month.setdefault(m.group(1), []).append(b)
 
     out_dir = md_path.parent
+    month_pages = {}
     for key, blocks in by_month.items():
-        (out_dir / f"{key}.html").write_text(
-            convert_md_to_html(header + "".join(blocks)), encoding="utf-8"
-        )
+        text = "".join(blocks)
+        chunks = re.split(r"(?=^### )", text, flags=re.M)
+        preamble, entries = chunks[0], [c for c in chunks[1:] if c.strip()]
+        pages = [entries[k:k + PAGE_ENTRIES] for k in range(0, len(entries), PAGE_ENTRIES)] or [[]]
+        for idx, page in enumerate(pages, 1):
+            nav = ['<p class="nav">']
+            if idx > 1:
+                nav.append(f'<a href="{key}-{idx-1}.html">← 上一页</a>')
+            nav.append(f'<a href="index.html">目录</a>')
+            if idx < len(pages):
+                nav.append(f'<a href="{key}-{idx+1}.html">下一页 →</a>')
+            nav.append("</p>")
+            body = "".join(page)
+            page_md = header + f"## {key}（第 {idx} / {len(pages)} 页）\n\n" + "".join(nav) + "\n" + body
+            (out_dir / f"{key}-{idx}.html").write_text(convert_md_to_html(page_md), encoding="utf-8")
+        month_pages[key] = len(pages)
 
     rows = []
     for key in sorted(by_month, reverse=True):
         y, mo = key.split("-")
         rows.append(
-            f'<li><a href="{key}.html">{y} 年 {int(mo)} 月</a> '
-            f'<span class="meta">{counts.get(key, 0)} 篇</span></li>'
+            f'<li><a href="{key}-1.html">{y} 年 {int(mo)} 月</a> '
+            f'<span class="meta">{month_pages.get(key, 0)} 页</span></li>'
         )
     latest = re.search(r"## 更新: ([0-9\- :]+)", md_content)
     latest_txt = latest.group(1) if latest else ""
@@ -222,7 +234,7 @@ a:hover { text-decoration: underline; }
 .note { color: #666; font-size: 0.9em; }
 </style></head><body>
 <h1>IACR ePrint 论文摘要 · __YEAR__</h1>
-<p class="note">按月分页，打开更快。最近更新：__LATEST__。</p>
+<p class="note">按月和分页组织，单页不超过 60 条。最近更新：__LATEST__。</p>
 <ul>
 __ROWS__
 </ul>
@@ -230,4 +242,4 @@ __ROWS__
 </body></html>
 """.replace("__YEAR__", year).replace("__LATEST__", latest_txt).replace("__ROWS__", chr(10).join(rows))
     (out_dir / "index.html").write_text(index, encoding="utf-8")
-    logger.info("monthly pages written: %d months", len(by_month))
+    logger.info("monthly pages written: %d months", len(month_pages))
