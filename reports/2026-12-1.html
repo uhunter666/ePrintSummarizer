@@ -98,6 +98,28 @@ code {
 <hr />
 <h2>2026-12（第 1 / 6 页）</h2>
 <p class="nav"><a href="index.html">目录</a><a href="2026-12-2.html">下一页 →</a></p>
+<section class="paper"><h3>[2026/3354] A Key-Recovery Attack on HGIDH via the Public Adjoint Kernel</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Hiro Nakanishi</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3354">论文</a> | <a href="https://eprint.iacr.org/2026/3354.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 HGIDH 协议，利用公钥验证的独立性条件及伴随同态核性质，将秘密胶合核恢复转化为已知核的伴随同态计算问题。</p>
+<p><strong>关键结果:</strong> 在预期多项式时间内恢复常数量级的候选秘密胶合核，比特复杂度为 O((a²+at) poly(log p))，可处理任意最大各向同性 2-挠度核。</p>
+<p><strong>创新点:</strong> 相对 HGIDH 协议：属于新工具类，具体是利用公钥验证条件与伴随同态核性质构建经典拉斯维加斯算法进行密钥恢复。</p>
+<p><strong>实际价值:</strong> 需工程化：可直接应用于评估 HGIDH 等基于高次超椭圆胶合的同态密码方案的实际安全性。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<h2>更新: 2026-12-17 14:48</h2>
+<p><em>新增 99 篇论文 (编号 3236--3353)</em></p>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3257] Breaking LBSP, a Lattice-Based Batch-Verifiable Signature Scheme for VANETs</h3>
 <ul>
 <li>
@@ -1444,25 +1466,6 @@ code {
 <p><strong>主要贡献:</strong> 本文在诚实多数及最大流式设置下，提出了避免生成相关随机性的批量乘法过程，并基于打包秘密共享设计了加法与重共享门电路的 O(1) 摊销通信方案。</p>
 <p><strong>达到效果:</strong> 构建的 Helios 协议在半诚实设定下实现了仅含乘法电路时与非流式 ATLAS 相当的 4n 域元素通信成本，同时在流式设定中为加法和重共享操作提供了常数级摊销通信效率。</p>
 <p><strong>技术梗概:</strong> 核心技术包括利用稀疏打包共享管理层间边界、对齐打包共享优化层内结构，以及改进恶意安全模型下的原有技术以构建鲁棒的 Helios 协议。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3295] From Sail Bytes to ELF Bytes: End-to-End Constant-Time X25519 on RV64IM</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Keiya Komine</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3295">论文</a> | <a href="https://eprint.iacr.org/2026/3295.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 在缺乏条件移动指令的 RV64IM 架构处理器上，使用 GCC 14.2.0 -O3 编译无分支 C 语言密码学代码会在 OpenSSL 和 libsodium 中引入依赖密钥的分支，导致侧信道泄露；而现有的手工汇编证明方法往往需要牺牲编译器信任度或依赖未经验证的 ISA 模型。</p>
-<p><strong>主要贡献:</strong> 本文提出了一种基于 Lean 4 的端到端恒定时间 X25519 实现，通过内核 Sail-bytes 验证器对声明、解码及递归保护进行认证，并在仅依赖 Lean 三个标准公理的前提下完成了从语义到机器码的全链条形式化证明。</p>
-<p><strong>达到效果:</strong> 该 7,776 字节的无重定位位置无关库在变量基点标量乘法运算中，相比四种 C 语言基线基准减少了 7.3% 至 48.6% 的指令数，且其二元代码体积较 OpenSSL 和 libsodium 分别缩小了 6.1 倍和 6.3 倍。</p>
-<p><strong>技术梗概:</strong> 研究采用了 Sail-bytes 声明固定、通用解码、有界三阶段部分求值及运行时辅助函数等技术，并通过提升语法内存写入标签至恒定时间观察调度表，证明了每一步指令均满足统一的冯·诺依曼直播 RAM 取指特性。</p>
 </blockquote>
 <hr /></section>
 </body>

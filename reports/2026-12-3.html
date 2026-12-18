@@ -98,6 +98,28 @@ code {
 <hr />
 <h2>2026-12（第 3 / 6 页）</h2>
 <p class="nav"><a href="2026-12-2.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-4.html">下一页 →</a></p>
+<section class="paper"><h3>[2026/3186] Every Draw Counts: Implementing and Formally Verifying Modular, Adaptively Secure Stake-Based Threshold Multisignatures</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Wuyunsiqin, Pyrros Chaidos, Pooya Farshim, Denis Firsov, Jia Liu, Raphael Toledo, Bingsheng Zhang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Stake-based threshold multisignatures, proof of stake, adaptive security, implementation, formal verification.</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3186">论文</a> | <a href="https://eprint.iacr.org/2026/3186.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 基于权益的证书使轻客户端能够验证权益证明账本而无需重放历史记录，但自适应 adversary 可利用随机抽奖机制的不利结果进行攻击。</p>
+<p><strong>主要贡献:</strong> 本文提出了一个用于构建基于 STMS 的模块化框架，定义了针对有界敌手权益分数的适应性不可伪造性及最小诚实权益分数的正确性，并引入了“抽奖不可研磨”这一中间安全概念以消除随机预言机和 SNARK 电路中的理想预言机依赖。</p>
+<p><strong>达到效果:</strong> 在随机预言机模型下证明了抽奖不可研磨的累积界限，并结合默克尔承诺消除了界限中的平方根损失，同时实现了 Schnorr 和 BLS 方案且避免了重放攻击带来的主要开销。</p>
+<p><strong>技术梗概:</strong> 该框架基于多签、密钥哈希、向量承诺及证明系统构建，利用 PLONK 在 Rust 中实现 Schnorr 方案并借助 Jubjub 曲线与 Poseidon 哈希函数优化电路规模。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3187] A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm</h3>
 <ul>
 <li>
@@ -1377,28 +1399,6 @@ code {
 <p><strong>主要贡献:</strong> 本文首次提出了一种完全基于随机预言机的 NP 见证加密构造，该方案结合了 Merkle 谜题与从电路可满足性到纠错码综合征解码的归约技术。</p>
 <p><strong>达到效果:</strong> 所提出的方案实现了近二次的工作差距：诚实方与解密方的时间复杂度为多项式级 $O(T)$，而任何在 $T^{2-\varepsilon}$ 次查询限制下的经典攻击者即便拥有无限计算能力也仅有可忽略的优势。</p>
 <p><strong>技术梗概:</strong> 该构造利用 Merkle 谜题机制并结合电路可满足性到综合征解码的归约技术，在随机预言机模型下实现了针对多项式时间攻击者的可提取性安全保证。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3126] Rheo: One-Sided Scalar Clipping for Communication-Efficient Secret-Shared DP-SGD</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Ge Gao, Haining Yu, Xiang Li, Dongyang Zhan</p>
-</li>
-<li>
-<p><strong>分类:</strong> Applications</p>
-</li>
-<li>
-<p><strong>关键词:</strong> differential privacy, DP-SGD, secure two-party computation, secret sharing, private training, gradient clipping</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3126">论文</a> | <a href="https://eprint.iacr.org/2026/3126.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 在现有的秘密共享差分隐私训练协议中，逐样本梯度裁剪因需显式构建所有梯度而导致通信开销随批次大小和参数量线性增长，成为主要性能瓶颈。</p>
-<p><strong>主要贡献:</strong> 本文提出了 Rheo 协议，一种针对全连接层主导模型的高效两方裁剪方案，通过利用 Beaver 乘法已公开的掩码值精确计算逐样本范数，并利用矩阵乘积完成裁剪梯度的求和而无需显式构建梯度数据。</p>
-<p><strong>达到效果:</strong> 在 CIFAR-10 数据集上，Rheo 相比现有协议将裁剪阶段的通信量降低了至少 45 倍，广域网批次处理时间减少了至少 7 倍，同时模型精度仅损失不到 0.5 个百分点。</p>
-<p><strong>技术梗概:</strong> 该协议采用单次批处理比较确定范数范围并构建因子的线性下界替代迭代平方根求逆操作，利用较小的裁剪边界吸收定点舍入误差以确保敏感度控制在常数 C 以内。</p>
 </blockquote>
 <hr /></section>
 </body>

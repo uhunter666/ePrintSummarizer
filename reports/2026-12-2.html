@@ -98,6 +98,25 @@ code {
 <hr />
 <h2>2026-12（第 2 / 6 页）</h2>
 <p class="nav"><a href="2026-12-1.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-3.html">下一页 →</a></p>
+<section class="paper"><h3>[2026/3295] From Sail Bytes to ELF Bytes: End-to-End Constant-Time X25519 on RV64IM</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Keiya Komine</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3295">论文</a> | <a href="https://eprint.iacr.org/2026/3295.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 在缺乏条件移动指令的 RV64IM 架构处理器上，使用 GCC 14.2.0 -O3 编译无分支 C 语言密码学代码会在 OpenSSL 和 libsodium 中引入依赖密钥的分支，导致侧信道泄露；而现有的手工汇编证明方法往往需要牺牲编译器信任度或依赖未经验证的 ISA 模型。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种基于 Lean 4 的端到端恒定时间 X25519 实现，通过内核 Sail-bytes 验证器对声明、解码及递归保护进行认证，并在仅依赖 Lean 三个标准公理的前提下完成了从语义到机器码的全链条形式化证明。</p>
+<p><strong>达到效果:</strong> 该 7,776 字节的无重定位位置无关库在变量基点标量乘法运算中，相比四种 C 语言基线基准减少了 7.3% 至 48.6% 的指令数，且其二元代码体积较 OpenSSL 和 libsodium 分别缩小了 6.1 倍和 6.3 倍。</p>
+<p><strong>技术梗概:</strong> 研究采用了 Sail-bytes 声明固定、通用解码、有界三阶段部分求值及运行时辅助函数等技术，并通过提升语法内存写入标签至恒定时间观察调度表，证明了每一步指令均满足统一的冯·诺依曼直播 RAM 取指特性。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3296] Synthesizing Low-Depth Circuits of Linear Layers</h3>
 <ul>
 <li>
@@ -1337,28 +1356,6 @@ code {
 <p><strong>主要贡献:</strong> 本文提出了一种基于秘密共享输出型 oblivious programmable PRF 的高效 FPSI 协议，主要利用廉价的对称密钥操作来构建核心原语。此外，通过引入前缀技术，将协议复杂度对距离阈值 $\delta$ 的依赖从线性降低至对数级别，特别适用于大阈值场景。</p>
 <p><strong>达到效果:</strong> 实验结果表明，所提出的协议在集合大小、维度及距离阈值等所有参数设置下，均能实现与集合规模、维度及阈值成线性的通信和计算复杂度，且性能显著优于现有最先进方案。</p>
 <p><strong>技术梗概:</strong> 核心技术包括构建支持秘密共享输出的 oblivious programmable PRF 以替代昂贵的同态加密运算，并采用前缀技术优化对距离阈值的依赖关系。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3186] Every Draw Counts: Implementing and Formally Verifying Modular, Adaptively Secure Stake-Based Threshold Multisignatures</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Wuyunsiqin, Pyrros Chaidos, Pooya Farshim, Denis Firsov, Jia Liu, Raphael Toledo, Bingsheng Zhang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Stake-based threshold multisignatures, proof of stake, adaptive security, implementation, formal verification.</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3186">论文</a> | <a href="https://eprint.iacr.org/2026/3186.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 基于权益的证书使轻客户端能够验证权益证明账本而无需重放历史记录，但自适应 adversary 可利用随机抽奖机制的不利结果进行攻击。</p>
-<p><strong>主要贡献:</strong> 本文提出了一个用于构建基于 STMS 的模块化框架，定义了针对有界敌手权益分数的适应性不可伪造性及最小诚实权益分数的正确性，并引入了“抽奖不可研磨”这一中间安全概念以消除随机预言机和 SNARK 电路中的理想预言机依赖。</p>
-<p><strong>达到效果:</strong> 在随机预言机模型下证明了抽奖不可研磨的累积界限，并结合默克尔承诺消除了界限中的平方根损失，同时实现了 Schnorr 和 BLS 方案且避免了重放攻击带来的主要开销。</p>
-<p><strong>技术梗概:</strong> 该框架基于多签、密钥哈希、向量承诺及证明系统构建，利用 PLONK 在 Rust 中实现 Schnorr 方案并借助 Jubjub 曲线与 Poseidon 哈希函数优化电路规模。</p>
 </blockquote>
 <hr /></section>
 </body>

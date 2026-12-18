@@ -98,6 +98,31 @@ code {
 <hr />
 <h2>2026-12（第 5 / 6 页）</h2>
 <p class="nav"><a href="2026-12-4.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-6.html">下一页 →</a></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3054] BIFOLD: Memory-Efficient Homomorphic CNN Inference over Bivariate Rings</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Rostin Shokri, Nektarios Georgios Tsoutsos</p>
+</li>
+<li>
+<p><strong>分类:</strong> Applications</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Fully homomorphic encryption, functional bootstrapping, bivariate rings, privacy-preserving machine learning</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3054">论文</a> | <a href="https://eprint.iacr.org/2026/3054.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 全同态加密（FHE）虽能实现卷积神经网络（CNN）的隐私推理，但庞大的评估密钥严重阻碍了其实际部署。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种利用精确三角恒等式进行指数次复位的新型方法，并结合 GL 双变量环结构实现了紧凑明文表示与卷积融合复位操作。</p>
+<p><strong>达到效果:</strong> 在 $N=2^{15}$ 的环阶下，ResNet-20 推理延迟为 127.8 ms，较现有最快基线 RBOOT 提升 2.19 倍，且评估密钥规模缩小 6.1 倍。</p>
+<p><strong>技术梗概:</strong> 研究采用低深度高效功能复位处理密集输入，并通过种子掩码多项式将密钥压缩至 0.84 GB，显著提升了隐私机器学习系统的实用性。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3056] Security Analysis of Homogeneous MQ-Based Post-Quantum Signature Schemes</h3>
 <ul>
 <li>
@@ -1322,25 +1347,6 @@ code {
 <p><strong>主要贡献:</strong> 本文提出计算公平交换框架，在通用构造下实现联合计算的通用可组合（UC）安全公平性，并针对隐匿伪随机函数提供专用构造以支持私有集交集应用。</p>
 <p><strong>达到效果:</strong> 原型系统相比底层承诺集合 PSI 基线仅增加 13-19% 的隐匿评估时间，额外通信开销低于 0.1%，同时确保买方仅在卖方获得可执行付款请求时获取输出。</p>
 <p><strong>技术梗概:</strong> 采用通用构造与专用构造结合的设计，利用承诺集技术与隐匿伪随机函数实现计算公平交换，并在私有集交集场景中验证其实用性。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3094] The Cost of Additive Reconstruction for Sparse Function Secret Sharing</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Tianpei Lu, Cong Wang, Kui Ren</p>
-</li>
-<li>
-<p><strong>分类:</strong> Foundations</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3094">论文</a> | <a href="https://eprint.iacr.org/2026/3094.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 函数秘密共享（FSS）允许将函数编码为两个密钥，使得每个持有者无法单独获取函数信息，而通过加法重构可恢复函数值。</p>
-<p><strong>主要贡献:</strong> 本文针对稀疏函数在统计隐私下的最优密钥长度给出了紧确界，并证明了其下界依赖于耦合密钥路径的熵保持性质；同时揭示了交互通信对存储需求的改善作用及单向函数与计算隐私方案的关系。</p>
-<p><strong>达到效果:</strong> 在非交互式设置中，当参数为 $N=2^{32}$、$k=256$、$B=t=32$ 且 $\epsilon=2^{-16}$ 时，所需非交互密钥超过 80 MiB；而六轮交互协议仅需每方 2,520 字节私有状态即可支持所有乘法三元组。</p>
-<p><strong>技术梗概:</strong> 研究结合了统计隐私分析、稀疏目标分布采样以及基于随机游走耦合的熵保持构造，并区分了非交互式与交互式重构在存储复杂度上的本质差异。</p>
 </blockquote>
 <hr /></section>
 </body>
