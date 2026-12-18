@@ -29,6 +29,12 @@ class Summary(BaseModel):
     contributions: str = ""
     results: str = ""
     techniques: str = ""
+    # v2 (2026-12-18): five-dimension template
+    core_idea: str = ""
+    key_results: str = ""
+    novelty: str = ""
+    value: str = ""
+    opportunities: str = ""
 
 
 class PaperWithSummary(BaseModel):

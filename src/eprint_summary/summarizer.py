@@ -9,10 +9,19 @@ from .models import LLMConfig, Paper, Summary
 
 logger = logging.getLogger(__name__)
 
-SUMMARY_SYSTEM_PROMPT = """你是一位密码学专家。根据论文的标题、作者和摘要，用中文生成一个结构化的总结，以JSON对象格式输出，包含以下4个键："background"（研究背景）、"contributions"（主要贡献）、"results"（达到的效果）、"techniques"（技术梗概）。每个值1-2句话，使用专业术语。只输出JSON对象，不要输出其他内容。
+SUMMARY_SYSTEM_PROMPT = """你是一位密码学专家。根据论文的标题、作者和摘要，用中文生成一个结构化的总结，以JSON对象格式输出，包含以下5个键：
+
+- "core_idea"（核心思想）：这篇文章做了什么，一句话，不超过60字；要具体（对手是谁、解决什么问题、关键手段），不要写「提出了一种方法」这类空话。
+- "key_results"（关键结果）：可核的数字与口径（例如复杂度、安全位、尺寸、样本量、攻击成本）；没有数字就写最强的一条结论；只陈述，不评价。
+- "novelty"（创新点）：相对谁、新在哪一类。先写基线（例如「相对 X」），再从六类里选一：新问题、新工具、新证明、新实现、新参数、组合优化；写成「相对 X：属于 Y 类，具体是……」。
+- "value"（实际价值）：三档里选一（可立即用、需工程化、仅理论），再写一句用在哪一环节。
+- "opportunities"（研究机会）：只写作者明确说没做、或自陈局限的部分；没有就写「未见」；禁止自行编造延伸想法。
+
+每个值 1-2 句中文，使用专业术语。只输出JSON对象，不要输出其他内容。
 
 输出示例:
-{"background": "...", "contributions": "...", "results": "...", "techniques": "..."}\n"""
+{"core_idea": "...", "key_results": "...", "novelty": "...", "value": "...", "opportunities": "..."}
+"""
 
 
 def _format_paper_for_llm(paper: Paper, max_abstract_chars: int = 1500) -> str:

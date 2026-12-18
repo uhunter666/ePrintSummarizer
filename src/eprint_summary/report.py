@@ -49,14 +49,25 @@ def _format_paper_entry(pws: PaperWithSummary) -> str:
 
     # Summary
     lines.append("")
-    if summary.background:
-        lines.append(f"> **研究背景:** {summary.background}\n>")
-    if summary.contributions:
-        lines.append(f"> **主要贡献:** {summary.contributions}\n>")
-    if summary.results:
-        lines.append(f"> **达到效果:** {summary.results}\n>")
-    if summary.techniques:
-        lines.append(f"> **技术梗概:** {summary.techniques}")
+    if summary.core_idea:
+        lines.append(f"> **核心思想:** {summary.core_idea}\n>")
+        if summary.key_results:
+            lines.append(f"> **关键结果:** {summary.key_results}\n>")
+        if summary.novelty:
+            lines.append(f"> **创新点:** {summary.novelty}\n>")
+        if summary.value:
+            lines.append(f"> **实际价值:** {summary.value}\n>")
+        if summary.opportunities:
+            lines.append(f"> **研究机会:** {summary.opportunities}")
+    else:
+        if summary.background:
+            lines.append(f"> **研究背景:** {summary.background}\n>")
+        if summary.contributions:
+            lines.append(f"> **主要贡献:** {summary.contributions}\n>")
+        if summary.results:
+            lines.append(f"> **达到效果:** {summary.results}\n>")
+        if summary.techniques:
+            lines.append(f"> **技术梗概:** {summary.techniques}")
 
     lines.append("\n---\n")
 
