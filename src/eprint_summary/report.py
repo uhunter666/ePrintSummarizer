@@ -203,19 +203,36 @@ def _write_monthly_pages(md_path: Path, md_content: str) -> None:
     out_dir = md_path.parent
     month_pages = {}
     for key, blocks in by_month.items():
-        text = "".join(blocks)
-        chunks = re.split(r"(?=^### )", text, flags=re.M)
-        preamble, entries = chunks[0], [c for c in chunks[1:] if c.strip()]
-        pages = [entries[k:k + PAGE_ENTRIES] for k in range(0, len(entries), PAGE_ENTRIES)] or [[]]
+        # 每个批次拆成“批头（更新日期 + 新增篇数）+ 条目”，批头必须跟着条目一起进页面
+        groups = []
+        for b in blocks:
+            chunks = re.split(r"(?=^### )", b, flags=re.M)
+            head = chunks[0].strip("\n")
+            ents = [c for c in chunks[1:] if c.strip()]
+            groups.append((head, ents))
+        items = [(head, e) for head, ents in groups for e in ents]
+        pages = [items[k:k + PAGE_ENTRIES] for k in range(0, len(items), PAGE_ENTRIES)] or [[]]
+        printed_heads = set()
         for idx, page in enumerate(pages, 1):
             nav = ['<p class="nav">']
             if idx > 1:
                 nav.append(f'<a href="{key}-{idx-1}.html">← 上一页</a>')
-            nav.append(f'<a href="index.html">目录</a>')
+            nav.append('<a href="index.html">目录</a>')
             if idx < len(pages):
                 nav.append(f'<a href="{key}-{idx+1}.html">下一页 →</a>')
             nav.append("</p>")
-            body = "".join(page)
+            parts_body = []
+            last_head = None
+            for head, e in page:
+                if head != last_head:
+                    shown = head
+                    if head in printed_heads:
+                        shown = head.replace("## 更新:", "## 更新（续）:", 1)
+                    parts_body.append(shown + "\n\n")
+                    printed_heads.add(head)
+                    last_head = head
+                parts_body.append(e)
+            body = "".join(parts_body)
             page_md = header + f"## {key}（第 {idx} / {len(pages)} 页）\n\n" + "".join(nav) + "\n" + body
             (out_dir / f"{key}-{idx}.html").write_text(convert_md_to_html(page_md), encoding="utf-8")
         month_pages[key] = len(pages)
@@ -229,6 +246,9 @@ def _write_monthly_pages(md_path: Path, md_content: str) -> None:
         )
     latest = re.search(r"## 更新: ([0-9\- :]+)", md_content)
     latest_txt = latest.group(1) if latest else ""
+    cnt = re.search(r"\*新增 (\d+) 篇论文", md_content)
+    if cnt:
+        latest_txt = f"{latest_txt}（本次新增 {cnt.group(1)} 篇）"
     index = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
