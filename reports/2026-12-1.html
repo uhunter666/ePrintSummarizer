@@ -112,16 +112,18 @@ code {
 <p><strong>分类:</strong> Cryptographic protocols</p>
 </li>
 <li>
+<p><strong>关键词:</strong> Private Set Intersection, Succinct Oblivious Pseudorandom Function, Set Reconciliation</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3454">论文</a> | <a href="https://eprint.iacr.org/2026/3454.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "针对半诚实 PSI 场景，利用简洁 oblivious pseudorandom 函数与 VOLE 协议构建模块化蓝图，实现通信量随对称差集大小自适应缩小的常数轮次协议。",<br />
-"key_results": "在 $2^{24}$ 元素集合规模下，相比 volePSI 的 551 MB 通信量，本方案实现了基于实例依赖的通信压缩；理论复杂度为 $\mathcal{O}(\mathsf{poly}(\kappa) \cdot f(n) + t \cdot (\lambda + \lg n))$。",<br />
-"novelty": "相对 Ghosh 和 Simkin (CR</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 提出一种基于 succinct oblivious pseudorandom function 的半诚实 PSI 协议，利用单轮 sketch 估算对称差并动态选择非隐私集合协调或直接交换，实现通信量随交集大小自适应缩减。</p>
+<p><strong>关键结果:</strong> 在 2^24 元素规模下，相比 volePSI 的 551 MB 通信量，本方案显著降低开销；理论复杂度为 O(poly(kappa) * f(n) + t * (lambda + lg n))，其中 f(n) 在 Ring-LWE 下为 lg^2 n，QR/DCR 下为 n^(2/3)。</p>
+<p><strong>创新点:</strong> 相对 Ghosh and Simkin (CRYPTO '19)：属于组合优化类，通过实例依赖通信蓝图将半诚实 PSI 的轮数降至常数级并实现通信量随交集增长而缩减。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要低延迟且数据重叠度高的隐私集合求交场景，直接替代现有高开销方案。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3455] SQUID: Efficient Verifiable FHE Beyond RNS</h3>
@@ -611,7 +613,7 @@ code {
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3515] Rounding the Security in HAETAE’s Hyperball Sampler</h3>
 <ul>
 <li>
-<p><strong>匹配关键字:</strong> post-quantum</p>
+<p><strong>匹配关键字:</strong> lattice, post-quantum</p>
 </li>
 <li>
 <p><strong>作者:</strong> Hyeongmin Choe, Julien Devevey</p>
@@ -620,17 +622,18 @@ code {
 <p><strong>分类:</strong> Implementation</p>
 </li>
 <li>
+<p><strong>关键词:</strong> haetae, lattice-based cryptography, rejection sampling, hyperball sampler, discrete gaussian sampling</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3515">论文</a> | <a href="https://eprint.iacr.org/2026/3515.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "针对 HAETAE 后量子签名方案定点实现中采样器的安全分析缺口，利用 Rényi 散度证明在特定约束下仅损失至多 3 比特安全性并提供修复方案。",<br />
-"key_results": "在满足四个特定约束条件下，实现相对于理想离散化框架的安全性损失不超过 3 比特；修复方案保持密钥和签名尺寸不变。",<br />
-"novelty": "相对 HAETAE 团队：属于新证明类，首次利用 Rényi 散度（$R_a$ 与 $R_\infty$）完成定点实现的端到端可证明安全分析并填补精度选择带来的四个分析缺口。",<br />
-"value": "可立即用：已部署于 HAETAE v1.2</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对 HAETAE 后量子签名方案定点实现中采样器的四个安全分析缺口，利用 Rényi 散度证明在特定约束下安全性损失不超过 3 比特，并提供修复方案。</p>
+<p><strong>关键结果:</strong> 在满足四项具体约束条件下，实现方案相对于理想离散化框架的安全性损失上限为 3 比特；修复方案保持密钥与签名尺寸不变，且已纳入 HAETAE v1.2.0 及 v1.2.1 版本。</p>
+<p><strong>创新点:</strong> 相对 HAETAE 团队原有定点实现分析：属于新证明类，具体是利用 $R_a$ 和 $R_\infty$ Rényi 散度首次完成该方案定点实现的端到端严格可证安全分析。</p>
+<p><strong>实际价值:</strong> 可立即用：直接应用于 HAETAE v1.2.0/v1.2.1 版本的密钥生成与签名流程，确保工程部署满足理论安全要求。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及或自陈的局限性，如针对其他后量子方案采样器的通用性分析或更高精度算术下的潜在风险。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3518] When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces</h3>
@@ -668,13 +671,18 @@ code {
 <p><strong>分类:</strong> Attacks and cryptanalysis</p>
 </li>
 <li>
+<p><strong>关键词:</strong> Number Field Sieve, Finite Fields, Discrete Log, Cryptanalysis</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3521">论文</a> | <a href="https://eprint.iacr.org/2026/3521.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {"core_idea": "针对大特征二次域$\mathbb{F}<em>{p^2}$上的离散对数问题，提出单域惰性指数NFS算法，通过强制$p$进入局部方程阶指数消除第二数域。", "key_results": "在一般素数下将复杂度降至$L_Q[1/3, 1.7472]$，在$\ell^e$-Sylow子群上利用陷阱门进一步降至$L_Q[1/3, 1.2114]$，并在Lean中验证了136位$\mathbb{F}</em>{p^2}$的一般素数。", "novelty": "相对传统双域NFS：属于新工具类，具体是利用单域局部方程阶指数结构构建惰性索引陷阱门以移除第二数域。", "value": "</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对大特征二次域 F_{p^2} 离散对数问题，提出单域惰性指数 NFS 算法，通过强制素数 p 进入局部方程阶指数并消除第二数域，结合 Lean 4.28.0 形式化验证实现攻击。</p>
+<p><strong>关键结果:</strong> 通用素数下复杂度降至 L_Q[1/3, ~1.7472]，针对 G_{l^e} 子群的指数形式后门降至 L_Q[1/3, ~1.2114]（对应基 p 为 L_p[1/3, 1.5263]），已验证至 136 位 F_{p^2}*。</p>
+<p><strong>创新点:</strong> 相对传统双域 NFS：属于新工具类，利用单域局部最大阶与惰性素数构造，结合指数形式后门机制实现复杂度显著降低。</p>
+<p><strong>实际价值:</strong> 需工程化：适用于密码分析环节中对二次域离散对数问题的实际攻击场景，特别是针对特定子群的后门利用。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3523] Shannon Rate Seeded Codes from Indistinguishability Obfuscation</h3>
@@ -1153,9 +1161,11 @@ code {
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {"core_ "核心思想": "针对 uBlock 分组密码家族，利用积分界限、固定密钥差分及 SAT 搜索等多元方法，验证并收紧了 256/128 位变体的安全轮数与线性迹界限。", "key_results": "uBlock-256 无平凡明文立方能在 11 轮及以上证明输出位平衡；SAT 搜索证实其单条线性迹在 15 轮后无效（比设计者界限少一轮）；uBlock-128 相关密钥特征权重至少为 136。", "novelty": "相对 uBlock 原设计分析：属于组合优化类，通过松弛匹配规则融合前后向划分轨迹，并引入准差分分析与 SAT 搜索以改进原有界限。", "value":</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对 uBlock 分组密码族，利用积分极限、固定密钥差分及 SAT 搜索等方法，验证了 256 位变体在 11 轮以上无非平凡明文立方平衡输出，并修正了设计者关于线性迹的界限。</p>
+<p><strong>关键结果:</strong> uBlock-256 无单条线性迹在 15 轮外有用（比设计者界限少一轮）；uBlock-128 确认 32 个九轮维度 127 立方具有平衡末位；全 uBlock-128/128 相关密钥特征权重至少为 136。</p>
+<p><strong>创新点:</strong> 相对 uBlock 设计者：属于组合优化类，通过松弛匹配规则结合前后向划分轨迹生成见证，并利用 SAT 搜索改进线性迹界限及分析独立轮密钥模型下的固定密钥变异。</p>
+<p><strong>实际价值:</strong> 需工程化：为 uBlock-256/128 的侧信道与相关密钥攻击提供精确安全边界及设计者界限修正依据。</p>
+<p><strong>研究机会:</strong> 未见：作者未对更长积分区分器存在性进行完整证明，且独立轮密钥模型下除两轮示例外未建立实际密钥调度下的分布结论。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3479] Pluggable Anonymous Credentials</h3>
@@ -1359,13 +1369,18 @@ code {
 <p><strong>分类:</strong> Attacks and cryptanalysis</p>
 </li>
 <li>
+<p><strong>关键词:</strong> Keccak-f, Ascon, Xoodoo, Gaston, zero-sum partition, inside-out distinguisher, division property, linear structure</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3493">论文</a> | <a href="https://eprint.iacr.org/2026/3493.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error\nROCm error: unspecified launch failure"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 利用自由层间的度计数与加权轮线性型交集，将 Keccak-f[1600] 等置换的零和分区单元尺寸压缩至设计阈值 2^800 以下。</p>
+<p><strong>关键结果:</strong> 针对 Keccak-f[1600] 的 17 轮构造出单元大小为 2^730 的零和分区，低于设计师设定的 2^800 安全界限。</p>
+<p><strong>创新点:</strong> 相对现有 Todo 划分属性等基线：属于新工具类，首创在自由 S 盒层间双向跨维度计数及加权轮下的拟阵交集最优权重分配方法。</p>
+<p><strong>实际价值:</strong> 需工程化：为评估海绵构造中内态不可直接选择特性对安全性的实际保护边界提供量化依据。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及针对其他具体置换变体或更高轮数（如 24 轮）的扩展应用可能性。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3494] Approaching Capacity in Reed–Solomon IOPs with a Single Rabin Fingerprint</h3>

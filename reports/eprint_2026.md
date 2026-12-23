@@ -17,16 +17,20 @@
 
 - **分类:** Cryptographic protocols
 
+- **关键词:** Private Set Intersection, Succinct Oblivious Pseudorandom Function, Set Reconciliation
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3454) | [PDF](https://eprint.iacr.org/2026/3454.pdf)
 
 
-> **研究背景:** {
-"core_idea": "针对半诚实 PSI 场景，利用简洁 oblivious pseudorandom 函数与 VOLE 协议构建模块化蓝图，实现通信量随对称差集大小自适应缩小的常数轮次协议。",
-"key_results": "在 $2^{24}$ 元素集合规模下，相比 volePSI 的 551 MB 通信量，本方案实现了基于实例依赖的通信压缩；理论复杂度为 $\mathcal{O}(\mathsf{poly}(\kappa) \cdot f(n) + t \cdot (\lambda + \lg n))$。",
-"novelty": "相对 Ghosh 和 Simkin (CR
+> **核心思想:** 提出一种基于 succinct oblivious pseudorandom function 的半诚实 PSI 协议，利用单轮 sketch 估算对称差并动态选择非隐私集合协调或直接交换，实现通信量随交集大小自适应缩减。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在 2^24 元素规模下，相比 volePSI 的 551 MB 通信量，本方案显著降低开销；理论复杂度为 O(poly(kappa) * f(n) + t * (lambda + lg n))，其中 f(n) 在 Ring-LWE 下为 lg^2 n，QR/DCR 下为 n^(2/3)。
 >
+> **创新点:** 相对 Ghosh and Simkin (CRYPTO '19)：属于组合优化类，通过实例依赖通信蓝图将半诚实 PSI 的轮数降至常数级并实现通信量随交集增长而缩减。
+>
+> **实际价值:** 可立即用：适用于需要低延迟且数据重叠度高的隐私集合求交场景，直接替代现有高开销方案。
+>
+> **研究机会:** 未见
 
 ---
 ### [推荐] [2026/3455] SQUID: Efficient Verifiable FHE Beyond RNS
@@ -487,23 +491,26 @@
 ---
 ### [推荐] [2026/3515] Rounding the Security in HAETAE’s Hyperball Sampler
 
-- **匹配关键字:** post-quantum
+- **匹配关键字:** lattice, post-quantum
 
 - **作者:** Hyeongmin Choe, Julien Devevey
 
 - **分类:** Implementation
 
+- **关键词:** haetae, lattice-based cryptography, rejection sampling, hyperball sampler, discrete gaussian sampling
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3515) | [PDF](https://eprint.iacr.org/2026/3515.pdf)
 
 
-> **研究背景:** {
-"core_idea": "针对 HAETAE 后量子签名方案定点实现中采样器的安全分析缺口，利用 Rényi 散度证明在特定约束下仅损失至多 3 比特安全性并提供修复方案。",
-"key_results": "在满足四个特定约束条件下，实现相对于理想离散化框架的安全性损失不超过 3 比特；修复方案保持密钥和签名尺寸不变。",
-"novelty": "相对 HAETAE 团队：属于新证明类，首次利用 Rényi 散度（$R_a$ 与 $R_\infty$）完成定点实现的端到端可证明安全分析并填补精度选择带来的四个分析缺口。",
-"value": "可立即用：已部署于 HAETAE v1.2
+> **核心思想:** 针对 HAETAE 后量子签名方案定点实现中采样器的四个安全分析缺口，利用 Rényi 散度证明在特定约束下安全性损失不超过 3 比特，并提供修复方案。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在满足四项具体约束条件下，实现方案相对于理想离散化框架的安全性损失上限为 3 比特；修复方案保持密钥与签名尺寸不变，且已纳入 HAETAE v1.2.0 及 v1.2.1 版本。
 >
+> **创新点:** 相对 HAETAE 团队原有定点实现分析：属于新证明类，具体是利用 $R_a$ 和 $R_\infty$ Rényi 散度首次完成该方案定点实现的端到端严格可证安全分析。
+>
+> **实际价值:** 可立即用：直接应用于 HAETAE v1.2.0/v1.2.1 版本的密钥生成与签名流程，确保工程部署满足理论安全要求。
+>
+> **研究机会:** 未见：作者未明确提及或自陈的局限性，如针对其他后量子方案采样器的通用性分析或更高精度算术下的潜在风险。
 
 ---
 ### [推荐] [2026/3518] When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces
@@ -536,13 +543,20 @@
 
 - **分类:** Attacks and cryptanalysis
 
+- **关键词:** Number Field Sieve, Finite Fields, Discrete Log, Cryptanalysis
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3521) | [PDF](https://eprint.iacr.org/2026/3521.pdf)
 
 
-> **研究背景:** {"core_idea": "针对大特征二次域$\mathbb{F}_{p^2}$上的离散对数问题，提出单域惰性指数NFS算法，通过强制$p$进入局部方程阶指数消除第二数域。", "key_results": "在一般素数下将复杂度降至$L_Q[1/3, 1.7472]$，在$\ell^e$-Sylow子群上利用陷阱门进一步降至$L_Q[1/3, 1.2114]$，并在Lean中验证了136位$\mathbb{F}_{p^2}$的一般素数。", "novelty": "相对传统双域NFS：属于新工具类，具体是利用单域局部方程阶指数结构构建惰性索引陷阱门以移除第二数域。", "value": "
+> **核心思想:** 针对大特征二次域 F_{p^2} 离散对数问题，提出单域惰性指数 NFS 算法，通过强制素数 p 进入局部方程阶指数并消除第二数域，结合 Lean 4.28.0 形式化验证实现攻击。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 通用素数下复杂度降至 L_Q[1/3, ~1.7472]，针对 G_{l^e} 子群的指数形式后门降至 L_Q[1/3, ~1.2114]（对应基 p 为 L_p[1/3, 1.5263]），已验证至 136 位 F_{p^2}*。
 >
+> **创新点:** 相对传统双域 NFS：属于新工具类，利用单域局部最大阶与惰性素数构造，结合指数形式后门机制实现复杂度显著降低。
+>
+> **实际价值:** 需工程化：适用于密码分析环节中对二次域离散对数问题的实际攻击场景，特别是针对特定子群的后门利用。
+>
+> **研究机会:** 未见
 
 ---
 ### [推荐] [2026/3523] Shannon Rate Seeded Codes from Indistinguishability Obfuscation
@@ -996,10 +1010,15 @@
 - **链接:** [论文](https://eprint.iacr.org/2026/3476) | [PDF](https://eprint.iacr.org/2026/3476.pdf)
 
 
-> **研究背景:** {"core_ "核心思想": "针对 uBlock 分组密码家族，利用积分界限、固定密钥差分及 SAT 搜索等多元方法，验证并收紧了 256/128 位变体的安全轮数与线性迹界限。", "key_results": "uBlock-256 无平凡明文立方能在 11 轮及以上证明输出位平衡；SAT 搜索证实其单条线性迹在 15 轮后无效（比设计者界限少一轮）；uBlock-128 相关密钥特征权重至少为 136。", "novelty": "相对 uBlock 原设计分析：属于组合优化类，通过松弛匹配规则融合前后向划分轨迹，并引入准差分分析与 SAT 搜索以改进原有界限。", "value":
+> **核心思想:** 针对 uBlock 分组密码族，利用积分极限、固定密钥差分及 SAT 搜索等方法，验证了 256 位变体在 11 轮以上无非平凡明文立方平衡输出，并修正了设计者关于线性迹的界限。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** uBlock-256 无单条线性迹在 15 轮外有用（比设计者界限少一轮）；uBlock-128 确认 32 个九轮维度 127 立方具有平衡末位；全 uBlock-128/128 相关密钥特征权重至少为 136。
 >
+> **创新点:** 相对 uBlock 设计者：属于组合优化类，通过松弛匹配规则结合前后向划分轨迹生成见证，并利用 SAT 搜索改进线性迹界限及分析独立轮密钥模型下的固定密钥变异。
+>
+> **实际价值:** 需工程化：为 uBlock-256/128 的侧信道与相关密钥攻击提供精确安全边界及设计者界限修正依据。
+>
+> **研究机会:** 未见：作者未对更长积分区分器存在性进行完整证明，且独立轮密钥模型下除两轮示例外未建立实际密钥调度下的分布结论。
 
 ---
 ### [2026/3479] Pluggable Anonymous Credentials
@@ -1196,13 +1215,20 @@
 
 - **分类:** Attacks and cryptanalysis
 
+- **关键词:** Keccak-f, Ascon, Xoodoo, Gaston, zero-sum partition, inside-out distinguisher, division property, linear structure
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3493) | [PDF](https://eprint.iacr.org/2026/3493.pdf)
 
 
-> **研究背景:** [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error\nROCm error: unspecified launch failure"}]
+> **核心思想:** 利用自由层间的度计数与加权轮线性型交集，将 Keccak-f[1600] 等置换的零和分区单元尺寸压缩至设计阈值 2^800 以下。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 针对 Keccak-f[1600] 的 17 轮构造出单元大小为 2^730 的零和分区，低于设计师设定的 2^800 安全界限。
 >
+> **创新点:** 相对现有 Todo 划分属性等基线：属于新工具类，首创在自由 S 盒层间双向跨维度计数及加权轮下的拟阵交集最优权重分配方法。
+>
+> **实际价值:** 需工程化：为评估海绵构造中内态不可直接选择特性对安全性的实际保护边界提供量化依据。
+>
+> **研究机会:** 未见：作者未明确提及针对其他具体置换变体或更高轮数（如 24 轮）的扩展应用可能性。
 
 ---
 ### [2026/3494] Approaching Capacity in Reed–Solomon IOPs with a Single Rabin Fingerprint
@@ -1771,13 +1797,20 @@
 
 - **分类:** Foundations
 
+- **关键词:** List decoding, Mutual correlated agreement, Accumulator codes
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3537) | [PDF](https://eprint.iacr.org/2026/3537.pdf)
 
 
-> **研究背景:** {"core_idea": "针对随机扩展 - 累积 - 累积 (EAA) 码，证明其在固定有理速率下能以独立于域大小的行度 $O_R(L^5\ln(eL))$ 逼近广义 Singleton 界，并分析子空间约束下的互相关一致性。", "key_results": "平均半径逼近 $\frac{L}{L+1}(1-R)$；多项式组合在半径 $1-R-\epsilon$ 下实现列表大小 $O(1/\epsilon)$ 与 MCA；每符号域操作数独立于块长与域大小；MCA 误差为 $O_\ell(\min\{1,N/(\epsilon q)\})$。", "novelty": "相对传统仅处理列表
+> **核心思想:** 针对随机扩展 - 累加 - 累加（EAA）码，证明其在平均半径下逼近广义 Singleton 界，并给出仅需与域大小无关的 expander 行度构造。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在任意固定有理速率 R 和列表大小 L 下，EAA 码以高概率逼近界 (L/(L+1))(1-R)；所需 expander 行度为 O_R(L^5 ln(eL))；每符号域操作数与块长 N 及域大小 q 无关。
 >
+> **创新点:** 相对传统仅处理列表大小为 2 或直线上的互相关一致性（MCA）的 EAA 码研究：属于组合优化类，通过双累加器约束零集并联合、利用 expander 行邻域张量失效推导线性关系。
+>
+> **实际价值:** 可立即用：适用于需要大列表解码半径及高维 MCA 保证的编码系统设计与分析环节。
+>
+> **研究机会:** 未见：作者未探讨有限域较小时的常数因子优化或具体构造算法复杂度细节。
 
 ---
 ### [2026/3538] A Practical Semi-Free-Start Collision for 40-Step SHA-256
@@ -1806,17 +1839,20 @@
 
 - **分类:** Implementation
 
+- **关键词:** Cryptographic engineering, ARM, Multiprecision arithmetic
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3539) | [PDF](https://eprint.iacr.org/2026/3539.pdf)
 
 
-> **研究背景:** {
-"core_ "idea": "利用大语言模型重写符号汇编并配合寄存器分配，在 Arm 微架构上实现整数与有限域算术的高性能乘法器。",
-"key_results": "Cortex-A76 上 256 至 1048576 位整数宽度速度提升 1.48-4.80 倍；Apple M4 及 Cortex-M/M55 核心亦领先；SQIsign 验证循环节省最高 68.35%。",
-"novelty": "相对传统手工优化：属于新实现，具体是利用 LLM 自动化生成并针对多核微架构特性进行性能调优的算术库。",
-"value": "可立即用：直接替换现有库以提升 SQIsign 验证及 MIK
+> **核心思想:** 利用大语言模型重写符号汇编，结合 SLOTHY 寄存器分配与基于核心时序的搜索，为 Arm 微架构提供高速整数与有限域算术实现。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在 Cortex-A76 上，256 至 1048576 位整数宽度加速比介于 1.48×至 4.80×；MIKE 密钥交换在六个参数集下加速 1.83–2.28×；替换两条例程节省 SQIsign 验证周期最高 68.35%。
 >
+> **创新点:** 相对传统手工优化或通用库：属于新实现，具体是利用 LLM 自动化生成并针对 Arm 微架构特性定制的高性能算术代码。
+>
+> **实际价值:** 可立即用：直接集成到依赖 Arm 处理器的高速密码学协议（如 SQIsign 验证、MIKE 密钥交换）中提升吞吐量。
+>
+> **研究机会:** 未见
 
 ---
 ### [2026/3540] Comply or Disconnect: Early-Stopping Broadcast for Any Dishonest Majority
@@ -1825,17 +1861,20 @@
 
 - **分类:** Cryptographic protocols
 
+- **关键词:** Broadcast, Early-Termination, Round Optimality, Dishonest Majority
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3540) | [PDF](https://eprint.iacr.org/2026/3540.pdf)
 
 
-> **研究背景:** {
-"core_idea": "针对任意多数作恶场景，提出一种基于状态交换与倍增轮次的确定性广播协议，在诚实方数量不足时仍能保证所有诚实方在 $O(f \log f)$ 轮内终止。",
-"key_results": "当实际作恶数 $f \ge 1$ 时，每个诚实方在 $8f+2\lceil\log_2(f+1)\rceil$ 轮内终止；若 $f=0$ 则仅需 4 轮，且通信与计算复杂度均为多项式级。",
-"novelty": "相对早期容忍作恶多数的协议：属于组合优化类，通过引入每轮全状态签名机制强制作恶方服从或丧失信任，并结合 Dolev-Strong 风格的倍增轮次实现早停。",
-"va
+> **核心思想:** 针对任意多数作恶场景，提出一种基于状态交换与倍增轮次的确定性广播协议，在仅假设普通 PKI 下实现多项式通信计算。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 诚实方在 f≥1 时于 8f+2⌈log₂(f+1)⌉ 轮内终止，f=0 时仅需 4 轮；相比传统 O(min{f²,t}) 轮次显著降低延迟。
 >
+> **创新点:** 相对 Dolev-Strong 等早期协议：属于新工具类，核心创新在于设计让作恶方被迫合规或丧失信任的‘状态交换’机制。
+>
+> **实际价值:** 可立即用：适用于对终止时间敏感且无法保证诚实多数的分布式系统广播环节。
+>
+> **研究机会:** 未见
 
 ---
 ### [2026/3541] Efficient Fuzzy PSI and Its Extensions from Secret-shared Fuzzy Matching
@@ -1924,16 +1963,20 @@
 
 - **分类:** Public-key cryptography
 
+- **关键词:** discrete logarithm, pairing-based cryptography, Gaussian periods, orbit distinguisher, rational generating functions
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3546) | [PDF](https://eprint.iacr.org/2026/3546.pdf)
 
 
-> **研究背景:** {
-"core_idea": "针对配对密码体制中素数阶子群的对数问题，提出无条件立方根复杂度算法，利用轨道批处理技术将乘法陪集压缩为弗罗贝尼乌斯不变量以加速求解。",
-"key_results": "在线时间复杂度达到$\widetilde{O}(r^{1/3})$，预处理后可降至$\widetilde{O}(r^{1/4})$；在BLS12、BN等曲线上实现无光滑性假设攻击，并演示成功破解118位Cocks-Pinch挑战。",
-"novelty": "相对Gallant (2010)的轨道区分器问题：属于新工具类，具体是提出轨道批处理方法，利用有理生成函数在算术级数上以均摊$\widet
+> **核心思想:** 针对配对密码体制中素数阶子群的离散对数问题，提出无条件立方根复杂度算法，利用轨道批处理技术压缩乘性陪集并实现摊销常数时间评估。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在线攻击复杂度达到 ĦO(r^(1/4))（需预计算）或 ĦO(r^(3/8))（无预计算），在 BLS12、BN 等主流曲线族上实现无需平滑性假设的攻击，并在 GPU 演示中解决了 118 位的 Cocks-Pinch 挑战。
 >
+> **创新点:** 相对 Gallant (2010) 提出的轨道区分器问题：属于新工具类，具体是利用 Frobenius 不变高斯周期和单有理生成函数实现轨道批处理。
+>
+> **实际价值:** 需工程化：可直接应用于评估 BLS12、BN 等配对友好曲线族的安全性及设计预计算攻击策略。
+>
+> **研究机会:** 未见：作者未明确提及的具体局限或未探索方向（摘要中仅对比了 Pollard's ρ、NFS 等方法，未详述其他潜在改进空间）。
 
 ---
 ### [2026/3548] Swap, Then Count: Machine-Checking Black-Box Separations in EasyCrypt
@@ -2062,10 +2105,15 @@
 - **链接:** [论文](https://eprint.iacr.org/2026/3418) | [PDF](https://eprint.iacr.org/2026/3418.pdf)
 
 
-> **研究背景:** {"core_idea": "证明素数导子分圆环上自由固定秩模的欧几里得 GapSVP 及主理想的 GapCVP 在多项式时间内无法以优于 $1+c_\varepsilon/(\log n)^{1/2+\varepsilon}$ 的因子近似，打破了此前 $1+1/\log n$ 的界限。", "key_results": "确立了分圆格上 NP-hard 近似阈值为 $1+c_\varepsilon/(\log n)^{1/2+\varepsilon}$，揭示了稀疏编码在加法分离量 $\Delta=O(s/\log s)$ 处存在由交换性导致的条件上限。", "novelty": "相对传统非
+> **核心思想:** 证明素数导子分圆环上的欧几里得 GapSVP 和 GapCVP 问题在多项式对数因子内近似是 NP 难的，突破了以往结构化格问题的对数阈值。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在任意固定秩（至少为二）的分圆环上，将 GapSVP 和 GapCVP 的近似难度推至 $1+c_\varepsilon/(\log n)^{1/2+\varepsilon}$；稀疏编码受限于 $O(s/\log s)$。
 >
+> **创新点:** 相对传统非结构化格及低秩无结构模：属于新问题类，揭示了分圆环乘法循环性对稀疏分层归约的结构性限制。
+>
+> **实际价值:** 需工程化：为基于分圆格的密码方案提供新的安全参数选择依据和复杂度下界证明工具。
+>
+> **研究机会:** 未见
 
 ---
 ### [推荐] [2026/3421] Higher Moments and the Reconstruction of Hidden Integer Lattices
@@ -3225,16 +3273,20 @@
 
 - **分类:** Foundations
 
+- **关键词:** Lattice, Lattice covering radius, full-rank lattice, subspace flatness conjecture, Lattice-based cryptography
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3391) | [PDF](https://eprint.iacr.org/2026/3391.pdf)
 
 
-> **研究背景:** {
-"core_idea": "该文证明任意满维凸体与满秩格间的覆盖半径与 Kannan-Lovasz 参数比值上界为 $O(\log n)$，从而解决了子空间平坦性猜想。",
-"key_results": "对任意 $n \\geq 2$，比值上界为 $4.78\\log(1+0.19n)$，确立了最坏情况比值为 $\\Theta(\\log n)$ 且经典平坦性的最优常数为 2。",
-"novelty": "相对 Kannan-Lovasz 参数理论：属于新证明类，通过改进格商空间分析技术填补了此前 $\\Omega(\\log n)$ 下界与 $O(\\log^{3/2} n)$ 上界之
+> **核心思想:** 证明对于任意维数 n≥2，格 K 的覆盖半径与 Kannan-Lovasz 参数之比上界为 4.78 log(1+0.19n)，从而确立最坏情况比值为 Θ(log n) 并解决子空间平坦性猜想。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 证明了最坏情况比值 μ(Λ,K)/R(Λ,K) 的上界为 4.78 log(1+0.19n)，确定了经典平坦性的最优常数 2，填补了此前 Ω(log n) 下界与 O(log^{3/2} n) 上界之间的差距。
 >
+> **创新点:** 相对 Kannan-Lovasz 参数理论：属于新证明类，具体通过改进体积下界传递至格商的技术，确立了 Θ(log n) 的最优渐近行为并给出最优常数。
+>
+> **实际价值:** 需工程化：为基于格的密码学方案中覆盖半径的精确估计提供坚实的理论基准，优化相关安全参数选取。
+>
+> **研究机会:** 未见
 
 ---
 ### [推荐] [2026/3392] Auditorus: Verifiable Functional Bootstrapping in Less Than a Second
@@ -3737,17 +3789,20 @@
 
 - **分类:** Cryptographic protocols
 
+- **关键词:** SNARKs, zk-SKNARKs, Zero-Knowledge Proof, Elliptic Curves, R1CS, Short Weierstrass Curves, Scalar multiplication
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3390) | [PDF](https://eprint.iacr.org/2026/3390.pdf)
 
 
-> **研究背景:** {
-"core_idea": "针对短维尔斯特拉（Weierstrass）形式的椭圆曲线，提出一种新的 R1CS 友好型指数运算技术，将固定生成元的 $g^r$ 运算约束数从约 $6\log(r)$ 降至渐近 $3\log(r)$。",
-"key_results": "在短维尔斯特拉形式下计算 $g^r$ 的约束复杂度降低至渐近 $3\log(r)$，优于此前仅适用于扭曲埃德蒙兹曲线的 $6\log(r)$ 水平。",
-"novelty": "相对于依赖专用曲线形式（如蒙哥马利或扭曲埃德蒙兹曲线）的传统方案：属于组合优化类，具体是将通用短维尔斯特拉算术与高效指数运算协议相结合。",
-"valu
+> **核心思想:** 针对短维尔斯特拉（Weierstrass）形式的椭圆曲线，提出一种无需依赖特殊曲线形式即可在 R1CS 约束系统中高效实现指数运算的新技术。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 将计算固定生成元 $g^r$ 的约束数量从扭曲埃德蒙兹曲线的约 $6\log(r)$ 降低至渐近最优的 $3\log(r)$，覆盖所有实践中使用的素域椭圆曲线。
 >
+> **创新点:** 相对现有依赖 Montgomery 或扭曲埃德蒙兹曲线的专用实现：属于新工具类，具体为在短维尔斯特拉形式下实现了更优约束数量的通用指数运算算法。
+>
+> **实际价值:** 需工程化：可直接应用于 zkSNARKs 等通用零知识证明协议中涉及椭圆曲线原语（如 ElGamal、Pedersen）的 R1CS 表示构建环节。
+>
+> **研究机会:** 未见
 
 ---
 ### [2026/3393] Elliptic curves in level-4 Mumford form and isogeny formulas
@@ -4239,10 +4294,15 @@
 - **链接:** [论文](https://eprint.iacr.org/2026/3285) | [PDF](https://eprint.iacr.org/2026/3285.pdf)
 
 
-> **研究背景:** [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error: unspecified launch failure\nROCm error"}]
+> **核心思想:** 提出基于抗量子碰撞抵抗哈希函数的 QuHash 方案，通过认证队列记录集合的插入与删除操作，实现增量集合承诺。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 队列元素数量上界为当前集合大小的 2 倍；单次更新在最坏情况下仅需常数轮哈希计算；检查开销不超过 6 个条目。
 >
+> **创新点:** 相对传统基于数字签名的集合承诺：属于新工具类，具体是利用后量子哈希函数构建高效的增量认证队列结构。
+>
+> **实际价值:** 可立即用：适用于加密货币节点同步等需要高效验证数据一致性的场景。
+>
+> **研究机会:** 未见：作者未讨论在动态高并发环境下的具体工程优化策略或针对特定硬件加速的潜在改进方向。
 
 ---
 ### [推荐] [2026/3289] Lattice-based Accumulation Scheme from Akita Polynomial Commitment Scheme
@@ -5428,10 +5488,15 @@
 - **链接:** [论文](https://eprint.iacr.org/2026/3322) | [PDF](https://eprint.iacr.org/2026/3322.pdf)
 
 
-> **研究背景:** [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error\nROCm error: unspecified launch failure"}]
+> **核心思想:** 文章形式化定义了标识符方案的安全属性，并证明信任跨越协议（TSP）在支持密钥动态更新及跨不同标识系统通信时能实现认证与机密性。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 分析了 did:key、did:peer 等四种去中心化标识符（DID）方法，确立了密钥暴露下机密性受损但无法伪造未受攻击发送者消息的安全降级边界条件。
 >
+> **创新点:** 相对传统静态身份模型：属于新问题类，首次针对无共同身份提供者场景下的跨系统标识符绑定与动态密钥更新机制建立形式化安全定义。
+>
+> **实际价值:** 需工程化：可直接应用于构建支持多标识系统互操作且具备抗密钥泄露能力的端到端加密通信协议栈。
+>
+> **研究机会:** 作者未明确探讨在更复杂网络拓扑或特定硬件约束下的性能开销，以及非理想信道环境对所述安全降级模型的影响。
 
 ---
 ### [2026/3324] FUSE: Linking Proximity-Tested Matrix Proofs to Circuit-Based Proofs of Transformer Inference
@@ -5794,19 +5859,28 @@
 > **技术梗概:** ProSwiftSNNI采用预留策略管理预生成密码学资产，通过智能调度平衡跨节点交付时间与存储容量，确保在资源受限环境下高效并发处理推理请求。
 
 ---
-### [2026/3348] Efficient SIS$^\infty$ Algorithms with Fewer Columns
+### [推荐] [2026/3348] Efficient SIS$^\infty$ Algorithms with Fewer Columns
+
+- **匹配关键字:** lattice
 
 - **作者:** Tianren Liu, Jiawei Sun
 
 - **分类:** Foundations
 
+- **关键词:** Short Integer Solution, Classical Algorithms, Lattice-based cryptography
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3348) | [PDF](https://eprint.iacr.org/2026/3348.pdf)
 
 
-> **研究背景:** [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error: unspecified launch failure\nROCm error"}]
+> **核心思想:** 针对量子与经典算法需大量列向量的局限，提出确定性经典算法解决 worst-case/average-case SIS^infty 及其变体，显著降低所需列数。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 最坏情况下素数模数时仅需 m=1+n(n log q)^{ceil(log(q/2beta))} 列；平均情况下 ISIS^infty 需 m=4n(n log q)^{ceil(log(q/2beta))} 列，大幅优于现有 O_q(n^{q/2 beta}) 复杂度。
 >
+> **创新点:** 相对 Chen-Liu-Zhandry 及 Kothari-O'Donnell-Wu 工作：属于新工具类，首创 total inhomogeneous SIS^infty 定义以保障可解性并优化列数需求。
+>
+> **实际价值:** 需工程化：可直接应用于后量子密码学中基于 SIS^infty 的格基归约与安全参数选取环节。
+>
+> **研究机会:** 未见
 
 ---
 ### [2026/3349] AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents
@@ -6672,13 +6746,20 @@
 
 - **分类:** Attacks and cryptanalysis
 
+- **关键词:** collision search, time–space trade-offs, query complexity
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3222) | [PDF](https://eprint.iacr.org/2026/3222.pdf)
 
 
-> **研究背景:** [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error: unspecified launch failure\nROCm error"}]
+> **核心思想:** 该文针对只读数组碰撞搜索问题，在有限工作空间下推导了考虑数据密度（K）的紧确时空权衡下界，并证明了输出报告成本随查询复杂度增长。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 最优最坏情况查询复杂度为 G(n,S,K)=min{n√(n+K)/√S, n²/S}；在平衡多重集场景下，无序输出需Θ(n)次查询，而限制并发组数 b 时可降至 Θ(n^(3/2)/b)。
 >
+> **创新点:** 相对传统稀疏发现界：属于组合优化类，具体通过多尺度边充电技术结合森林秩证书与顶点质量界，实现了密度敏感的最优时空权衡。
+>
+> **实际价值:** 需工程化：该理论下界可直接指导哈希函数碰撞检测算法在资源受限环境下的参数配置与查询策略设计。
+>
+> **研究机会:** 未见：作者未明确讨论非平衡分布或动态更新数组场景下的扩展性，也未涉及量子计算模型下的复杂度分析。
 
 ---
 ### [2026/3224] Limits on the Efficiency of Hash-Based Signatures

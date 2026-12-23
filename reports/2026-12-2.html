@@ -569,13 +569,18 @@ code {
 <p><strong>分类:</strong> Foundations</p>
 </li>
 <li>
+<p><strong>关键词:</strong> List decoding, Mutual correlated agreement, Accumulator codes</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3537">论文</a> | <a href="https://eprint.iacr.org/2026/3537.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {"core_idea": "针对随机扩展 - 累积 - 累积 (EAA) 码，证明其在固定有理速率下能以独立于域大小的行度 $O_R(L^5\ln(eL))$ 逼近广义 Singleton 界，并分析子空间约束下的互相关一致性。", "key_results": "平均半径逼近 $\frac{L}{L+1}(1-R)$；多项式组合在半径 $1-R-\epsilon$ 下实现列表大小 $O(1/\epsilon)$ 与 MCA；每符号域操作数独立于块长与域大小；MCA 误差为 $O_\ell(\min{1,N/(\epsilon q)})$。", "novelty": "相对传统仅处理列表</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对随机扩展 - 累加 - 累加（EAA）码，证明其在平均半径下逼近广义 Singleton 界，并给出仅需与域大小无关的 expander 行度构造。</p>
+<p><strong>关键结果:</strong> 在任意固定有理速率 R 和列表大小 L 下，EAA 码以高概率逼近界 (L/(L+1))(1-R)；所需 expander 行度为 O_R(L^5 ln(eL))；每符号域操作数与块长 N 及域大小 q 无关。</p>
+<p><strong>创新点:</strong> 相对传统仅处理列表大小为 2 或直线上的互相关一致性（MCA）的 EAA 码研究：属于组合优化类，通过双累加器约束零集并联合、利用 expander 行邻域张量失效推导线性关系。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要大列表解码半径及高维 MCA 保证的编码系统设计与分析环节。</p>
+<p><strong>研究机会:</strong> 未见：作者未探讨有限域较小时的常数因子优化或具体构造算法复杂度细节。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3538] A Practical Semi-Free-Start Collision for 40-Step SHA-256</h3>
@@ -607,17 +612,18 @@ code {
 <p><strong>分类:</strong> Implementation</p>
 </li>
 <li>
+<p><strong>关键词:</strong> Cryptographic engineering, ARM, Multiprecision arithmetic</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3539">论文</a> | <a href="https://eprint.iacr.org/2026/3539.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_ "idea": "利用大语言模型重写符号汇编并配合寄存器分配，在 Arm 微架构上实现整数与有限域算术的高性能乘法器。",<br />
-"key_results": "Cortex-A76 上 256 至 1048576 位整数宽度速度提升 1.48-4.80 倍；Apple M4 及 Cortex-M/M55 核心亦领先；SQIsign 验证循环节省最高 68.35%。",<br />
-"novelty": "相对传统手工优化：属于新实现，具体是利用 LLM 自动化生成并针对多核微架构特性进行性能调优的算术库。",<br />
-"value": "可立即用：直接替换现有库以提升 SQIsign 验证及 MIK</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 利用大语言模型重写符号汇编，结合 SLOTHY 寄存器分配与基于核心时序的搜索，为 Arm 微架构提供高速整数与有限域算术实现。</p>
+<p><strong>关键结果:</strong> 在 Cortex-A76 上，256 至 1048576 位整数宽度加速比介于 1.48×至 4.80×；MIKE 密钥交换在六个参数集下加速 1.83–2.28×；替换两条例程节省 SQIsign 验证周期最高 68.35%。</p>
+<p><strong>创新点:</strong> 相对传统手工优化或通用库：属于新实现，具体是利用 LLM 自动化生成并针对 Arm 微架构特性定制的高性能算术代码。</p>
+<p><strong>实际价值:</strong> 可立即用：直接集成到依赖 Arm 处理器的高速密码学协议（如 SQIsign 验证、MIKE 密钥交换）中提升吞吐量。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3540] Comply or Disconnect: Early-Stopping Broadcast for Any Dishonest Majority</h3>
@@ -629,17 +635,18 @@ code {
 <p><strong>分类:</strong> Cryptographic protocols</p>
 </li>
 <li>
+<p><strong>关键词:</strong> Broadcast, Early-Termination, Round Optimality, Dishonest Majority</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3540">论文</a> | <a href="https://eprint.iacr.org/2026/3540.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "针对任意多数作恶场景，提出一种基于状态交换与倍增轮次的确定性广播协议，在诚实方数量不足时仍能保证所有诚实方在 $O(f \log f)$ 轮内终止。",<br />
-"key_results": "当实际作恶数 $f \ge 1$ 时，每个诚实方在 $8f+2\lceil\log_2(f+1)\rceil$ 轮内终止；若 $f=0$ 则仅需 4 轮，且通信与计算复杂度均为多项式级。",<br />
-"novelty": "相对早期容忍作恶多数的协议：属于组合优化类，通过引入每轮全状态签名机制强制作恶方服从或丧失信任，并结合 Dolev-Strong 风格的倍增轮次实现早停。",<br />
-"va</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对任意多数作恶场景，提出一种基于状态交换与倍增轮次的确定性广播协议，在仅假设普通 PKI 下实现多项式通信计算。</p>
+<p><strong>关键结果:</strong> 诚实方在 f≥1 时于 8f+2⌈log₂(f+1)⌉ 轮内终止，f=0 时仅需 4 轮；相比传统 O(min{f²,t}) 轮次显著降低延迟。</p>
+<p><strong>创新点:</strong> 相对 Dolev-Strong 等早期协议：属于新工具类，核心创新在于设计让作恶方被迫合规或丧失信任的‘状态交换’机制。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于对终止时间敏感且无法保证诚实多数的分布式系统广播环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3541] Efficient Fuzzy PSI and Its Extensions from Secret-shared Fuzzy Matching</h3>
@@ -731,16 +738,18 @@ code {
 <p><strong>分类:</strong> Public-key cryptography</p>
 </li>
 <li>
+<p><strong>关键词:</strong> discrete logarithm, pairing-based cryptography, Gaussian periods, orbit distinguisher, rational generating functions</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3546">论文</a> | <a href="https://eprint.iacr.org/2026/3546.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "针对配对密码体制中素数阶子群的对数问题，提出无条件立方根复杂度算法，利用轨道批处理技术将乘法陪集压缩为弗罗贝尼乌斯不变量以加速求解。",<br />
-"key_results": "在线时间复杂度达到$\widetilde{O}(r^{1/3})$，预处理后可降至$\widetilde{O}(r^{1/4})$；在BLS12、BN等曲线上实现无光滑性假设攻击，并演示成功破解118位Cocks-Pinch挑战。",<br />
-"novelty": "相对Gallant (2010)的轨道区分器问题：属于新工具类，具体是提出轨道批处理方法，利用有理生成函数在算术级数上以均摊$\widet</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对配对密码体制中素数阶子群的离散对数问题，提出无条件立方根复杂度算法，利用轨道批处理技术压缩乘性陪集并实现摊销常数时间评估。</p>
+<p><strong>关键结果:</strong> 在线攻击复杂度达到 ĦO(r^(1/4))（需预计算）或 ĦO(r^(3/8))（无预计算），在 BLS12、BN 等主流曲线族上实现无需平滑性假设的攻击，并在 GPU 演示中解决了 118 位的 Cocks-Pinch 挑战。</p>
+<p><strong>创新点:</strong> 相对 Gallant (2010) 提出的轨道区分器问题：属于新工具类，具体是利用 Frobenius 不变高斯周期和单有理生成函数实现轨道批处理。</p>
+<p><strong>实际价值:</strong> 需工程化：可直接应用于评估 BLS12、BN 等配对友好曲线族的安全性及设计预计算攻击策略。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及的具体局限或未探索方向（摘要中仅对比了 Pollard's ρ、NFS 等方法，未详述其他潜在改进空间）。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3548] Swap, Then Count: Machine-Checking Black-Box Separations in EasyCrypt</h3>
@@ -876,9 +885,11 @@ code {
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {"core_idea": "证明素数导子分圆环上自由固定秩模的欧几里得 GapSVP 及主理想的 GapCVP 在多项式时间内无法以优于 $1+c_\varepsilon/(\log n)^{1/2+\varepsilon}$ 的因子近似，打破了此前 $1+1/\log n$ 的界限。", "key_results": "确立了分圆格上 NP-hard 近似阈值为 $1+c_\varepsilon/(\log n)^{1/2+\varepsilon}$，揭示了稀疏编码在加法分离量 $\Delta=O(s/\log s)$ 处存在由交换性导致的条件上限。", "novelty": "相对传统非</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 证明素数导子分圆环上的欧几里得 GapSVP 和 GapCVP 问题在多项式对数因子内近似是 NP 难的，突破了以往结构化格问题的对数阈值。</p>
+<p><strong>关键结果:</strong> 在任意固定秩（至少为二）的分圆环上，将 GapSVP 和 GapCVP 的近似难度推至 $1+c_\varepsilon/(\log n)^{1/2+\varepsilon}$；稀疏编码受限于 $O(s/\log s)$。</p>
+<p><strong>创新点:</strong> 相对传统非结构化格及低秩无结构模：属于新问题类，揭示了分圆环乘法循环性对稀疏分层归约的结构性限制。</p>
+<p><strong>实际价值:</strong> 需工程化：为基于分圆格的密码方案提供新的安全参数选择依据和复杂度下界证明工具。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3421] Higher Moments and the Reconstruction of Hidden Integer Lattices</h3>

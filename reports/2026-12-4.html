@@ -550,9 +550,11 @@ code {
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error: unspecified launch failure\nROCm error"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 提出基于抗量子碰撞抵抗哈希函数的 QuHash 方案，通过认证队列记录集合的插入与删除操作，实现增量集合承诺。</p>
+<p><strong>关键结果:</strong> 队列元素数量上界为当前集合大小的 2 倍；单次更新在最坏情况下仅需常数轮哈希计算；检查开销不超过 6 个条目。</p>
+<p><strong>创新点:</strong> 相对传统基于数字签名的集合承诺：属于新工具类，具体是利用后量子哈希函数构建高效的增量认证队列结构。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于加密货币节点同步等需要高效验证数据一致性的场景。</p>
+<p><strong>研究机会:</strong> 未见：作者未讨论在动态高并发环境下的具体工程优化策略或针对特定硬件加速的潜在改进方向。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3289] Lattice-based Accumulation Scheme from Akita Polynomial Commitment Scheme</h3>

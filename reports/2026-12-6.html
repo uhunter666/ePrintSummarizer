@@ -579,13 +579,18 @@ code {
 <p><strong>分类:</strong> Attacks and cryptanalysis</p>
 </li>
 <li>
+<p><strong>关键词:</strong> collision search, time–space trade-offs, query complexity</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3222">论文</a> | <a href="https://eprint.iacr.org/2026/3222.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error: unspecified launch failure\nROCm error"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 该文针对只读数组碰撞搜索问题，在有限工作空间下推导了考虑数据密度（K）的紧确时空权衡下界，并证明了输出报告成本随查询复杂度增长。</p>
+<p><strong>关键结果:</strong> 最优最坏情况查询复杂度为 G(n,S,K)=min{n√(n+K)/√S, n²/S}；在平衡多重集场景下，无序输出需Θ(n)次查询，而限制并发组数 b 时可降至 Θ(n^(3/2)/b)。</p>
+<p><strong>创新点:</strong> 相对传统稀疏发现界：属于组合优化类，具体通过多尺度边充电技术结合森林秩证书与顶点质量界，实现了密度敏感的最优时空权衡。</p>
+<p><strong>实际价值:</strong> 需工程化：该理论下界可直接指导哈希函数碰撞检测算法在资源受限环境下的参数配置与查询策略设计。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确讨论非平衡分布或动态更新数组场景下的扩展性，也未涉及量子计算模型下的复杂度分析。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3224] Limits on the Efficiency of Hash-Based Signatures</h3>

@@ -803,16 +803,18 @@ code {
 <p><strong>分类:</strong> Foundations</p>
 </li>
 <li>
+<p><strong>关键词:</strong> Lattice, Lattice covering radius, full-rank lattice, subspace flatness conjecture, Lattice-based cryptography</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3391">论文</a> | <a href="https://eprint.iacr.org/2026/3391.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "该文证明任意满维凸体与满秩格间的覆盖半径与 Kannan-Lovasz 参数比值上界为 $O(\log n)$，从而解决了子空间平坦性猜想。",<br />
-"key_results": "对任意 $n \geq 2$，比值上界为 $4.78\log(1+0.19n)$，确立了最坏情况比值为 $\Theta(\log n)$ 且经典平坦性的最优常数为 2。",<br />
-"novelty": "相对 Kannan-Lovasz 参数理论：属于新证明类，通过改进格商空间分析技术填补了此前 $\Omega(\log n)$ 下界与 $O(\log^{3/2} n)$ 上界之</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 证明对于任意维数 n≥2，格 K 的覆盖半径与 Kannan-Lovasz 参数之比上界为 4.78 log(1+0.19n)，从而确立最坏情况比值为 Θ(log n) 并解决子空间平坦性猜想。</p>
+<p><strong>关键结果:</strong> 证明了最坏情况比值 μ(Λ,K)/R(Λ,K) 的上界为 4.78 log(1+0.19n)，确定了经典平坦性的最优常数 2，填补了此前 Ω(log n) 下界与 O(log^{3/2} n) 上界之间的差距。</p>
+<p><strong>创新点:</strong> 相对 Kannan-Lovasz 参数理论：属于新证明类，具体通过改进体积下界传递至格商的技术，确立了 Θ(log n) 的最优渐近行为并给出最优常数。</p>
+<p><strong>实际价值:</strong> 需工程化：为基于格的密码学方案中覆盖半径的精确估计提供坚实的理论基准，优化相关安全参数选取。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3392] Auditorus: Verifiable Functional Bootstrapping in Less Than a Second</h3>
@@ -1335,17 +1337,18 @@ code {
 <p><strong>分类:</strong> Cryptographic protocols</p>
 </li>
 <li>
+<p><strong>关键词:</strong> SNARKs, zk-SKNARKs, Zero-Knowledge Proof, Elliptic Curves, R1CS, Short Weierstrass Curves, Scalar multiplication</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3390">论文</a> | <a href="https://eprint.iacr.org/2026/3390.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "针对短维尔斯特拉（Weierstrass）形式的椭圆曲线，提出一种新的 R1CS 友好型指数运算技术，将固定生成元的 $g^r$ 运算约束数从约 $6\log(r)$ 降至渐近 $3\log(r)$。",<br />
-"key_results": "在短维尔斯特拉形式下计算 $g^r$ 的约束复杂度降低至渐近 $3\log(r)$，优于此前仅适用于扭曲埃德蒙兹曲线的 $6\log(r)$ 水平。",<br />
-"novelty": "相对于依赖专用曲线形式（如蒙哥马利或扭曲埃德蒙兹曲线）的传统方案：属于组合优化类，具体是将通用短维尔斯特拉算术与高效指数运算协议相结合。",<br />
-"valu</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对短维尔斯特拉（Weierstrass）形式的椭圆曲线，提出一种无需依赖特殊曲线形式即可在 R1CS 约束系统中高效实现指数运算的新技术。</p>
+<p><strong>关键结果:</strong> 将计算固定生成元 $g^r$ 的约束数量从扭曲埃德蒙兹曲线的约 $6\log(r)$ 降低至渐近最优的 $3\log(r)$，覆盖所有实践中使用的素域椭圆曲线。</p>
+<p><strong>创新点:</strong> 相对现有依赖 Montgomery 或扭曲埃德蒙兹曲线的专用实现：属于新工具类，具体为在短维尔斯特拉形式下实现了更优约束数量的通用指数运算算法。</p>
+<p><strong>实际价值:</strong> 需工程化：可直接应用于 zkSNARKs 等通用零知识证明协议中涉及椭圆曲线原语（如 ElGamal、Pedersen）的 R1CS 表示构建环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3393] Elliptic curves in level-4 Mumford form and isogeny formulas</h3>

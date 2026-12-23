@@ -491,9 +491,11 @@ code {
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error\nROCm error: unspecified launch failure"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 文章形式化定义了标识符方案的安全属性，并证明信任跨越协议（TSP）在支持密钥动态更新及跨不同标识系统通信时能实现认证与机密性。</p>
+<p><strong>关键结果:</strong> 分析了 did:key、did:peer 等四种去中心化标识符（DID）方法，确立了密钥暴露下机密性受损但无法伪造未受攻击发送者消息的安全降级边界条件。</p>
+<p><strong>创新点:</strong> 相对传统静态身份模型：属于新问题类，首次针对无共同身份提供者场景下的跨系统标识符绑定与动态密钥更新机制建立形式化安全定义。</p>
+<p><strong>实际价值:</strong> 需工程化：可直接应用于构建支持多标识系统互操作且具备抗密钥泄露能力的端到端加密通信协议栈。</p>
+<p><strong>研究机会:</strong> 作者未明确探讨在更复杂网络拓扑或特定硬件约束下的性能开销，以及非理想信道环境对所述安全降级模型的影响。</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3324] FUSE: Linking Proximity-Tested Matrix Proofs to Circuit-Based Proofs of Transformer Inference</h3>
@@ -876,8 +878,11 @@ code {
 <p><strong>技术梗概:</strong> ProSwiftSNNI采用预留策略管理预生成密码学资产，通过智能调度平衡跨节点交付时间与存储容量，确保在资源受限环境下高效并发处理推理请求。</p>
 </blockquote>
 <hr /></section>
-<section class="paper"><h3>[2026/3348] Efficient SIS$^\infty$ Algorithms with Fewer Columns</h3>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3348] Efficient SIS$^\infty$ Algorithms with Fewer Columns</h3>
 <ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice</p>
+</li>
 <li>
 <p><strong>作者:</strong> Tianren Liu, Jiawei Sun</p>
 </li>
@@ -885,13 +890,18 @@ code {
 <p><strong>分类:</strong> Foundations</p>
 </li>
 <li>
+<p><strong>关键词:</strong> Short Integer Solution, Classical Algorithms, Lattice-based cryptography</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3348">论文</a> | <a href="https://eprint.iacr.org/2026/3348.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error: unspecified launch failure\nROCm error"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对量子与经典算法需大量列向量的局限，提出确定性经典算法解决 worst-case/average-case SIS^infty 及其变体，显著降低所需列数。</p>
+<p><strong>关键结果:</strong> 最坏情况下素数模数时仅需 m=1+n(n log q)^{ceil(log(q/2beta))} 列；平均情况下 ISIS^infty 需 m=4n(n log q)^{ceil(log(q/2beta))} 列，大幅优于现有 O_q(n^{q/2 beta}) 复杂度。</p>
+<p><strong>创新点:</strong> 相对 Chen-Liu-Zhandry 及 Kothari-O'Donnell-Wu 工作：属于新工具类，首创 total inhomogeneous SIS^infty 定义以保障可解性并优化列数需求。</p>
+<p><strong>实际价值:</strong> 需工程化：可直接应用于后量子密码学中基于 SIS^infty 的格基归约与安全参数选取环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3349] AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents</h3>
