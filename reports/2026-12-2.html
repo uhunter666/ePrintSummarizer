@@ -100,6 +100,129 @@ code {
 <p class="nav"><a href="2026-12-1.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-3.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-23 10:26</h2>
 <p><em>新增 95 篇论文 (编号 3453--3550)</em></p>
+<section class="paper"><h3>[2026/3493] Counting Across Free Layers: Smaller Zero-Sum Partitions for Keccak-f, Ascon-p, Xoodoo and Gaston</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Emanuele Bellini, Sharwan K. Tiwari, Paul Huynh, Mohamed Rachidi, Juan Grados</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Keccak-f, Ascon, Xoodoo, Gaston, zero-sum partition, inside-out distinguisher, division property, linear structure</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3493">论文</a> | <a href="https://eprint.iacr.org/2026/3493.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 利用自由层间的度计数与加权轮线性型交集，将 Keccak-f[1600] 等置换的零和分区单元尺寸压缩至设计阈值 2^800 以下。</p>
+<p><strong>关键结果:</strong> 针对 Keccak-f[1600] 的 17 轮构造出单元大小为 2^730 的零和分区，低于设计师设定的 2^800 安全界限。</p>
+<p><strong>创新点:</strong> 相对现有 Todo 划分属性等基线：属于新工具类，首创在自由 S 盒层间双向跨维度计数及加权轮下的拟阵交集最优权重分配方法。</p>
+<p><strong>实际价值:</strong> 需工程化：为评估海绵构造中内态不可直接选择特性对安全性的实际保护边界提供量化依据。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及针对其他具体置换变体或更高轮数（如 24 轮）的扩展应用可能性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3494] Approaching Capacity in Reed–Solomon IOPs with a Single Rabin Fingerprint</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Matteo Frigo, abhi shelat</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3494">论文</a> | <a href="https://eprint.iacr.org/2026/3494.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 利用 Rabin 多项式指纹技术替代线性模数，将 Polygero 协议中的批量响应压缩为单一指纹，实现 Johnson 半径外的直线路径见证提取。</p>
+<p><strong>关键结果:</strong> 在最佳情况下，响应指纹化相比 DEEP Revisited 的一次性实例化使证明者通信量减少超过 40%。</p>
+<p><strong>创新点:</strong> 相对 Polygero：属于组合优化类，具体是通过将评估点的线性模数替换为更高阶的随机不可约多项式来泛化 OOD 采样技术。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要超越 Johnson 半径并渐近逼近 Reed-Solomon 容量半径的交互式证明协议验证环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3495] Bounds on the girth of the Cayley graph and minimum collision length for Cayley hash functions based on matrices</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Alexander Demin, Alexey Ovchinnikov, Vladimir Shpilrain</p>
+</li>
+<li>
+<p><strong>分类:</strong> Applications</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3495">论文</a> | <a href="https://eprint.iacr.org/2026/3495.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对基于$2\times2$矩阵半群生成器的Cayley哈希函数，论文建立了碰撞长度与Cayley图围长的显式上下界。</p>
+<p><strong>关键结果:</strong> 对于256位素数$p$下的基准矩阵对，给出了具体的碰撞长度下界、上界以及对应Cayley图的围长下界与上界数值范围。</p>
+<p><strong>创新点:</strong> 相对传统基于群环的哈希构造：属于新参数类，具体是首次针对特定阶数矩阵半群同时量化了碰撞长度与图围长的理论界限。</p>
+<p><strong>实际价值:</strong> 需工程化：为评估基于矩阵乘法的Cayley哈希函数的抗碰撞安全性及实际密钥长度提供理论依据。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3497] Circuit ORAM Revisited: Tight Bucket Sizes under Practical Eviction Schedules</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Afonso Tinoco, Tianyao Gu, Elaine Shi</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3497">论文</a> | <a href="https://eprint.iacr.org/2026/3497.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对实际部署中仅执行两次或三次驱逐的 Circuit ORAM 场景，精确推导了独立于块数 N 的指数级存储桶尾部界限所需的最小存储桶大小 Z。</p>
+<p><strong>关键结果:</strong> 在叶子数 L≥N/2 的树结构中，R+2D 或 3D 调度在 Z=2 时、R+D 或 2D 调度在 Z=3 时均满足 stash≥R 的概率上界为 2(5/8)^R；当存储桶少一个槽位且 L=Θ(N) 时，访问每个地址一次后 stash 中剩余 Θ(N) 块。</p>
+<p><strong>创新点:</strong> 相对原始 Circuit ORAM 分析：属于新证明类，具体是修正了原分析中关于省略大存储桶和部分读路径驱逐的假设，给出了紧确的最小存储桶尺寸界限。</p>
+<p><strong>实际价值:</strong> 可立即用，直接指导实际部署中 Path ORAM 和 Circuit ORAM 的具体存储桶容量选择与配置验证。</p>
+<p><strong>研究机会:</strong> 未见作者明确提及未做或自陈局限的部分。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3499] The Siegel parahoric Isogeny graph of principally polarized superspecial abelian varieties</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Lam L. Pham</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3499">论文</a> | <a href="https://eprint.iacr.org/2026/3499.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 文章证明 Decru 和 Reijnders 定义的 principally polarized superspecial abelian varieties 的等变图等同于基于 Siegel parahoric 子群的算术双商上的 Hecke 图，并建立了谱间隙定理。</p>
+<p><strong>关键结果:</strong> 图的出度为 $d=\ell^{n(n+1)/2}$，除主特征值外所有邻接算子的其他特征值的绝对值不超过 $\ell^{n^2/2}$，且图是强连通和非周期的。</p>
+<p><strong>创新点:</strong> 相对 Decru 和 Reijnders (CRYPTO 2026)：属于新证明类，具体是利用 Bruhat-Tits 理论在 $\ell$ 处建立等变图与 Hecke 图的完全对应并刻画谱性质。</p>
+<p><strong>实际价值:</strong> 需工程化：为基于超特殊阿贝尔簇的等变图密码系统提供严格的数学基础以分析其混合时间和安全性边界。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3500] SIGNET: Signed, Sealed, Detached — A Signcryption Suite from Isogenies</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Paulo L. Barreto, Dustin Ray</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3500">论文</a> | <a href="https://eprint.iacr.org/2026/3500.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> SIGNET 基于同余曲线构建签名加密套件，利用掩蔽承诺技术将签名承诺隐藏于临时密钥的短路径终点，实现可分离签名与密文隐私。</p>
+<p><strong>关键结果:</strong> NIST 一级安全下密文仅比明文长 173 字节，发送方密钥比独立签密节省 53 字节，分离签名固定为 128 字节；多接收者扩展开销为 189+32N 字节。</p>
+<p><strong>创新点:</strong> 相对传统基于椭圆曲线的方案：属于新工具类，首次在同余曲线框架下实现掩蔽承诺机制以支持签名与密文解耦。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需同时满足高安全性、低带宽及法律合规（如电子证据分离）的公钥加密场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3501] HASE: Adaptive Erasure Decoding for HARE</h3>
 <ul>
 <li>
@@ -1257,135 +1380,6 @@ code {
 <p><strong>关键结果:</strong> 实现了证明大小、验证复杂度均独立于见证长度和区间大小的常数级性能，并满足标准知识健全性。</p>
 <p><strong>创新点:</strong> 相对现有透明设置下证明大小随区间对数增长的方案：属于组合优化类，通过引入子群不可区分性及新的整数内积论证工具实现突破。</p>
 <p><strong>实际价值:</strong> 可立即用：适用于电子投票、匿名凭证及隐私保护加密货币等大规模系统中对范围证明尺寸敏感的场景。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3414] VDF-Based Challenge–Response for Denial-of-Service Mitigation</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Orya Gaon, Itamar Levi</p>
-</li>
-<li>
-<p><strong>分类:</strong> Applications</p>
-</li>
-<li>
-<p><strong>关键词:</strong> denial of service, verifiable delay functions, client puzzles, admission control, network security</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3414">论文</a> | <a href="https://eprint.iacr.org/2026/3414.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对多核加速导致传统工作量证明失效的 DoS 攻击，提出基于 VDF 的选择器机制，通过动态提升挑战难度与设置有效期实现持久性源拒绝服务缓解。</p>
-<p><strong>关键结果:</strong> 四核和八核攻击者分别将 Equi-X 工作量证明求解速度提升 3.7 倍和 6.2 倍，而 VDF 评估时间仍保持在 10.1 至 10.3 秒；在物流策略下无源赎回超过八个挑战，过期挑战中位拒绝延迟为 36 微秒。</p>
-<p><strong>创新点:</strong> 相对传统基于工作量证明的客户端谜题：属于组合优化类，具体是将 VDF 作为准入控制策略，结合状态/无状态模式动态调整挑战难度以对抗多核加速攻击。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于网络边缘网关或 DNS 解析器等需要轻量级 DoS 缓解的实际部署环节。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3415] The First Practical Semi-Free-Start Collision on 40-Step SHA-256</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Hui Wang, Kai Hu, Zhuolong Zhang, Meiqin Wang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>关键词:</strong> SHA-256, Semi-Free-Start Collision, Practical Collision, Differential Cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3415">论文</a> | <a href="https://eprint.iacr.org/2026/3415.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 NIST 标准化的 SHA-256，首次实现了 40 步压缩函数的实用半自由启动碰撞攻击。</p>
-<p><strong>关键结果:</strong> 成功构造了具有相同 256 比特链式值但消息块不同的两个输入，在 40 步迭代后产生相同的 256 比特压缩输出。</p>
-<p><strong>创新点:</strong> 相对现有 SHA-256 碰撞研究：属于新实现类，具体是首次将半自由启动碰撞技术应用于 40 步截断的 SHA-256 实例。</p>
-<p><strong>实际价值:</strong> 需工程化：该结果可用于评估 SHA-256 在特定应用场景下的实际安全性边界及抗碰撞强度。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3416] What Near-Optimal Communication Reveals in Secure Aggregation with Pairwise Keys</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Zhengyang Hong</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Secure aggregation, Statistical privacy, Pairwise keys, List secrecy</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3416">论文</a> | <a href="https://eprint.iacr.org/2026/3416.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 研究基于成对密钥的安全聚合协议，在统计隐私预算内通过公开交互实现零误差，量化了服务器与联盟客户端间的通信节省极限及风险暴露机制。</p>
-<p><strong>关键结果:</strong> 在总变差模拟误差为δ时，均匀输入下的最小渐近期望上传量为 N+(1-δ)N(k-1)/h 个块；固定δ下，仅凭上传费用即可识别趋近于δ比例的有风险执行实例。</p>
-<p><strong>创新点:</strong> 相对现有安全聚合方案：属于组合优化类，具体揭示了在成对密钥架构下通信节省与公开风险指示之间的精确渐近权衡关系。</p>
-<p><strong>实际价值:</strong> 可立即用：为设计高效且具备明确隐私边界的安全聚合协议提供理论上限与风险评估依据。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3417] Direct-PIR: Authenticated Two-Server Retrieval with One Distributed Point Function Tree</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Tianpei Lu, Shoumeng Yan, Bingsheng Zhang, Cong Wang, Kui Ren</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3417">论文</a> | <a href="https://eprint.iacr.org/2026/3417.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> Direct-PIR 针对两服务器非通信场景，利用单一分布式点函数树同时完成记录选择与验证，消除额外认证树开销。</p>
-<p><strong>关键结果:</strong> 相比 APIR-DPF，在线通信总量减少超 51%，N=2^20 时 LAN 中位延迟从 88.97ms 降至 23.02ms；Slice 方案支持 O(lambda log N + 8B) 的在线通信量。</p>
-<p><strong>创新点:</strong> 相对 APIR-DPF 与 TAPIR-MT：属于组合优化类，将选择与验证功能集成于单棵树结构，避免独立树维护或预处理带来的额外流量。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于带宽受限环境下的隐私检索服务，直接降低在线通信负载与响应延迟。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3419] An Easy-to-Analyse Key Schedule for Rijndael-256-256</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Patrick Derbez, Gregor Leander, Yevhen Perehuda, Elouan Ricois</p>
-</li>
-<li>
-<p><strong>分类:</strong> Secret-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3419">论文</a> | <a href="https://eprint.iacr.org/2026/3419.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 Rijndael-256 密钥调度扩散慢导致相关密钥攻击成本降低的问题，提出一种交替使用主密钥及其 MDS 矩阵变换与列置换的新方案，通过构建 MDS 码使密钥材料熵计算线性化。</p>
-<p><strong>关键结果:</strong> 最佳攻击仅达 10 轮（未达 11 轮），9 轮相关密钥差分概率低于 2^-256，且新方案速度比原方案快 8.5 倍。</p>
-<p><strong>创新点:</strong> 相对 AES 标准密钥调度：属于组合优化类，具体通过主密钥分组的 MDS 码结构简化熵计算并消除轮密钥间的非平凡不变量。</p>
-<p><strong>实际价值:</strong> 可立即用：直接作为 Rijndael-256 标准化候选方案，解决密钥材料分析瓶颈并提升抗相关密钥攻击能力。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3422] Skip Where You Cannot Aim: Key Recovery on Bitsliced AES under Unknown Instruction-Skip Faults</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Dongwoo Kang, DongHyeon Kim, HeeSeok Kim</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3422">论文</a> | <a href="https://eprint.iacr.org/2026/3422.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对微控制器上指令跳过故障攻击中无法选择或观测具体被跳过指令的场景，提出了一种基于未知指令跳过差异分布表的 AES 比特切片密钥恢复方法。</p>
-<p><strong>关键结果:</strong> 在 Cortex-M 架构的比特切片 AES 实现中，利用第九轮 S 盒层的故障，仅需六对密文（无明文）即可在 91% 的模拟试验中恢复主密钥；在 Cortex-M4 设备上通过 ChipWhisperer 时钟注入，八对密文成功率达 98%，随机延迟下三对密文成功率亦超 80%。</p>
-<p><strong>创新点:</strong> 相对传统需精确时序与指令选择的攻击：属于新工具类，具体构建了 Skip-induced Difference Distribution Table (SDDT) 以分析未知指令跳过下的 S 盒输出差异传播特性。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于微控制器固件安全评估环节，为无法控制故障注入精度的实际攻击场景提供有效的密钥恢复方案。</p>
 <p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>

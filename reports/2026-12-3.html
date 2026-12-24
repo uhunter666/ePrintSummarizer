@@ -100,6 +100,135 @@ code {
 <p class="nav"><a href="2026-12-2.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-4.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-22 09:36</h2>
 <p><em>新增 43 篇论文 (编号 3404--3452)</em></p>
+<section class="paper"><h3>[2026/3414] VDF-Based Challenge–Response for Denial-of-Service Mitigation</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Orya Gaon, Itamar Levi</p>
+</li>
+<li>
+<p><strong>分类:</strong> Applications</p>
+</li>
+<li>
+<p><strong>关键词:</strong> denial of service, verifiable delay functions, client puzzles, admission control, network security</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3414">论文</a> | <a href="https://eprint.iacr.org/2026/3414.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对多核加速导致传统工作量证明失效的 DoS 攻击，提出基于 VDF 的选择器机制，通过动态提升挑战难度与设置有效期实现持久性源拒绝服务缓解。</p>
+<p><strong>关键结果:</strong> 四核和八核攻击者分别将 Equi-X 工作量证明求解速度提升 3.7 倍和 6.2 倍，而 VDF 评估时间仍保持在 10.1 至 10.3 秒；在物流策略下无源赎回超过八个挑战，过期挑战中位拒绝延迟为 36 微秒。</p>
+<p><strong>创新点:</strong> 相对传统基于工作量证明的客户端谜题：属于组合优化类，具体是将 VDF 作为准入控制策略，结合状态/无状态模式动态调整挑战难度以对抗多核加速攻击。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于网络边缘网关或 DNS 解析器等需要轻量级 DoS 缓解的实际部署环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3415] The First Practical Semi-Free-Start Collision on 40-Step SHA-256</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Hui Wang, Kai Hu, Zhuolong Zhang, Meiqin Wang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>关键词:</strong> SHA-256, Semi-Free-Start Collision, Practical Collision, Differential Cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3415">论文</a> | <a href="https://eprint.iacr.org/2026/3415.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 NIST 标准化的 SHA-256，首次实现了 40 步压缩函数的实用半自由启动碰撞攻击。</p>
+<p><strong>关键结果:</strong> 成功构造了具有相同 256 比特链式值但消息块不同的两个输入，在 40 步迭代后产生相同的 256 比特压缩输出。</p>
+<p><strong>创新点:</strong> 相对现有 SHA-256 碰撞研究：属于新实现类，具体是首次将半自由启动碰撞技术应用于 40 步截断的 SHA-256 实例。</p>
+<p><strong>实际价值:</strong> 需工程化：该结果可用于评估 SHA-256 在特定应用场景下的实际安全性边界及抗碰撞强度。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3416] What Near-Optimal Communication Reveals in Secure Aggregation with Pairwise Keys</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Zhengyang Hong</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Secure aggregation, Statistical privacy, Pairwise keys, List secrecy</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3416">论文</a> | <a href="https://eprint.iacr.org/2026/3416.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 研究基于成对密钥的安全聚合协议，在统计隐私预算内通过公开交互实现零误差，量化了服务器与联盟客户端间的通信节省极限及风险暴露机制。</p>
+<p><strong>关键结果:</strong> 在总变差模拟误差为δ时，均匀输入下的最小渐近期望上传量为 N+(1-δ)N(k-1)/h 个块；固定δ下，仅凭上传费用即可识别趋近于δ比例的有风险执行实例。</p>
+<p><strong>创新点:</strong> 相对现有安全聚合方案：属于组合优化类，具体揭示了在成对密钥架构下通信节省与公开风险指示之间的精确渐近权衡关系。</p>
+<p><strong>实际价值:</strong> 可立即用：为设计高效且具备明确隐私边界的安全聚合协议提供理论上限与风险评估依据。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3417] Direct-PIR: Authenticated Two-Server Retrieval with One Distributed Point Function Tree</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Tianpei Lu, Shoumeng Yan, Bingsheng Zhang, Cong Wang, Kui Ren</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3417">论文</a> | <a href="https://eprint.iacr.org/2026/3417.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> Direct-PIR 针对两服务器非通信场景，利用单一分布式点函数树同时完成记录选择与验证，消除额外认证树开销。</p>
+<p><strong>关键结果:</strong> 相比 APIR-DPF，在线通信总量减少超 51%，N=2^20 时 LAN 中位延迟从 88.97ms 降至 23.02ms；Slice 方案支持 O(lambda log N + 8B) 的在线通信量。</p>
+<p><strong>创新点:</strong> 相对 APIR-DPF 与 TAPIR-MT：属于组合优化类，将选择与验证功能集成于单棵树结构，避免独立树维护或预处理带来的额外流量。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于带宽受限环境下的隐私检索服务，直接降低在线通信负载与响应延迟。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3419] An Easy-to-Analyse Key Schedule for Rijndael-256-256</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Patrick Derbez, Gregor Leander, Yevhen Perehuda, Elouan Ricois</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3419">论文</a> | <a href="https://eprint.iacr.org/2026/3419.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 Rijndael-256 密钥调度扩散慢导致相关密钥攻击成本降低的问题，提出一种交替使用主密钥及其 MDS 矩阵变换与列置换的新方案，通过构建 MDS 码使密钥材料熵计算线性化。</p>
+<p><strong>关键结果:</strong> 最佳攻击仅达 10 轮（未达 11 轮），9 轮相关密钥差分概率低于 2^-256，且新方案速度比原方案快 8.5 倍。</p>
+<p><strong>创新点:</strong> 相对 AES 标准密钥调度：属于组合优化类，具体通过主密钥分组的 MDS 码结构简化熵计算并消除轮密钥间的非平凡不变量。</p>
+<p><strong>实际价值:</strong> 可立即用：直接作为 Rijndael-256 标准化候选方案，解决密钥材料分析瓶颈并提升抗相关密钥攻击能力。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3422] Skip Where You Cannot Aim: Key Recovery on Bitsliced AES under Unknown Instruction-Skip Faults</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Dongwoo Kang, DongHyeon Kim, HeeSeok Kim</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3422">论文</a> | <a href="https://eprint.iacr.org/2026/3422.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对微控制器上指令跳过故障攻击中无法选择或观测具体被跳过指令的场景，提出了一种基于未知指令跳过差异分布表的 AES 比特切片密钥恢复方法。</p>
+<p><strong>关键结果:</strong> 在 Cortex-M 架构的比特切片 AES 实现中，利用第九轮 S 盒层的故障，仅需六对密文（无明文）即可在 91% 的模拟试验中恢复主密钥；在 Cortex-M4 设备上通过 ChipWhisperer 时钟注入，八对密文成功率达 98%，随机延迟下三对密文成功率亦超 80%。</p>
+<p><strong>创新点:</strong> 相对传统需精确时序与指令选择的攻击：属于新工具类，具体构建了 Skip-induced Difference Distribution Table (SDDT) 以分析未知指令跳过下的 S 盒输出差异传播特性。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于微控制器固件安全评估环节，为无法控制故障注入精度的实际攻击场景提供有效的密钥恢复方案。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3423] Finite-Sample Lower Confidence Bounds on HQC Decryption Failure Rates via Multilevel Splitting</h3>
 <ul>
 <li>
@@ -1306,129 +1435,6 @@ code {
 <p><strong>创新点:</strong> 相对传统静态分析：属于新工具类，具体是利用 ACVP 向量集与突变实现进行对比复现，量化评估测试覆盖率盲区。</p>
 <p><strong>实际价值:</strong> 可立即用：用于指导 NIST 更新 ACVP 向量集以覆盖当前漏检的检查项，提升联邦标准合规验证的完备性。</p>
 <p><strong>研究机会:</strong> 未见作者明确指出的未做工作，但摘要暗示需进一步研究边界过严导致的偶然捕获机制及掩码效应的通用缓解方案。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3389] SAS: Swift and Secure First-Order Masked Dot Product for Deep Neural Networks</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Lorenzo Casalino, Yves Sidi, Rubén Salvador</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3389">论文</a> | <a href="https://eprint.iacr.org/2026/3389.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 Arm Cortex-M4 微架构导致的侧信道泄露，提出一种优化的第一阶掩码点积 gadget，解决编译器优化与硬件特性引发的安全退化问题。</p>
-<p><strong>关键结果:</strong> 在 ChipWhisperer Husky 上评估显示无泄露迹象（300 万条功耗轨迹），相比参考实现速度提升 33.10%。</p>
-<p><strong>创新点:</strong> 相对现有软件掩码方案：属于新工具类，首次表征 Arm MLA 指令的侧信道行为并据此设计安全 gadget。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于卷积神经网络推理环节，提供显著的侧信道安全改进。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3390] Efficient Elliptic-Curve Cryptography in R1CS over Almost Arbitrary Curves</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Nicolas Huber, Ralf Küsters, Pascal Reisert, Felix Röhr</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> SNARKs, zk-SKNARKs, Zero-Knowledge Proof, Elliptic Curves, R1CS, Short Weierstrass Curves, Scalar multiplication</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3390">论文</a> | <a href="https://eprint.iacr.org/2026/3390.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对短维尔斯特拉（Weierstrass）形式的椭圆曲线，提出一种无需依赖特殊曲线形式即可在 R1CS 约束系统中高效实现指数运算的新技术。</p>
-<p><strong>关键结果:</strong> 将计算固定生成元 $g^r$ 的约束数量从扭曲埃德蒙兹曲线的约 $6\log(r)$ 降低至渐近最优的 $3\log(r)$，覆盖所有实践中使用的素域椭圆曲线。</p>
-<p><strong>创新点:</strong> 相对现有依赖 Montgomery 或扭曲埃德蒙兹曲线的专用实现：属于新工具类，具体为在短维尔斯特拉形式下实现了更优约束数量的通用指数运算算法。</p>
-<p><strong>实际价值:</strong> 需工程化：可直接应用于 zkSNARKs 等通用零知识证明协议中涉及椭圆曲线原语（如 ElGamal、Pedersen）的 R1CS 表示构建环节。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3393] Elliptic curves in level-4 Mumford form and isogeny formulas</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Thomas Decru, Sabrina Kunzweiler, Dania Lazzarini, Luciano Maino</p>
-</li>
-<li>
-<p><strong>分类:</strong> Public-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3393">论文</a> | <a href="https://eprint.iacr.org/2026/3393.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 该文针对水平 4 Mumford 形式椭圆曲线，将 4 次同余分解为逐点四次幂、傅里叶变换及对角缩放等操作的组合，并推导了对偶同余与根式同余公式。</p>
-<p><strong>关键结果:</strong> 所得根式同余公式的计算成本与当前水平 2 theta 坐标下的最先进方案持平。</p>
-<p><strong>创新点:</strong> 相对传统水平 2 坐标表示：属于新实现类，具体构建了基于傅里叶变换的水平 4 Mumford 形式同余显式公式体系。</p>
-<p><strong>实际价值:</strong> 需工程化：可直接用于优化 SIDH/SIKE 等基于同余的公钥密码算法中的核心运算环节。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3394] When Two Keys Become One: Reflection Attacks on XOR-Combined Key Exchange</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Bhabani Sankar Das</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3394">论文</a> | <a href="https://eprint.iacr.org/2026/3394.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 Wariki、Gorantla 及 Alawatugoda 三款基于 XOR 组合密钥交换协议，利用反射攻击使两分量密钥相等并抵消，在无需秘密密钥下破解会话密钥。</p>
-<p><strong>关键结果:</strong> 在 NGCC 候选方案 TriQ-KEX 的反射自会话中成功预测所有会话密钥；发现 43 个现有构造、代码库及标准中无其他受影响设计。</p>
-<p><strong>创新点:</strong> 相对 Boyd 等人的 XOR 组合器与 Fujioka 等人的通用 KEM 构建：属于新工具，具体是定义并证明了缺失的“对角线安全性”属性。</p>
-<p><strong>实际价值:</strong> 需工程化：直接修补现有协议模型以强制禁止自会话或接收自身消息，防止证明失效导致的密钥泄露。</p>
-<p><strong>研究机会:</strong> 未见作者明确提及的其他未探索方向或自陈局限。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3395] Rollback Protection for Recovery Quorums: Correlated Restores and Single-Key Signature Reductions</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Laudza Kusuma</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3395">论文</a> | <a href="https://eprint.iacr.org/2026/3395.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对备份恢复签名密钥后可能产生的冲突恢复证书问题，分析嵌入隐藏签名的阈值证书归约策略，优化保护者选择以最大化最坏情况下的安全概率。</p>
-<p><strong>关键结果:</strong> 在任意有界集合的签署者可遗忘场景下，均匀选择所有签署者或受保护签署者能最大化最坏情况概率；当除一个区域外其余均可恢复且无记录受保护时，加权选择性能优于任何子集的最佳均匀选择，提升因子与区域数量呈线性关系。</p>
-<p><strong>创新点:</strong> 相对传统阈值签名方案：属于组合优化类，具体是针对相关恢复（Correlated Restores）场景下的最优保护者放置策略及最小化附加保护成本的多目标优化。</p>
-<p><strong>实际价值:</strong> 需工程化，适用于构建具备回滚保护功能的恢复法定多数机制，特别是在多区域分布式系统中平衡安全与成本。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3396] Short(er) Signatures from Diffie Hellman Assumptions</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Dario Catalano, Valentina Frasca, Emanuele Giunta</p>
-</li>
-<li>
-<p><strong>分类:</strong> Foundations</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3396">论文</a> | <a href="https://eprint.iacr.org/2026/3396.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 在无需配对或随机预言机的条件下，基于 DDH 假设构建了首个短签名方案，并通过改进将签名长度从约 9 个域元素缩短至 6 个。</p>
-<p><strong>关键结果:</strong> 新方案签名长度约为 6 个域元素，验证密钥复杂度为 O(λ³) 个群元素，并支持将 k-Rank DDH 假设下的签名大小扩展 k 倍。</p>
-<p><strong>创新点:</strong> 相对 Catalano et al. (Eurocrypt 2026)：属于组合优化类，具体通过改进构造在保持安全性的同时显著降低了签名长度与验证密钥尺寸。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于对签名长度敏感且运行于配对自由素数阶群中的实际密码学协议部署。</p>
-<p><strong>研究机会:</strong> 未见：作者未明确提及关于签名生成速度、具体参数选取范围或针对特定硬件加速的优化空间。</p>
 </blockquote>
 <hr /></section>
 </body>

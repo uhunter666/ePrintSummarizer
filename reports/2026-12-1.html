@@ -98,6 +98,134 @@ code {
 <hr />
 <h2>2026-12（第 1 / 9 页）</h2>
 <p class="nav"><a href="index.html">目录</a><a href="2026-12-2.html">下一页 →</a></p>
+<h2>更新: 2026-12-24 10:52</h2>
+<p><em>新增 6 篇论文 (编号 3551--3556)</em></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3551] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Dario Catalano, Valentina Frasca, Emanuele Giunta</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3551">论文</a> | <a href="https://eprint.iacr.org/2026/3551.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 提出单向可混淆编码（One-Way Equivocable Encodings）框架，利用 DDH 或 LWE 假设在标准模型下构造短签名方案，无需格陷门或随机预言机。</p>
+<p><strong>关键结果:</strong> 基于 DDH 的方案仅需 2.25 个域元素且支持 $2^{64}$ 次签名查询；基于 LWE 的方案状态独立但验证密钥达 18TB，仅具可行性意义。</p>
+<p><strong>创新点:</strong> 相对 CFG 及 CFG$^+$：属于新工具类，引入单向可混淆编码概念并简化陷门切换证明，无需左余哈希引理。</p>
+<p><strong>实际价值:</strong> 需工程化：DDH 实例可直接用于短签名场景，LWE 实例主要作为理论可行性参考以探索无陷门格签名的边界。</p>
+<p><strong>研究机会:</strong> 作者自陈 LWE 方案验证密钥过大（约 18TB），未见针对压缩验证密钥或优化存储效率的进一步研究。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3556] RaCSS: A Rank-CVE Signature Scheme</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3556">论文</a> | <a href="https://eprint.iacr.org/2026/3556.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 文章基于秩度量重构 CVE 识别协议，经 Fiat-Shamir 变换构建 RaCSS 签名方案，并首次提出可链接环签名及针对 Bellini 等人方案的通用伪造攻击。</p>
+<p><strong>关键结果:</strong> 128 比特安全级别下公钥约 40 字节、签名小于 10 kB；证明完备性、特殊零知识性及随机预言机模型下的匿名性与不可抵赖性；揭示 Bellini 方案存在无密钥即可通过所有验证挑战的漏洞。</p>
+<p><strong>创新点:</strong> 相对现有秩度量代码基线：属于新工具类，具体是首个秩度量可链接环签名及针对 Bellini 方案的通用伪造攻击构造。</p>
+<p><strong>实际价值:</strong> 需工程化：可直接应用于 NIST 第二轮征集中的后量子数字签名候选者替换或漏洞修复参考。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及的优化方向或特定参数空间探索机会。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3552] Incrementally Verifiable Computation in the Random Oracle Model</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Ziyi Guan</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3552">论文</a> | <a href="https://eprint.iacr.org/2026/3552.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 文章在随机预言机模型（ROM）下证伪了 Valiant 关于确定性计算 IVC 不可能的猜想，并给出了首个仅基于随机预言机的 P 类 IVC 构造。</p>
+<p><strong>关键结果:</strong> 在迭代 SHA-256 上的实现性能与现有 IVC 方案具有竞争力；同时证明了 ROM 中不存在具备黑盒知识健全性的 NP 类 IVC。</p>
+<p><strong>创新点:</strong> 相对 Valiant 猜想：属于新证明，具体通过构造首个仅依赖随机预言机的确定性计算 IVC 方案推翻了原假设。</p>
+<p><strong>实际价值:</strong> 可立即用：该实现可直接应用于需要高效验证长序列确定性计算的场景，且无需额外密码学假设。</p>
+<p><strong>研究机会:</strong> 作者指出 ROM 中具备普通健全性的 NP 类 IVC 可能性尚待探索，未见相关构造或否定结果。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3553] Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Mustafa Khairallah</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3553">论文</a> | <a href="https://eprint.iacr.org/2026/3553.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 证明理想模型下 XOR 组合两个 HAIFA 哈希函数的前像抵抗复杂度下限为 O(2^{2n/3})，填补了 Leurent-Wang 攻击与生日界之间的差距。</p>
+<p><strong>关键结果:</strong> 确立了 XOR 组合 HAIFA 函数前像攻击的复杂度下限为 O(2^{2n/3})，显著缩小了此前已知的攻击复杂度 Tilde{O}(2^{5n/6}) 与理论安全界之间的鸿沟。</p>
+<p><strong>创新点:</strong> 相对 Leurent-Wang 等先前的 MD 哈希 XOR 组合攻击研究：属于新证明，具体是针对 HAIFA 构造在理想压缩函数模型下的前像抵抗性给出了更紧的下界。</p>
+<p><strong>实际价值:</strong> 需工程化，为评估基于 HAIFA 的密码原语（如 HMAC）在 XOR 组合场景下的实际安全强度提供理论依据。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3554] Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Agni Datta</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3554">论文</a> | <a href="https://eprint.iacr.org/2026/3554.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 在无计算假设下，利用置换乘积固定点的电路下界，构建了首套由 AC^0 电路计算且能抵抗所有非均匀 AC^0 敌手的公钥加密方案。</p>
+<p><strong>关键结果:</strong> 方案在完美正确性基础上实现 IND-CPA 安全，支持密钥生成、加密与解密均为 AC^0 电路，并衍生出 oblivious transfer 及 NC^0 函数安全两方计算。</p>
+<p><strong>创新点:</strong> 相对 Degwekar-Vaikuntanathan-Vasudevan (CRYPTO 2016)：属于新问题类，首次将公钥加密纳入无条件 AC^0 设置并证明其安全性。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于无需计算假设的理论安全模型中构建基础密码原语。</p>
+<p><strong>研究机会:</strong> 作者自陈局限在于仅针对非均匀敌手及常数深度电路，未见对多项式深度或均匀敌手的扩展研究。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3555] Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Shafik Nassar</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3555">论文</a> | <a href="https://eprint.iacr.org/2026/3555.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 基于学习误差与见证加密假设，构建了对电路具有自适应安全且密文/密钥长度独立于属性长度的简洁属性基加密方案。</p>
+<p><strong>关键结果:</strong> 对于单比特消息，密文、解密密钥及主密钥长度均为安全参数和电路深度的多项式，且独立于属性长度与策略大小。</p>
+<p><strong>创新点:</strong> 相对以往需功能加密或不可区分性混淆：属于新工具类，具体是提出了基于学习误差假设的确定性计算统计完整性简洁论证。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要自适应安全且密钥/密文紧凑的电路属性基加密应用场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <h2>更新: 2026-12-23 10:26</h2>
 <p><em>新增 95 篇论文 (编号 3453--3550)</em></p>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3454] Private Set Intersection with Instance-Dependent Communication</h3>
@@ -1357,129 +1485,6 @@ code {
 <p><strong>关键结果:</strong> 在支持 AES 的平台上实现优于 Ghosh 等人 Multimixer 的性能，同时保持接近 $2^{-128}$ 的几乎均匀性与几乎普适性安全界。</p>
 <p><strong>创新点:</strong> 相对 Multimixer：属于组合优化类，通过融合两轮 AES 与交叉乘法适配不同硬件架构并解决输出尺寸问题。</p>
 <p><strong>实际价值:</strong> 可立即用：适用于移动设备等拥有原生 AES 指令的场景，直接替代现有通用哈希函数方案。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3493] Counting Across Free Layers: Smaller Zero-Sum Partitions for Keccak-f, Ascon-p, Xoodoo and Gaston</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Emanuele Bellini, Sharwan K. Tiwari, Paul Huynh, Mohamed Rachidi, Juan Grados</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Keccak-f, Ascon, Xoodoo, Gaston, zero-sum partition, inside-out distinguisher, division property, linear structure</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3493">论文</a> | <a href="https://eprint.iacr.org/2026/3493.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 利用自由层间的度计数与加权轮线性型交集，将 Keccak-f[1600] 等置换的零和分区单元尺寸压缩至设计阈值 2^800 以下。</p>
-<p><strong>关键结果:</strong> 针对 Keccak-f[1600] 的 17 轮构造出单元大小为 2^730 的零和分区，低于设计师设定的 2^800 安全界限。</p>
-<p><strong>创新点:</strong> 相对现有 Todo 划分属性等基线：属于新工具类，首创在自由 S 盒层间双向跨维度计数及加权轮下的拟阵交集最优权重分配方法。</p>
-<p><strong>实际价值:</strong> 需工程化：为评估海绵构造中内态不可直接选择特性对安全性的实际保护边界提供量化依据。</p>
-<p><strong>研究机会:</strong> 未见：作者未明确提及针对其他具体置换变体或更高轮数（如 24 轮）的扩展应用可能性。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3494] Approaching Capacity in Reed–Solomon IOPs with a Single Rabin Fingerprint</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Matteo Frigo, abhi shelat</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3494">论文</a> | <a href="https://eprint.iacr.org/2026/3494.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 利用 Rabin 多项式指纹技术替代线性模数，将 Polygero 协议中的批量响应压缩为单一指纹，实现 Johnson 半径外的直线路径见证提取。</p>
-<p><strong>关键结果:</strong> 在最佳情况下，响应指纹化相比 DEEP Revisited 的一次性实例化使证明者通信量减少超过 40%。</p>
-<p><strong>创新点:</strong> 相对 Polygero：属于组合优化类，具体是通过将评估点的线性模数替换为更高阶的随机不可约多项式来泛化 OOD 采样技术。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于需要超越 Johnson 半径并渐近逼近 Reed-Solomon 容量半径的交互式证明协议验证环节。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3495] Bounds on the girth of the Cayley graph and minimum collision length for Cayley hash functions based on matrices</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Alexander Demin, Alexey Ovchinnikov, Vladimir Shpilrain</p>
-</li>
-<li>
-<p><strong>分类:</strong> Applications</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3495">论文</a> | <a href="https://eprint.iacr.org/2026/3495.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对基于$2\times2$矩阵半群生成器的Cayley哈希函数，论文建立了碰撞长度与Cayley图围长的显式上下界。</p>
-<p><strong>关键结果:</strong> 对于256位素数$p$下的基准矩阵对，给出了具体的碰撞长度下界、上界以及对应Cayley图的围长下界与上界数值范围。</p>
-<p><strong>创新点:</strong> 相对传统基于群环的哈希构造：属于新参数类，具体是首次针对特定阶数矩阵半群同时量化了碰撞长度与图围长的理论界限。</p>
-<p><strong>实际价值:</strong> 需工程化：为评估基于矩阵乘法的Cayley哈希函数的抗碰撞安全性及实际密钥长度提供理论依据。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3497] Circuit ORAM Revisited: Tight Bucket Sizes under Practical Eviction Schedules</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Afonso Tinoco, Tianyao Gu, Elaine Shi</p>
-</li>
-<li>
-<p><strong>分类:</strong> Foundations</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3497">论文</a> | <a href="https://eprint.iacr.org/2026/3497.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对实际部署中仅执行两次或三次驱逐的 Circuit ORAM 场景，精确推导了独立于块数 N 的指数级存储桶尾部界限所需的最小存储桶大小 Z。</p>
-<p><strong>关键结果:</strong> 在叶子数 L≥N/2 的树结构中，R+2D 或 3D 调度在 Z=2 时、R+D 或 2D 调度在 Z=3 时均满足 stash≥R 的概率上界为 2(5/8)^R；当存储桶少一个槽位且 L=Θ(N) 时，访问每个地址一次后 stash 中剩余 Θ(N) 块。</p>
-<p><strong>创新点:</strong> 相对原始 Circuit ORAM 分析：属于新证明类，具体是修正了原分析中关于省略大存储桶和部分读路径驱逐的假设，给出了紧确的最小存储桶尺寸界限。</p>
-<p><strong>实际价值:</strong> 可立即用，直接指导实际部署中 Path ORAM 和 Circuit ORAM 的具体存储桶容量选择与配置验证。</p>
-<p><strong>研究机会:</strong> 未见作者明确提及未做或自陈局限的部分。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3499] The Siegel parahoric Isogeny graph of principally polarized superspecial abelian varieties</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Lam L. Pham</p>
-</li>
-<li>
-<p><strong>分类:</strong> Foundations</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3499">论文</a> | <a href="https://eprint.iacr.org/2026/3499.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 文章证明 Decru 和 Reijnders 定义的 principally polarized superspecial abelian varieties 的等变图等同于基于 Siegel parahoric 子群的算术双商上的 Hecke 图，并建立了谱间隙定理。</p>
-<p><strong>关键结果:</strong> 图的出度为 $d=\ell^{n(n+1)/2}$，除主特征值外所有邻接算子的其他特征值的绝对值不超过 $\ell^{n^2/2}$，且图是强连通和非周期的。</p>
-<p><strong>创新点:</strong> 相对 Decru 和 Reijnders (CRYPTO 2026)：属于新证明类，具体是利用 Bruhat-Tits 理论在 $\ell$ 处建立等变图与 Hecke 图的完全对应并刻画谱性质。</p>
-<p><strong>实际价值:</strong> 需工程化：为基于超特殊阿贝尔簇的等变图密码系统提供严格的数学基础以分析其混合时间和安全性边界。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3500] SIGNET: Signed, Sealed, Detached — A Signcryption Suite from Isogenies</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Paulo L. Barreto, Dustin Ray</p>
-</li>
-<li>
-<p><strong>分类:</strong> Public-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3500">论文</a> | <a href="https://eprint.iacr.org/2026/3500.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> SIGNET 基于同余曲线构建签名加密套件，利用掩蔽承诺技术将签名承诺隐藏于临时密钥的短路径终点，实现可分离签名与密文隐私。</p>
-<p><strong>关键结果:</strong> NIST 一级安全下密文仅比明文长 173 字节，发送方密钥比独立签密节省 53 字节，分离签名固定为 128 字节；多接收者扩展开销为 189+32N 字节。</p>
-<p><strong>创新点:</strong> 相对传统基于椭圆曲线的方案：属于新工具类，首次在同余曲线框架下实现掩蔽承诺机制以支持签名与密文解耦。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于需同时满足高安全性、低带宽及法律合规（如电子证据分离）的公钥加密场景。</p>
 <p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>

@@ -96,6 +96,134 @@ code {
 由 <a href="https://github.com/lym/ePrintSummary">ePrint Summary Tool</a> 生成</p>
 </blockquote>
 <hr />
+<h2>更新: 2026-12-24 10:52</h2>
+<p><em>新增 6 篇论文 (编号 3551--3556)</em></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3551] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Dario Catalano, Valentina Frasca, Emanuele Giunta</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3551">论文</a> | <a href="https://eprint.iacr.org/2026/3551.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 提出单向可混淆编码（One-Way Equivocable Encodings）框架，利用 DDH 或 LWE 假设在标准模型下构造短签名方案，无需格陷门或随机预言机。</p>
+<p><strong>关键结果:</strong> 基于 DDH 的方案仅需 2.25 个域元素且支持 $2^{64}$ 次签名查询；基于 LWE 的方案状态独立但验证密钥达 18TB，仅具可行性意义。</p>
+<p><strong>创新点:</strong> 相对 CFG 及 CFG$^+$：属于新工具类，引入单向可混淆编码概念并简化陷门切换证明，无需左余哈希引理。</p>
+<p><strong>实际价值:</strong> 需工程化：DDH 实例可直接用于短签名场景，LWE 实例主要作为理论可行性参考以探索无陷门格签名的边界。</p>
+<p><strong>研究机会:</strong> 作者自陈 LWE 方案验证密钥过大（约 18TB），未见针对压缩验证密钥或优化存储效率的进一步研究。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3556] RaCSS: A Rank-CVE Signature Scheme</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3556">论文</a> | <a href="https://eprint.iacr.org/2026/3556.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 文章基于秩度量重构 CVE 识别协议，经 Fiat-Shamir 变换构建 RaCSS 签名方案，并首次提出可链接环签名及针对 Bellini 等人方案的通用伪造攻击。</p>
+<p><strong>关键结果:</strong> 128 比特安全级别下公钥约 40 字节、签名小于 10 kB；证明完备性、特殊零知识性及随机预言机模型下的匿名性与不可抵赖性；揭示 Bellini 方案存在无密钥即可通过所有验证挑战的漏洞。</p>
+<p><strong>创新点:</strong> 相对现有秩度量代码基线：属于新工具类，具体是首个秩度量可链接环签名及针对 Bellini 方案的通用伪造攻击构造。</p>
+<p><strong>实际价值:</strong> 需工程化：可直接应用于 NIST 第二轮征集中的后量子数字签名候选者替换或漏洞修复参考。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及的优化方向或特定参数空间探索机会。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3552] Incrementally Verifiable Computation in the Random Oracle Model</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Ziyi Guan</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3552">论文</a> | <a href="https://eprint.iacr.org/2026/3552.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 文章在随机预言机模型（ROM）下证伪了 Valiant 关于确定性计算 IVC 不可能的猜想，并给出了首个仅基于随机预言机的 P 类 IVC 构造。</p>
+<p><strong>关键结果:</strong> 在迭代 SHA-256 上的实现性能与现有 IVC 方案具有竞争力；同时证明了 ROM 中不存在具备黑盒知识健全性的 NP 类 IVC。</p>
+<p><strong>创新点:</strong> 相对 Valiant 猜想：属于新证明，具体通过构造首个仅依赖随机预言机的确定性计算 IVC 方案推翻了原假设。</p>
+<p><strong>实际价值:</strong> 可立即用：该实现可直接应用于需要高效验证长序列确定性计算的场景，且无需额外密码学假设。</p>
+<p><strong>研究机会:</strong> 作者指出 ROM 中具备普通健全性的 NP 类 IVC 可能性尚待探索，未见相关构造或否定结果。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3553] Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Mustafa Khairallah</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3553">论文</a> | <a href="https://eprint.iacr.org/2026/3553.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 证明理想模型下 XOR 组合两个 HAIFA 哈希函数的前像抵抗复杂度下限为 O(2^{2n/3})，填补了 Leurent-Wang 攻击与生日界之间的差距。</p>
+<p><strong>关键结果:</strong> 确立了 XOR 组合 HAIFA 函数前像攻击的复杂度下限为 O(2^{2n/3})，显著缩小了此前已知的攻击复杂度 Tilde{O}(2^{5n/6}) 与理论安全界之间的鸿沟。</p>
+<p><strong>创新点:</strong> 相对 Leurent-Wang 等先前的 MD 哈希 XOR 组合攻击研究：属于新证明，具体是针对 HAIFA 构造在理想压缩函数模型下的前像抵抗性给出了更紧的下界。</p>
+<p><strong>实际价值:</strong> 需工程化，为评估基于 HAIFA 的密码原语（如 HMAC）在 XOR 组合场景下的实际安全强度提供理论依据。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3554] Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Agni Datta</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3554">论文</a> | <a href="https://eprint.iacr.org/2026/3554.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 在无计算假设下，利用置换乘积固定点的电路下界，构建了首套由 AC^0 电路计算且能抵抗所有非均匀 AC^0 敌手的公钥加密方案。</p>
+<p><strong>关键结果:</strong> 方案在完美正确性基础上实现 IND-CPA 安全，支持密钥生成、加密与解密均为 AC^0 电路，并衍生出 oblivious transfer 及 NC^0 函数安全两方计算。</p>
+<p><strong>创新点:</strong> 相对 Degwekar-Vaikuntanathan-Vasudevan (CRYPTO 2016)：属于新问题类，首次将公钥加密纳入无条件 AC^0 设置并证明其安全性。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于无需计算假设的理论安全模型中构建基础密码原语。</p>
+<p><strong>研究机会:</strong> 作者自陈局限在于仅针对非均匀敌手及常数深度电路，未见对多项式深度或均匀敌手的扩展研究。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3555] Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Shafik Nassar</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3555">论文</a> | <a href="https://eprint.iacr.org/2026/3555.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 基于学习误差与见证加密假设，构建了对电路具有自适应安全且密文/密钥长度独立于属性长度的简洁属性基加密方案。</p>
+<p><strong>关键结果:</strong> 对于单比特消息，密文、解密密钥及主密钥长度均为安全参数和电路深度的多项式，且独立于属性长度与策略大小。</p>
+<p><strong>创新点:</strong> 相对以往需功能加密或不可区分性混淆：属于新工具类，具体是提出了基于学习误差假设的确定性计算统计完整性简洁论证。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要自适应安全且密钥/密文紧凑的电路属性基加密应用场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <h2>更新: 2026-12-23 10:26</h2>
 <p><em>新增 95 篇论文 (编号 3453--3550)</em></p>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3454] Private Set Intersection with Instance-Dependent Communication</h3>

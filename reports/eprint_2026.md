@@ -5,6 +5,135 @@
 
 ---
 
+## 更新: 2026-12-24 10:52
+
+*新增 6 篇论文 (编号 3551--3556)*
+
+### [推荐] [2026/3551] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors
+
+- **匹配关键字:** lattice, LWE
+
+- **作者:** Dario Catalano, Valentina Frasca, Emanuele Giunta
+
+- **分类:** Foundations
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3551) | [PDF](https://eprint.iacr.org/2026/3551.pdf)
+
+
+> **核心思想:** 提出单向可混淆编码（One-Way Equivocable Encodings）框架，利用 DDH 或 LWE 假设在标准模型下构造短签名方案，无需格陷门或随机预言机。
+>
+> **关键结果:** 基于 DDH 的方案仅需 2.25 个域元素且支持 $2^{64}$ 次签名查询；基于 LWE 的方案状态独立但验证密钥达 18TB，仅具可行性意义。
+>
+> **创新点:** 相对 CFG 及 CFG$^+$：属于新工具类，引入单向可混淆编码概念并简化陷门切换证明，无需左余哈希引理。
+>
+> **实际价值:** 需工程化：DDH 实例可直接用于短签名场景，LWE 实例主要作为理论可行性参考以探索无陷门格签名的边界。
+>
+> **研究机会:** 作者自陈 LWE 方案验证密钥过大（约 18TB），未见针对压缩验证密钥或优化存储效率的进一步研究。
+
+---
+### [推荐] [2026/3556] RaCSS: A Rank-CVE Signature Scheme
+
+- **匹配关键字:** post-quantum
+
+- **作者:** Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter
+
+- **分类:** Cryptographic protocols
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3556) | [PDF](https://eprint.iacr.org/2026/3556.pdf)
+
+
+> **核心思想:** 文章基于秩度量重构 CVE 识别协议，经 Fiat-Shamir 变换构建 RaCSS 签名方案，并首次提出可链接环签名及针对 Bellini 等人方案的通用伪造攻击。
+>
+> **关键结果:** 128 比特安全级别下公钥约 40 字节、签名小于 10 kB；证明完备性、特殊零知识性及随机预言机模型下的匿名性与不可抵赖性；揭示 Bellini 方案存在无密钥即可通过所有验证挑战的漏洞。
+>
+> **创新点:** 相对现有秩度量代码基线：属于新工具类，具体是首个秩度量可链接环签名及针对 Bellini 方案的通用伪造攻击构造。
+>
+> **实际价值:** 需工程化：可直接应用于 NIST 第二轮征集中的后量子数字签名候选者替换或漏洞修复参考。
+>
+> **研究机会:** 未见：作者未明确提及的优化方向或特定参数空间探索机会。
+
+---
+### [2026/3552] Incrementally Verifiable Computation in the Random Oracle Model
+
+- **作者:** Ziyi Guan
+
+- **分类:** Foundations
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3552) | [PDF](https://eprint.iacr.org/2026/3552.pdf)
+
+
+> **核心思想:** 文章在随机预言机模型（ROM）下证伪了 Valiant 关于确定性计算 IVC 不可能的猜想，并给出了首个仅基于随机预言机的 P 类 IVC 构造。
+>
+> **关键结果:** 在迭代 SHA-256 上的实现性能与现有 IVC 方案具有竞争力；同时证明了 ROM 中不存在具备黑盒知识健全性的 NP 类 IVC。
+>
+> **创新点:** 相对 Valiant 猜想：属于新证明，具体通过构造首个仅依赖随机预言机的确定性计算 IVC 方案推翻了原假设。
+>
+> **实际价值:** 可立即用：该实现可直接应用于需要高效验证长序列确定性计算的场景，且无需额外密码学假设。
+>
+> **研究机会:** 作者指出 ROM 中具备普通健全性的 NP 类 IVC 可能性尚待探索，未见相关构造或否定结果。
+
+---
+### [2026/3553] Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions
+
+- **作者:** Mustafa Khairallah
+
+- **分类:** Secret-key cryptography
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3553) | [PDF](https://eprint.iacr.org/2026/3553.pdf)
+
+
+> **核心思想:** 证明理想模型下 XOR 组合两个 HAIFA 哈希函数的前像抵抗复杂度下限为 O(2^{2n/3})，填补了 Leurent-Wang 攻击与生日界之间的差距。
+>
+> **关键结果:** 确立了 XOR 组合 HAIFA 函数前像攻击的复杂度下限为 O(2^{2n/3})，显著缩小了此前已知的攻击复杂度 Tilde{O}(2^{5n/6}) 与理论安全界之间的鸿沟。
+>
+> **创新点:** 相对 Leurent-Wang 等先前的 MD 哈希 XOR 组合攻击研究：属于新证明，具体是针对 HAIFA 构造在理想压缩函数模型下的前像抵抗性给出了更紧的下界。
+>
+> **实际价值:** 需工程化，为评估基于 HAIFA 的密码原语（如 HMAC）在 XOR 组合场景下的实际安全强度提供理论依据。
+>
+> **研究机会:** 未见
+
+---
+### [2026/3554] Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds
+
+- **作者:** Agni Datta
+
+- **分类:** Foundations
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3554) | [PDF](https://eprint.iacr.org/2026/3554.pdf)
+
+
+> **核心思想:** 在无计算假设下，利用置换乘积固定点的电路下界，构建了首套由 AC^0 电路计算且能抵抗所有非均匀 AC^0 敌手的公钥加密方案。
+>
+> **关键结果:** 方案在完美正确性基础上实现 IND-CPA 安全，支持密钥生成、加密与解密均为 AC^0 电路，并衍生出 oblivious transfer 及 NC^0 函数安全两方计算。
+>
+> **创新点:** 相对 Degwekar-Vaikuntanathan-Vasudevan (CRYPTO 2016)：属于新问题类，首次将公钥加密纳入无条件 AC^0 设置并证明其安全性。
+>
+> **实际价值:** 可立即用：适用于无需计算假设的理论安全模型中构建基础密码原语。
+>
+> **研究机会:** 作者自陈局限在于仅针对非均匀敌手及常数深度电路，未见对多项式深度或均匀敌手的扩展研究。
+
+---
+### [2026/3555] Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption
+
+- **作者:** Shafik Nassar
+
+- **分类:** Foundations
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3555) | [PDF](https://eprint.iacr.org/2026/3555.pdf)
+
+
+> **核心思想:** 基于学习误差与见证加密假设，构建了对电路具有自适应安全且密文/密钥长度独立于属性长度的简洁属性基加密方案。
+>
+> **关键结果:** 对于单比特消息，密文、解密密钥及主密钥长度均为安全参数和电路深度的多项式，且独立于属性长度与策略大小。
+>
+> **创新点:** 相对以往需功能加密或不可区分性混淆：属于新工具类，具体是提出了基于学习误差假设的确定性计算统计完整性简洁论证。
+>
+> **实际价值:** 可立即用：适用于需要自适应安全且密钥/密文紧凑的电路属性基加密应用场景。
+>
+> **研究机会:** 未见
+
+---
+
 ## 更新: 2026-12-23 10:26
 
 *新增 95 篇论文 (编号 3453--3550)*

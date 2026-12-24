@@ -100,6 +100,120 @@ code {
 <p class="nav"><a href="2026-12-8.html">← 上一页</a><a href="index.html">目录</a></p>
 <h2>更新（续）: 2026-12-01 17:09</h2>
 <p><em>新增 90 篇论文 (编号 3016--3107)</em></p>
+<section class="paper"><h3>[2026/3078] HCENC: How to Design an Efficient Committing Beyond-Birthday-Bound Accordion from a Block Cipher with n-Bit Blocks and Keys</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Roberto Avanzi</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3078">论文</a> | <a href="https://eprint.iacr.org/2026/3078.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 现有的可调整加密模式（accordions）虽能提供超越生日界限的安全性，但在密钥承诺强度、计算开销及设计准则遵循度上存在显著差异。</p>
+<p><strong>主要贡献:</strong> 本文提出 HCENC 方案，将其构建于 n 位块与密钥的分组密码、n 位 AXU 哈希函数及 CENC 的掩码计数器模式之上，实现了强可调整伪随机置换且具备超越生日界限的密钥承诺能力。</p>
+<p><strong>达到效果:</strong> 在理想分组密码模型下，HCENC 对满足三个弱条件的任意密钥派生均能提供约 $2^n/w$ 块的安全强度；具体实例中结合 AES-128 与 UCX 变换及 AES-256 遮罩器，实现了 116 位的 CMT-1 和 CMT-4 安全性。</p>
+<p><strong>技术梗概:</strong> 该方案采用分组密码、AXU 哈希函数与掩码计数器模式作为核心原语，并通过引入第二组更长密钥的分组密码来突破单一主密钥下的生日界限限制。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3079] Thermodynamic Objective for Differential Trail Clustering</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Yunjae Hwang, Deukjo Hong, Seokhie Hong, Dongjae Lee, Jaechul Sung, Byoungjin Seok</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3079">论文</a> | <a href="https://eprint.iacr.org/2026/3079.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 差分搜索旨在寻找具有较高组合概率的输入输出差分轨迹，传统方法往往难以有效平衡单一强轨迹与多个弱轨迹的贡献。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种基于统计力学和独立轮密钥模型的‘热力学目标’，将轨迹权重映射为能量，利用自由能最小化原理来最大化差分簇的总概率。</p>
+<p><strong>达到效果:</strong> 实验在六种分组密码上验证了该方法的有效性，特别是在 SKINNY 和 Midori 算法中取得了显著改进，并揭示了不同密码结构中主导轨迹权重的差异机制。</p>
+<p><strong>技术梗概:</strong> 研究采用马尔可夫链蒙特卡洛（MCMC）方法遍历共享输入输出差分的多个副本配置，通过局部转移概率避免全概率求和，最终利用精确求和来认证差分概率下界。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3080] A Taxonomy of Invalid Cryptanalytic Attacks with Application to Chen et al.'s Synchronized CLAS</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Zhiyuan Sui, Maoning Wang, Yujiao Sun, Fagen Li</p>
+</li>
+<li>
+<p><strong>分类:</strong> Unknown</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3080">论文</a> | <a href="https://eprint.iacr.org/2026/3080.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 聚合签名作为压缩多个签名为单一短签名的基本原语，其文献长期受困于双重混淆：大量被广泛引用的安全方案实则易受高效攻击，而真正安全的方案却屡遭误报为被攻破。</p>
+<p><strong>主要贡献:</strong> 本文提出了一套针对聚合签名方案的无效密码分析攻击分类体系，确立了判定攻击有效性的三个正交标准，并据此重新评估了 Chen 等人证书less 聚合签名（CLAS）方案的五项公开攻击。</p>
+<p><strong>达到效果:</strong> 研究证实上述五项攻击均无法构成有效突破，独立修正了原始安全归约中的缺陷，确证该方案具备选择消息攻击（CMA）安全性，且其仍是目前最高效的 CMA 安全 CLAS 方案。</p>
+<p><strong>技术梗概:</strong> 通过构建基于正交准则的攻击有效性判定框架，系统性地甄别真实密码分析与存在逻辑漏洞的攻击，从而遏制聚合签名领域中因无效攻击引发的无谓“攻破 - 修复”循环。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3082] Cryptanalytic Extraction of Multilayer Transformers</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Xiaoen Lin, Ruijie Ma, Yi Chen, Hongbo Yu, Anyu Wang, Xiaoyun Wang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3082">论文</a> | <a href="https://eprint.iacr.org/2026/3082.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 针对连续输入可自由选择且残差状态能以高精度观测的无偏多层 Transformer 模型，研究聚焦于参数恢复问题。</p>
+<p><strong>主要贡献:</strong> 本文首次提出了此类多层 Transformer 的密码分析提取方法，并给出了适用于随机权重、预 RMSNorm 及 SwiGLU 前馈块等架构的参数恢复算法。</p>
+<p><strong>达到效果:</strong> 在满足特定维度与重构条件的前提下，该程序能够从精确的响应系数中恢复出等效网络的全投影权重，并在小规模合成模型（层数高达六层）上实现了数值验证。</p>
+<p><strong>技术梗概:</strong> 核心思想为层解耦技术：通过缩放输入暴露主导残差响应以评估归一化输入上的分量总和，并利用次级响应保留重构等效网络所需的分量交互作用。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3083] Bent Decompositions of Quartics in Eight Variables</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Solmaz Salimi, Samad Alaamati</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3083">论文</a> | <a href="https://eprint.iacr.org/2026/3083.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 布尔函数在密码学中具有重要应用，其中四次型函数的分解是研究其结构特性的关键问题。</p>
+<p><strong>主要贡献:</strong> 本文证明了八个变量中任意次数不超过四的布尔函数均可表示为六个弯函数的和，并将 Tokareva (2014) 给出的上界从 140 显著降低。</p>
+<p><strong>达到效果:</strong> 研究覆盖了 Langevin 和 Leander 目录中的 998 个非零四次型类，并针对 Carlet 等人识别的特定五类（含六维降次空间）证明了仅需四个加数即可覆盖所有低阶项选择。</p>
+<p><strong>技术梗概:</strong> 该结果基于对大量四次型轨道的计算验证，并利用机器检查的见证（machine-checked witness）确保了每个类别分解结论的正确性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3085] An Index-Based Number Field Sieve for Integer Factorization</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Oisin Robinson</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3085">论文</a> | <a href="https://eprint.iacr.org/2026/3085.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 传统数域筛法（NFS）在整数分解中需处理有理侧与代数侧的匹配及结果拼接，计算开销较大。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种基于指数（Index-Based）的单侧数域筛法，通过利用单代数数域中的指数阶消除有理侧并简化结果拼接过程。</p>
+<p><strong>达到效果:</strong> 该方法在特定素数条件下能以约 1/2 的概率使分解元素落在非整系数子环外，从而实现无需计算整数环 $\mathcal{O}_K$ 的整数分解。</p>
+<p><strong>技术梗概:</strong> 核心技术包括利用 $\mathbb{F}_2$ 线性代数将光滑线性元素组合为全局平方元，并结合未分歧奇素数对指数的局部性质进行概率性筛选。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3089] Bit-Exact Symmetric Cryptography on Commercial Edge AI Accelerators: Exactness, Wall-Plug Energy, and Five Silent Failures</h3>
 <ul>
 <li>

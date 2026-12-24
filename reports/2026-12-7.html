@@ -100,6 +100,129 @@ code {
 <p class="nav"><a href="2026-12-6.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-8.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-08 11:12</h2>
 <p><em>新增 75 篇论文 (编号 3108--3184)</em></p>
+<section class="paper"><h3>[2026/3112] Fixed-Point Antrag Signatures and Their Application to Compact Identity-Based Signatures</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Zhaohui Cheng, Bo Dan, Kaixin Xiong</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3112">论文</a> | <a href="https://eprint.iacr.org/2026/3112.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> Antrag 是一种基于环状陷门（annular trapdoors）的紧凑 NTRU 签名方案，旨在提供高效的数字签名功能。</p>
+<p><strong>主要贡献:</strong> 本文提供了 Antrag 方案的完整定点实现与经典随机预言机模型下的不可伪造性证明，并针对 Apple M5、Intel Core i7-13700 及 Cortex-M4 等硬件平台进行了基准测试。</p>
+<p><strong>达到效果:</strong> Cholesky 签名者在 512 和 1024 次幂下比普通 Falcon 基线快 1.68 至 2.06 倍，而 Crown 签名者密钥准备速度提升显著；在嵌入式 Cortex-M4 上，Cholesky 相比 Falcon 基准减少了约 5.5% 至 9.1% 的签名周期及 SRAM 占用。</p>
+<p><strong>技术梗概:</strong> 研究采用了精确中心构造与固定点近似采样技术，涵盖密钥生成、准备及随机化普通/消息恢复签名流程，并在有限域实现中认证了准备误差、有限采样及重试失败等安全边界。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3115] A Security Model for RSA Blinded-Key Signatures: Simulation, owner-key protection, and preservation of the underlying RSA problems</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Lucas C. Ferreira</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>关键词:</strong> blinded-key signatures, RSA, delegated signing, key exposure, security reductions, formal verification, Lean</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3115">论文</a> | <a href="https://eprint.iacr.org/2026/3115.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 盲密钥签名允许移动代理在保留长期私钥的前提下获得委托签名指数，但现有方案缺乏应对自适应委托及委托密钥泄露的安全模型。</p>
+<p><strong>主要贡献:</strong> 本文构建了支持自适应委托与委托密钥暴露的 RSA 盲密钥签名安全模型，并设计了公开模拟器以在隐藏 RSA 欧拉函数条件下界定统计误差。</p>
+<p><strong>达到效果:</strong> 该研究证明了在固定 RSA 密钥生成器下，基于分解假设可实现多项式时间对抗者难以攻破的所有者私钥保护，同时明确了采样损耗与多项式计算开销的上界。</p>
+<p><strong>技术梗概:</strong> 核心方法包括构建公开模拟器进行统计误差界定、建立委托签名伪造与原 RSA 方案不可伪造性之间的归约关系，并利用 Lean 形式化验证代数与概率论证。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3118] Differential Fault Analysis and Reduced-Round Cube Cryptanalysis of Draco V1</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Akhilesh Siddhanti</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Draco V1, Cube attack, Differential fault attack, Boolean differentiation, SAT solver</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3118">论文</a> | <a href="https://eprint.iacr.org/2026/3118.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> Draco V1 作为一种轻量级流密码，通过维持较小的内部状态和重用密钥位来降低易失性存储需求，但其设计引发了关于初始化缩减后的代数关系及全初始化后单比特故障信息的两个关键安全问题。</p>
+<p><strong>主要贡献:</strong> 本文针对 Draco V1 分别提出了基于选择 IV 查询的立方分析（Cube Cryptanalysis）与差分故障攻击（Differential Fault Analysis），旨在揭示其内部状态的身份关系并评估故障定位分类器的有效性。</p>
+<p><strong>达到效果:</strong> 在缩减初始化场景下，研究确立了 36 维、11 维及 4 维的立方求和关系，其中 19 维立方在 108 轮次对 95.032% 的测试密钥呈现零和特性；在全初始化故障分析中，多层感知机分类器在独立密钥组上的唯一 Top-1 准确率达到了 28.88%，且结合精确故障位置可实现密钥恢复。</p>
+<p><strong>技术梗概:</strong> 主要技术包括利用精确布尔微分与中间状态恒等式构建高维立方结构、执行可逆的立方坐标变换以推导零和关系、以及独立评估基于 SAT 求解器的故障恢复算法与宽多层感知机（MLP）分类器性能。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3119] Bounds on the Homogeneity Degree of Bent Functions</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Megan du Preez, Lukas Kolsch, Cooper O'Kuhn, Freeman Slaughter, Kovid Tandon, Divyesh Vaghasiya</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3119">论文</a> | <a href="https://eprint.iacr.org/2026/3119.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> Bent 布尔函数在密码学哈希函数和分组密码构造中应用广泛，其中齐次 Bent 函数的同构度界是研究热点。</p>
+<p><strong>主要贡献:</strong> 本文证明了偶数维度（除 n=14 外）下齐次布尔 Bent 函数的统一度界 $d\leq\lfloor\frac{n}{4}\rfloor+1$，消除了 Meng 等人界中的 $O(\sqrt{n})$ 项，并结合 Delsarte 编码 LP 与 Salmon 半速率定理给出了渐近界；同时利用 Krawtchouk 矩公式确定了特定小参数的候选支撑轮廓，发现了新的 10 变量 3-齐次 Bent 函数。</p>
+<p><strong>达到效果:</strong> 对于输出数 $\mu\geq2$ 的齐次向量 Bent 函数，证明了度界 $d&lt;\frac{n}{4}-c\sqrt{n}+c'$（含显式常数），在 $\mu=2$ 时优于所有偶数 $n\geq112$，在 $\mu=4$ 时优于所有偶数 $n\geq20$；针对向量对偶 Bent 函数，利用 MacWilliams 恒等式的完整系数系统将 Hyun 的最小度界排除阈值从 $m=8$ 降至 $m=6$。</p>
+<p><strong>技术梗概:</strong> 研究综合运用了 Krawtchouk 矩公式、Delsarte 编码线性规划、Salmon 半速率定理以及向量 Bent 函数的 MacWilliams 恒等式系数系统分析技术。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3120] Distinguishing Split Random Reversible Circuits</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Mark Zhandry</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3120">论文</a> | <a href="https://eprint.iacr.org/2026/3120.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> Canetti 等人提出的基于局部混合的可逆电路混淆框架，其安全性证明依赖于一个关键的分裂电路伪随机性（SCP）假设，旨在将理论上的混淆应用转化为实用方案。</p>
+<p><strong>主要贡献:</strong> 本文证明了 SCP 假设不成立，揭示出仅需观察电路的第一个门即可破坏该假设的安全性，且该攻击广泛适用于多种 SCP 假设的变体形式。</p>
+<p><strong>达到效果:</strong> 研究结果挑战了当前可逆电路混淆的整体设计哲学，表明现有针对随机电路混淆的攻击努力未能涵盖由 SCP 假设支撑的理论基础。</p>
+<p><strong>技术梗概:</strong> 作者采用了一种简化的区分攻击技术，通过仅分析电路首门即能打破分裂电路的伪随机性，从而证伪了原安全性归约中的核心条件。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3121] Computationally Indistinguishable Learning</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Matthew Gray, Taiga Hiroka, Min-Hsiu Hsieh</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Computational Learning Theory</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3121">论文</a> | <a href="https://eprint.iacr.org/2026/3121.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 标准分布学习与 PAC 学习框架要求学习者的输出在统计意义上与目标分布不可区分，但这对于仅由计算受限算法使用的场景而言条件过强。</p>
+<p><strong>主要贡献:</strong> 本文研究了将不可区分性标准从统计意义放宽至计算意义后，对均匀样本类学习目标的学习能力产生的影响，并证明了统计学习与计算学习概念间存在本质差异。</p>
+<p><strong>达到效果:</strong> 在单向函数及 SZK 预言机假设下，由均匀 PPT 算法生成的分布类无法在标准定义下被高效学习；然而在不依赖任何计算假设的前提下，仅需计算不可区分性即可实现对该类的高效学习。</p>
+<p><strong>技术梗概:</strong> 研究基于实验的统计与计算不可区分性分析，结合单向函数、SZK 预言机及均匀 PPT 算法模型，通过构造分离实例论证了计算学习理论的边界。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3122] Refined Complexity of Supersingular Isogeny Path Finding via Smooth Cyclic Isogenies</h3>
 <ul>
 <li>
@@ -1249,147 +1372,6 @@ code {
 <p><strong>主要贡献:</strong> 本文通过两个选择失败攻击推翻了该安全性主张，揭示了恶意服务器可篡改密文以诱导客户端在解密后对猜测的查询位置产生更高接受概率；同时提出了一种修复方案，要求服务器证明返回密文源自规定计算，使客户端能在解密前直接拒绝被操纵的数据。</p>
 <p><strong>达到效果:</strong> 实验表明，在原参数设置下，当猜测正确时单位置测试的客户端接受概率约为 6%，否则可忽略不计，证实了原有协议存在显著信息泄露漏洞；修复后的 vPIR 方案在无需额外客户端存储的前提下，同时保障了查询隐私与答案正确性。</p>
 <p><strong>技术梗概:</strong> 攻击利用同态加密下密文修改导致解密后验证逻辑失效的特性，结合线性结构构造针对提示承诺的紧凑证明；修复方案则通过在线验证计算输出证明替代传统解密后内容校验，从而阻断恶意服务器利用客户端存储不足进行的选择性泄露攻击。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3040] Anamorphism Beyond One-To-One Messaging: PKE with Public-Key Anamorphic Broadcast Encryption</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> lattice, LWE</p>
-</li>
-<li>
-<p><strong>作者:</strong> Xuan Thanh Do, Gaspard Meunier, Giuseppe Persiano, Duong Hieu Phan, Moti Yung</p>
-</li>
-<li>
-<p><strong>分类:</strong> Unknown</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3040">论文</a> | <a href="https://eprint.iacr.org/2026/3040.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 现有形态学密码学（Anamorphic Cryptography）主要支持在密文中嵌入针对单一接收者的隐藏消息，且该消息能抵抗拥有接收者密钥或已知明文内容的强敌手。</p>
-<p><strong>主要贡献:</strong> 本文首次将形态学通信从点对点扩展至广播信道下的多对多场景，提出了一种基于公钥加密的形态学广播加密方案（PKE with Public-Key Anamorphic Broadcast Encryption）。</p>
-<p><strong>达到效果:</strong> 该方案允许在单个接收者的密文中提取出多个针对不同匿名影子群体（shadow groups）的独立隐藏消息，即使敌手切断了部分通信链路，只要群组中至少有一名成员在线即可成功接收指令。</p>
-<p><strong>技术梗概:</strong> 研究形式化了公钥加密形态学广播模式（Public-Key Encryption with an Anamorphic Broadcast Mode），利用预先设计的公钥加密方案实现多通道隐蔽信息分发，确保不同影子群体能独立获取差异化的隐藏内容。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3042] End-to-End Framework for  Maliciously Secure Threshold Homomorphic Encryption</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> homomorphic encryption</p>
-</li>
-<li>
-<p><strong>作者:</strong> Intak Hwang, Jinyeong Seo</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3042">论文</a> | <a href="https://eprint.iacr.org/2026/3042.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 现有的阈值同态加密（ThHE）方案多侧重于单一阶段，缺乏端到端的协议设计，且往往仅考虑被动安全或在理论上处理恶意攻击而缺乏具体实例与开销评估。</p>
-<p><strong>主要贡献:</strong> 本文构建了一个覆盖从分布式密钥生成到解密的全流程 ThHE 方案及其安全计算协议，并在通用组合性框架下提供了针对恶意敌手的全面安全性分析。</p>
-<p><strong>达到效果:</strong> 该方案实现了无需依赖可信方或外部 MPC 功能的恶意安全同态加密，可作为 MPC 功能性的直接替代方案，并量化了实现恶意安全所需的零知识证明开销。</p>
-<p><strong>技术梗概:</strong> 研究采用端到端架构设计，结合通用组合性（UC）框架进行安全性证明，并通过实例化所有必要的知识性零知识论证来验证密码学参数的良构性。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3044] Quorus 2.0: Practical and Scalable Threshold Signature Scheme for NIST-Standardized ML-DSA</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> post-quantum, homomorphic encryption</p>
-</li>
-<li>
-<p><strong>作者:</strong> Alexander Bienstock, Leo de Castro, Antigoni Polychroniadou, Akash Shah, Akira Takahashi</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3044">论文</a> | <a href="https://eprint.iacr.org/2026/3044.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> ML-DSA 作为 NIST 标准化的后量子签名算法，其阈值方案旨在允许多个无密钥持有者协同生成符合标准验证协议的签名。现有方案受限于参与方数量、依赖全同态加密或混合算术 - 布尔计算导致的高开销，且为避免 MPC 内哈希函数评估而泄露拒绝尝试的转录信息。</p>
-<p><strong>主要贡献:</strong> 本文首次证明 ML-DSA 被拒绝的转录可在统计上模拟，无需添加噪声或额外计算假设，从而确保输出签名严格遵循标准分布。基于此，作者构建了一种仅使用原生模数 q 的高效阈值协议，实现了任意参与方数量下的安全性与效率突破。</p>
-<p><strong>达到效果:</strong> 该方案支持任意数量的参与方并在恶意腐化比例低于 n/2 时保持安全，仅需 4 轮在线签名且在线通信量较同类最优方案减少 3.3 倍。同时，协议完全避免了修改底层算法或依赖超出现有假设的计算模型，确保了标准化的兼容性。</p>
-<p><strong>技术梗概:</strong> 研究结合了统计模拟技术以处理拒绝转录，并设计了基于算术模 q 的高效阈值协议架构。通过优化混合计算策略，该方案在无需全同态加密的前提下实现了可扩展性与低延迟的在线签名性能。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3045] Anamorphic Broadcast Encryption, Revisited</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> LWE</p>
-</li>
-<li>
-<p><strong>作者:</strong> Dennis Faut, Chuanwei Lin, Tapas Pal, Andy Rupp</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Anamorphic cryptography, Broadcast encryption</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3045">论文</a> | <a href="https://eprint.iacr.org/2026/3045.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> Anamorphic encryption 旨在使普通密文能够承载隐藏附加信息，即便在普通解密密钥泄露的情况下，该信息的存在仍不可察觉。</p>
-<p><strong>主要贡献:</strong> 本文针对 Do et al. (EUROCRYPT 2025) 提出的 Dual-Regev 广播方案提出了区分攻击，并构建了支持向固定群组一次性传递 L 位公共消息的 Anamorphic 广播通道。</p>
-<p><strong>达到效果:</strong> 该方案在普通解密密钥泄露时仍能保证 Anamorphic 安全性及消息隐私性，并在密钥未泄露时提供联合消息隐私性，所有安全保证均基于标准模型下的学习错误 (LWE) 假设。</p>
-<p><strong>技术梗概:</strong> 发送方利用公开信息采样与接收者 Anamorphic 公钥相关的加密随机数，确保普通解密及其残差分布保持不变，并将该技术实例化于注册基加密的批处理 laconic 核心及 Epoque 方案的加密层中。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3047] Forging Encrypted Linear Checksums in Verifiable FHE: A Cryptanalysis of DataSeal</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> homomorphic encryption</p>
-</li>
-<li>
-<p><strong>作者:</strong> Jiseok Bang, Seungkwang Lee</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>关键词:</strong> verifiable homomorphic encryption, cryptanalysis, DataSeal, linear checksum, integrity, private inference</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3047">论文</a> | <a href="https://eprint.iacr.org/2026/3047.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> DataSeal 方案利用全同态加密（FHE）评估器生成加密的秘密线性校验和，旨在确保输出验证的可靠性。</p>
-<p><strong>主要贡献:</strong> 本文针对 DataSeal 进行了密码分析，揭示了其矩阵校验机制在独立认证输入列下存在概率为 $1-q^{-2}$ 的非零校验和保持错误攻击，并进一步分析了添加独立校验行后的修复方案及共因子攻击的有效性。</p>
-<p><strong>达到效果:</strong> 研究证实，即使强制执行双重校验，攻击者仍可在不增加密文乘法深度的情况下伪造电路；对于 $t \ge 2$ 行的修复方案，成功概率被限制在 $q^{-(t-1)}$ 量级，但暴露加密标签会消耗约一行保护强度。</p>
-<p><strong>技术梗概:</strong> 主要技术包括针对加密输入列的深度一攻击、利用公共基列的深度零攻击、固定系数仿射攻击的概率界分析，以及基于共因子的多项式抵消攻击模型。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3048] Which Pairs Belong Together? An Optimization Approach to Pair Selection in $F_4$</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> post-quantum</p>
-</li>
-<li>
-<p><strong>作者:</strong> Noah Peroš, Alessandro Amadori, Jins de Jong, Pınar Kılıçer</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Post-quantum Cryptography, MQ problem, Gröbner basis, $F_4$ Algorithm, Pair selection</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3048">论文</a> | <a href="https://eprint.iacr.org/2026/3048.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 多变量公钥密码系统（MPKC）的安全性依赖于多元二次（MQ）问题的求解难度，而Faugère的$F_4$算法作为计算格罗布纳基的主流方法，其迭代过程中的关键对选择策略显著影响整体性能。</p>
-<p><strong>主要贡献:</strong> 本文提出将关键对选择建模为加权二次无约束二元优化（QUBO）问题，引入“新颖性”和“列增长”两个特征，并据此设计了无需额外内存的覆盖策略（coverage strategy）。</p>
-<p><strong>达到效果:</strong> 实验表明，在$\mathbb{F}_{31}$上针对弱超定MQ实例的测试中，覆盖策略相比标准正常策略将总计算时间降低了35%至67%，尽管选择步骤开销增加，但整体效率显著提升。</p>
-<p><strong>技术梗概:</strong> 研究采用加权QUBO优化框架探索不同权重配置，最终通过基于预期新首项数量的预算机制，将优化过程替换为高效的顺序规则以平衡新颖性与列增长的利用。</p>
 </blockquote>
 <hr /></section>
 </body>
