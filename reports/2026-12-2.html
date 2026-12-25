@@ -100,6 +100,66 @@ code {
 <p class="nav"><a href="2026-12-1.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-3.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-23 10:26</h2>
 <p><em>新增 95 篇论文 (编号 3453--3550)</em></p>
+<section class="paper"><h3>[2026/3489] A Geometric Approach to Provable Security in Symmetric Primitives</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Chongxu Ren, Chun Guo, Hongbo Yu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3489">论文</a> | <a href="https://eprint.iacr.org/2026/3489.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 将对称密码的几何结构分解为向量表示，构建线性规划与半定规划模型，分别刻画经典与量子对手的最优区分及查询干扰。</p>
+<p><strong>关键结果:</strong> 在平衡 Feistel 网络中证明四轮抵御选择明文攻击、五轮抵御选择密文攻击即可实现安全，确立了各模型下的最小轮数下界。</p>
+<p><strong>创新点:</strong> 相对 Beyne 的几何分析方法：属于新工具类，具体是将超position查询下的回复测量导致的干涉破坏转化为向量内积与半定规划对偶问题。</p>
+<p><strong>实际价值:</strong> 需工程化：为对称原语（特别是 Feistel 结构）的量子安全轮数评估提供可验证的理论基准与设计指导。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3491] Small Cove, Steady Tide: CTIDH on 32-bit RISC-V Microcontrollers</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Gustavo Banegas</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3491">论文</a> | <a href="https://eprint.iacr.org/2026/3491.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 在低功耗 32 位 RISC-V 微控制器上实现 CTIDH（CSIDH 的恒定时间变体），通过紧凑同构点表和复用多项式缓冲区优化内存，并利用 RSA 加速器加速域乘法以提升密钥生成速度。</p>
+<p><strong>关键结果:</strong> CTIDH-2048 参数集在 ESP32-C3 上峰值栈空间从 1,010,048 字节降低至可运行状态，密钥生成时间均值分别为 CTIDH-511 的 5.0 秒和 CTIDH-2048 的 47.1 秒（频率 160 MHz），共享密钥推导含公钥验证耗时 55.1 秒。</p>
+<p><strong>创新点:</strong> 相对现有 CSIDH/CTIDH 软件实现：属于新实现类，具体是在资源受限的 RISC-V 裸机环境下结合硬件加速器与内存布局优化完成全参数集部署。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于嵌入式设备后端的密钥生成与共享秘密推导环节。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及或自陈的局限性，如不同微控制器架构的适配性、侧信道攻击的具体防御细节及长期运行稳定性评估。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3492] The Para-Hash Family of Versatile and Highly Efficient Universal Hash Functions</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Md Alamgir Alam, Avik Chakraborti, Eik List, Cuauhtemoc Mancillas-López, Luis Alejandro Pérez-Sarmiento</p>
+</li>
+<li>
+<p><strong>分类:</strong> Secret-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3492">论文</a> | <a href="https://eprint.iacr.org/2026/3492.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 AES 原生指令平台性能不足及输出尺寸膨胀问题，提出基于两轮 AES 与交叉乘法的 Para-Hash 通用哈希族。</p>
+<p><strong>关键结果:</strong> 在支持 AES 的平台上实现优于 Ghosh 等人 Multimixer 的性能，同时保持接近 $2^{-128}$ 的几乎均匀性与几乎普适性安全界。</p>
+<p><strong>创新点:</strong> 相对 Multimixer：属于组合优化类，通过融合两轮 AES 与交叉乘法适配不同硬件架构并解决输出尺寸问题。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于移动设备等拥有原生 AES 指令的场景，直接替代现有通用哈希函数方案。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3493] Counting Across Free Layers: Smaller Zero-Sum Partitions for Keccak-f, Ascon-p, Xoodoo and Gaston</h3>
 <ul>
 <li>
@@ -1311,75 +1371,6 @@ code {
 <p><strong>关键结果:</strong> 首次实现无假设的全轮 Grain-128 密钥恢复攻击，显著降低计算开销并克服传统扩展方法在密集超多项下的严重信息丢失问题。</p>
 <p><strong>创新点:</strong> 相对传统相关立方攻击及其动态扩展：属于新工具类，具体是引入双相关策略与批处理单项预测以绕过不可行精确恢复。</p>
 <p><strong>实际价值:</strong> 可立即用：直接应用于 Grain-128、Grain-128AEAD 和 Trivium 等流密码的密钥恢复安全评估环节。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3407] Quantum Cryptanalysis on Grain-128 Stream Cipher</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Avijit Maity, Ranjit Haldar, SK Hafizul Islam, Debasis Giri, Ambrish Awasthi, Sumanta Chakraborty</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Grover's algorithm, Grain-128, Stream cipher, Quantum cryptanalysis, Quantum resource estimation, Qiskit</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3407">论文</a> | <a href="https://eprint.iacr.org/2026/3407.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 本文构建了 Grain-128 流密码的完全可逆量子电路，利用 Grover 搜索算法对未知密钥位进行恢复，并评估了攻击全 128 比特密钥的资源成本。</p>
-<p><strong>关键结果:</strong> 在 256 轮初始化下，成功恢复 3 至 6 个未知密钥位的概率分别达到 0.9492 至 1.000；7 个未知位时，50 次和 100 次 Grover 迭代成功率分别为 0.9951 和 0.9883；全密钥搜索成本低于 NIST Level 1 安全阈值。</p>
-<p><strong>创新点:</strong> 相对现有经典分析：属于新实现类，具体是提供了覆盖密钥加载、256 轮初始化及输出反馈的 Grain-128 完整可逆量子电路实现。</p>
-<p><strong>实际价值:</strong> 需工程化：该结果可用于评估流密码在量子环境下的实际安全边界，为 NIST Level 1 标准下的参数调整提供依据。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3409] SamplerZAC: Rejection-Free Gaussian Sampling for Fixed-Point Falcon</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Sunyeop Kim, Hanbeom Shin, Insung Kim</p>
-</li>
-<li>
-<p><strong>分类:</strong> Public-key cryptography</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Falcon, Gaussian sampling, Fixed-point arithmetic</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3409">论文</a> | <a href="https://eprint.iacr.org/2026/3409.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对定点 Falcon 签名算法，提出 SamplerZAC 一种无拒绝的离散高斯采样器，通过预计算单位区间划分与利用 SHAKE256 输出实现高效候选整数选择。</p>
-<p><strong>关键结果:</strong> 在 x86-64 架构上，相比 Pornin 的定点签名器，将中位签名时间降低 40.6%–43.0%（便携 C 代码）及 51.8%–53.9%（AVX2 指令集）。</p>
-<p><strong>创新点:</strong> 相对 SamplerZ：属于新实现类，具体是在处理依赖先前样本的中心时，通过区间划分与位前缀比较机制实现了无拒绝采样。</p>
-<p><strong>实际价值:</strong> 可立即用：直接替换现有定点 Falcon 签名器中的采样模块以提升硬件性能。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3412] Transparent Constant-Size Range Proofs in Hidden-Order Groups</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Shihui Fu</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> range proof, inner-product argumet, Hadamard-product argument, zero-knowledge proof</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3412">论文</a> | <a href="https://eprint.iacr.org/2026/3412.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 在透明设置下，利用子群不可区分性假设及新的内积论证工具，构建了首个证明大小与区间宽度无关的常数级范围证明方案。</p>
-<p><strong>关键结果:</strong> 实现了证明大小、验证复杂度均独立于见证长度和区间大小的常数级性能，并满足标准知识健全性。</p>
-<p><strong>创新点:</strong> 相对现有透明设置下证明大小随区间对数增长的方案：属于组合优化类，通过引入子群不可区分性及新的整数内积论证工具实现突破。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于电子投票、匿名凭证及隐私保护加密货币等大规模系统中对范围证明尺寸敏感的场景。</p>
 <p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>

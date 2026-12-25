@@ -98,6 +98,71 @@ code {
 <hr />
 <h2>2026-12（第 1 / 9 页）</h2>
 <p class="nav"><a href="index.html">目录</a><a href="2026-12-2.html">下一页 →</a></p>
+<h2>更新: 2026-12-25 11:29</h2>
+<p><em>新增 3 篇论文 (编号 3557--3559)</em></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3557] Fully Homomorphic Encryption from Product Reed–Muller LPN</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Binwu Xiang, Sihang Pu, Hongrui Cui, Songyu Wu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3557">论文</a> | <a href="https://eprint.iacr.org/2026/3557.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 基于 Product Reed-Muller LPN 假设构建全同态加密，利用低噪声二元 LPN 进行新鲜加密及准多项式 PRM-LPN 实现密钥切换。</p>
+<p><strong>关键结果:</strong> 在奇因子次数及有限噪声项下存在多项式时间代数攻击；偶因子次数及对数级噪声项下具备准多项式硬度，支持任意布尔电路的多跳全同态加密且密文亚多项式大小。</p>
+<p><strong>创新点:</strong> 相对传统二元 LPN：属于新工具类，提出结构化噪声假设 PRM-LPN 并建立其与标准 LPN 在受限视图下的等价性及不同参数下的复杂度界限。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于构建无需圆安全性的任意深度多项式同态加密方案及支持任意布尔电路的多跳全同态加密系统。</p>
+<p><strong>研究机会:</strong> 未见：作者未讨论 PRM-LPN 在更大噪声项数量或不同因子分解下的具体攻击边界，也未探索非二元域上的推广可能性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3558] Proving Integral Divisibility from Cipher Structure</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Hosein Hadipour, Gregor Leander</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3558">论文</a> | <a href="https://eprint.iacr.org/2026/3558.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 AES 及 Rijndael 变体，利用密文结构自动证明积分区分器中输出比特和的整除性阶数提升。</p>
+<p><strong>关键结果:</strong> AES 3 轮下激活对角线任意两字节时计数被 4 整除，三字节时被 8 整除；Rijndael-192/256 在相同数据量下将整除因子从 2 提升至 8 或 4。</p>
+<p><strong>创新点:</strong> 相对传统积分分析：属于新工具类，提出追踪单omial掩码汉明权重的字级模型以自动推导整除性界。</p>
+<p><strong>实际价值:</strong> 可立即用：直接用于评估 AES 及 Rijndael 算法在特定输入结构下的积分区分器强度与数据复杂度。</p>
+<p><strong>研究机会:</strong> 未见：文中未明确讨论该字级模型在更高轮数（如超过 8 轮）或更复杂 S 盒替换下的扩展性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3559] One-Wayness of the Sponge in the Quantum Advice Model</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Wentao Li, Chun Guo, Yu Yu, Tairong Shi, Hongwei Li</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3559">论文</a> | <a href="https://eprint.iacr.org/2026/3559.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对量子建议模型下海绵构造的单轮与多轮单向性，证明在任意 S 量子比特的预处理建议态及 T 次在线查询下的成功概率上界 O(ST/R+T^2/L)。</p>
+<p><strong>关键结果:</strong> 单轮海绵在 S=O(√L) 时达到 Grover 尺度下界；多轮分析允许 b 个预指定位置使用逆查询，成功概率由建议态规模 R 与在线搜索规模 L 共同决定。</p>
+<p><strong>创新点:</strong> 相对 Carolan et al. (CiC 2026)：属于新证明类，通过间接转移随机函数反演界避免加性统计模拟损失，并引入度受限成功算子、输入置换及谱矩消除输出补全损失。</p>
+<p><strong>实际价值:</strong> 需工程化：为 SHA-3/SHAKE 的海绵构造在量子预处理场景下的安全参数选取提供理论依据与复杂度评估。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <h2>更新: 2026-12-24 10:52</h2>
 <p><em>新增 6 篇论文 (编号 3551--3556)</em></p>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3551] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors</h3>
@@ -1425,66 +1490,6 @@ code {
 <p><strong>关键结果:</strong> 安全界限量化了初始值长度、空间大小、生成方式及块计数器使用的影响；证实仅改变初始值长度不足以在简单拼接编码下防止滑移攻击。</p>
 <p><strong>创新点:</strong> 相对 Bhaumik 等人的防御构造：属于新证明，具体是形式化建立了四种反馈模式 KDF 构造的 PRF 安全界限并揭示了输入编码的关键作用。</p>
 <p><strong>实际价值:</strong> 可立即用：为 NIST SP 800-108r1 规定的无歧义输入编码要求提供了理论依据与安全评估标准。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3489] A Geometric Approach to Provable Security in Symmetric Primitives</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Chongxu Ren, Chun Guo, Hongbo Yu</p>
-</li>
-<li>
-<p><strong>分类:</strong> Secret-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3489">论文</a> | <a href="https://eprint.iacr.org/2026/3489.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 将对称密码的几何结构分解为向量表示，构建线性规划与半定规划模型，分别刻画经典与量子对手的最优区分及查询干扰。</p>
-<p><strong>关键结果:</strong> 在平衡 Feistel 网络中证明四轮抵御选择明文攻击、五轮抵御选择密文攻击即可实现安全，确立了各模型下的最小轮数下界。</p>
-<p><strong>创新点:</strong> 相对 Beyne 的几何分析方法：属于新工具类，具体是将超position查询下的回复测量导致的干涉破坏转化为向量内积与半定规划对偶问题。</p>
-<p><strong>实际价值:</strong> 需工程化：为对称原语（特别是 Feistel 结构）的量子安全轮数评估提供可验证的理论基准与设计指导。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3491] Small Cove, Steady Tide: CTIDH on 32-bit RISC-V Microcontrollers</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Gustavo Banegas</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3491">论文</a> | <a href="https://eprint.iacr.org/2026/3491.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 在低功耗 32 位 RISC-V 微控制器上实现 CTIDH（CSIDH 的恒定时间变体），通过紧凑同构点表和复用多项式缓冲区优化内存，并利用 RSA 加速器加速域乘法以提升密钥生成速度。</p>
-<p><strong>关键结果:</strong> CTIDH-2048 参数集在 ESP32-C3 上峰值栈空间从 1,010,048 字节降低至可运行状态，密钥生成时间均值分别为 CTIDH-511 的 5.0 秒和 CTIDH-2048 的 47.1 秒（频率 160 MHz），共享密钥推导含公钥验证耗时 55.1 秒。</p>
-<p><strong>创新点:</strong> 相对现有 CSIDH/CTIDH 软件实现：属于新实现类，具体是在资源受限的 RISC-V 裸机环境下结合硬件加速器与内存布局优化完成全参数集部署。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于嵌入式设备后端的密钥生成与共享秘密推导环节。</p>
-<p><strong>研究机会:</strong> 未见：作者未明确提及或自陈的局限性，如不同微控制器架构的适配性、侧信道攻击的具体防御细节及长期运行稳定性评估。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3492] The Para-Hash Family of Versatile and Highly Efficient Universal Hash Functions</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Md Alamgir Alam, Avik Chakraborti, Eik List, Cuauhtemoc Mancillas-López, Luis Alejandro Pérez-Sarmiento</p>
-</li>
-<li>
-<p><strong>分类:</strong> Secret-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3492">论文</a> | <a href="https://eprint.iacr.org/2026/3492.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 AES 原生指令平台性能不足及输出尺寸膨胀问题，提出基于两轮 AES 与交叉乘法的 Para-Hash 通用哈希族。</p>
-<p><strong>关键结果:</strong> 在支持 AES 的平台上实现优于 Ghosh 等人 Multimixer 的性能，同时保持接近 $2^{-128}$ 的几乎均匀性与几乎普适性安全界。</p>
-<p><strong>创新点:</strong> 相对 Multimixer：属于组合优化类，通过融合两轮 AES 与交叉乘法适配不同硬件架构并解决输出尺寸问题。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于移动设备等拥有原生 AES 指令的场景，直接替代现有通用哈希函数方案。</p>
 <p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>

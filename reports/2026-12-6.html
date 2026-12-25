@@ -100,6 +100,81 @@ code {
 <p class="nav"><a href="2026-12-5.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-7.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-11 15:00</h2>
 <p><em>新增 45 篇论文 (编号 3185--3229)</em></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3201] A Generalized Lattice Attack Against Some  RSA Variants</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice</p>
+</li>
+<li>
+<p><strong>作者:</strong> Abdoulaye FAYE, Michel Seck, Abdoul Aziz Ciss, Papa Cheikhou Diop, Oumar Niang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>关键词:</strong> RSA, Cryptanalysis, Coppersmith's method, LLL algorithm, Lattice attack</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3201">论文</a> | <a href="https://eprint.iacr.org/2026/3201.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> RSA 公钥密码系统的安全性依赖于大整数分解的困难性，而针对 RSA 及其多种变体的攻击常利用公钥指数 $e$ 与私钥指数 $d$ 之间的广义密钥方程关系。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种基于格约简技术的通用格攻击方法，能够针对满足特定条件的广义密钥方程 $eu - v\psi_{a,b,c}(N) = w$ 的 RSA 变体进行模数分解。</p>
+<p><strong>达到效果:</strong> 研究证明，当公钥指数 $e$ 满足一定约束时，可在多项式时间内成功分解模数 $N$，从而破解相应的 RSA 变体实例。</p>
+<p><strong>技术梗概:</strong> 该攻击方案核心结合了 Coppersmith 方法与小格基约简算法（Lattice Reduction），通过构造特定格结构并求解短向量来恢复因子信息。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3202] Threshold Tallying from Masked Shamir Shares</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Pau Escrich, Arnau Cube, Marta Bellés-Muñoz, Roger Baig</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Electronic voting, Post-quantum, Secret sharing</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3202">论文</a> | <a href="https://eprint.iacr.org/2026/3202.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 传统选举方案通常依赖同态加密或复杂的密钥生成仪式，且存在解密密钥泄露风险。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种基于掩码的 Shamir 秘密共享阈值计票协议，在无同态原语、无密钥生成仪式及无选举解密密钥的前提下实现了隐私保护与结果聚合。</p>
+<p><strong>达到效果:</strong> 该方案通过 Lean 4 完成了核心机器验证证明，明确了选票证明需强制执行的检查项，并揭示了重用掩码会导致两票差值泄露的安全边界。</p>
+<p><strong>技术梗概:</strong> 协议利用 KEM 封装的密钥派生掩码对 Shamir 份额进行加扰，由监管者去除掩码后对多张选票份额求和，最终通过阈值插值完成计票结果重构。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3203] NACRE: Non-transferable Anonymous Credentials with optional anonymity Revocation from supersingular Elliptic-curve isogenies</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Paulo L. Barreto, Lucas C. Cardoso, Dustin Ray, Marcos A. Simplicio Jr.</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> anonymous credentials, isogenies, SQIsign, MIKE, zero-knowledge, WHIR, blind signatures, post-quantum cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3203">论文</a> | <a href="https://eprint.iacr.org/2026/3203.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 匿名凭证系统通常基于离散对数假设，而等变椭圆曲线（isogeny-based）密码学为后量子安全提供了新的基础。</p>
+<p><strong>主要贡献:</strong> 本文提出了 NACRE 系统，这是首个基于超奇异等变曲线假设（SQIsign 和 MIKE 密钥交换）的不可转让匿名凭证方案，并支持可选的匿名撤销及任意电路谓词验证。</p>
+<p><strong>达到效果:</strong> 该方案实现了凭证的不可链接展示、属性披露与谓词证明，同时提供了轮数最优且并发安全的盲签名机制，并在随机预言机模型下证明了其安全性。</p>
+<p><strong>技术梗概:</strong> NACRE 利用 SQIsign 类签名绑定用户秘密至 MIKE 密钥以实现非转让性，并通过将属性加密至管理员的 MIKE 密钥内实现可选撤销；凭证展示表现为零知识证明，其陈述包含整个 SQIsign 验证过程及二维等变路径检查。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3207] Low-memory and Faster SNOVA on ARM Cortex-M4</h3>
 <ul>
 <li>
@@ -1355,69 +1430,6 @@ code {
 <p><strong>主要贡献:</strong> 本文首次从与混合 KEM 生命周期对齐的三个标准中推导出十类安全风险，并设计了基于标记代码属性图（Labeled Code Property Graphs）的静态分析框架 PQLint 以检测此类风险。</p>
 <p><strong>达到效果:</strong> 将 PQLint 应用于 28 个开源项目后，在其中的 13 个项目发现了 19 个安全问题，其中 10 个问题已获 Mozilla、GnuTLS 等开发者确认并修复。</p>
 <p><strong>技术梗概:</strong> 研究采用图查询技术对代表混合 KEM 实现的代码属性图进行分析，结合标准指南与实践差距分析，揭示了实现中的常见陷阱并提出了改进建议。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3108] qt-KLPT^2: Shorter Isogeny Chains in Dimension Two from Qlapoti-type Norm Equations</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Jonathan Komada Eriksen, Riccardo Invernizzi, Frederik Vercauteren</p>
-</li>
-<li>
-<p><strong>分类:</strong> Public-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3108">论文</a> | <a href="https://eprint.iacr.org/2026/3108.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> KLPT^2 算法用于构建主极化超奇异阿贝尔曲面之间的ℓ幂次偏振同构，其模块表述包含将曲面分解为椭圆曲线乘积并通过一维 KLPT 同构连接的三个步骤。</p>
-<p><strong>主要贡献:</strong> 本文提出 qt-KLPT^2 算法，通过将分裂步骤转化为短向量分解以获取原初解，并将中间步骤的对角同构替换为源自交换高斯边的 Kani 图的两维同构，从而统一将各步骤归约为 Qlapoti 解决的一维范数方程。</p>
-<p><strong>达到效果:</strong> 该算法输出的同构约化次数达到 O(p^4)，在特定条件下可进一步降至 O(p^3)，显著优于早期二维变体的 O(p^{31/2}) 和 O(p^{29/2})，使 (l,l)-同构链长度大幅缩短。</p>
-<p><strong>技术梗概:</strong> 核心技术包括沿短向量及其正交补分解 Hermitian 模块、利用交换高斯边的 Kani 图构造二维同构，以及将复杂步骤简化为单一同余方程与平方和范数方程的求解问题。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3109] Locality Bounds for Stabilizer Authentication with Key Recycling</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Xiang Wang, Ji Xiang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Quantum authentication, key recycling, stabilizer codes, purity testing</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3109">论文</a> | <a href="https://eprint.iacr.org/2026/3109.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 本研究聚焦于具有密钥回收功能的稳定子量子认证协议，旨在分析在局部性约束下（即原始密钥选择码需在验证通过后返回）的安全性与效率权衡。</p>
-<p><strong>主要贡献:</strong> 论文确立了当每个稳定子生成元作用于至多 w 个物理量子比特时，联合消息与密钥输出的可组合区分误差的下界，并证明了该界限在指数级上的渐近紧确性。</p>
-<p><strong>达到效果:</strong> 研究提出了多项式时间构造方案，实现了正码率、线性距离及长度为 O(w log N) 的密钥选择码，在逻辑局部性区域达到 2^{-Ω(w log N)} 的认证误差，并建立了共享选择器与独立泡利掩模下同时密文认证的紧秩相关界限。</p>
-<p><strong>技术梗概:</strong> 主要技术包括基于稳定子生成元作用范围的组合分析、针对固定码率的指数级渐近紧确性证明，以及结合多项式时间构造与局部性约束的密码学协议设计方法。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3110] SPEAR: End-to-End Exact Extraction of Deep Convolutional Neural Networks Assisted by Distillation</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Yijie Liu, Fengwei Wang, Hui Zhu, Liu Zhang, Duo Xu, Yi Deng, Hui Li</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Cryptanalytic Model Extraction, Knowledge Distillation, Convolutional Neural Networks, Critical-Point Search</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3110">论文</a> | <a href="https://eprint.iacr.org/2026/3110.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 针对深度卷积神经网络（CNN）中解析性参数提取面临的关键点搜索成本高及通道分配困难等挑战，现有方法难以有效从黑盒观测中恢复网络参数。</p>
-<p><strong>主要贡献:</strong> 本文提出 SPEAR 框架，通过蒸馏辅助实现端到端的精确提取，创新性地引入了补丁误导蒸馏、代理引导关键点搜索策略及激活感知搜索增强机制。</p>
-<p><strong>达到效果:</strong> 该方法显著提升了层间通道对齐度与关键点的定位精度，有效解决了稀疏激活场景下的参数恢复难题。</p>
-<p><strong>技术梗概:</strong> 核心技术包括数据免费的补丁误导蒸馏以多样化输入方向、冻结已提取层以优化代理与目标模型的对齐、基于代理关键点沿法向量渐进搜索的代理引导策略，以及利用代理激活统计选择高效输入分布的激活感知增强方法。</p>
 </blockquote>
 <hr /></section>
 </body>

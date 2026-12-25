@@ -100,6 +100,63 @@ code {
 <p class="nav"><a href="2026-12-8.html">← 上一页</a><a href="index.html">目录</a></p>
 <h2>更新（续）: 2026-12-01 17:09</h2>
 <p><em>新增 90 篇论文 (编号 3016--3107)</em></p>
+<section class="paper"><h3>[2026/3074] Aggregation techniques for the SPoCK scheme</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Tarak Ben Youssef</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3074">论文</a> | <a href="https://eprint.iacr.org/2026/3074.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 先前的工作形式化了专门保密知识证明（SPoCK）原语，该方案允许两个独立方在不泄露共同秘密的前提下向第三方证明其持有该秘密，并可用于解决分布式系统中的验证者困境。</p>
+<p><strong>主要贡献:</strong> 本文针对多验证者及多秘密场景，提出了新的多 SPoCK 聚合方案，包括支持多组验证者基于同一秘密生成证明的 Multi-SPoCK 方案，以及进一步将多个秘密的证明聚合成单一证明的 Aggregate Multi-SPoCK 方案。</p>
+<p><strong>达到效果:</strong> 所提方案通过减小证明尺寸和降低验证时间显著提升了分布式系统的可扩展性，并在合适的计算假设下形式化了其安全模型并给出了基于 BLS 多签名的配对构造及安全性证明。</p>
+<p><strong>技术梗概:</strong> 研究采用非交互式证明绑定机制、BLS 多签名配对构建技术以及形式化安全建模方法，实现了从多个独立证明到单个聚合证明的高效转换与验证。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3075] Lightning-fast Two-Party Secure Sampling Protocol for Arbitrary Public Discrete Distributions</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Masanobu Kii</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3075">论文</a> | <a href="https://eprint.iacr.org/2026/3075.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 安全采样允许在安全计算中执行随机化机制，而无需泄露生成的随机性。然而，现有方法通常针对特定分布进行优化，或在支持通用离散分布时产生高昂成本。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种两方协议，用于从任意公共离散分布中进行安全采样，该方法通过将目标分布编译为基于表可表示混合及确定性变换的表示形式来实现。</p>
+<p><strong>达到效果:</strong> 在局域网设置下，针对生成 (1.0, 10^-10)-差分隐私所需的离散拉普拉斯噪声，每样本运行时间为 0.0616 ms，通信量为 2.690 KiB，速度约为最快基线的 706 倍。</p>
+<p><strong>技术梗概:</strong> 该协议将目标分布转化为表可表示混合与确定性变换的表示，并在构造近似过程中引入误差，随后生成样本的算术份额，同时证明了针对静态半诚实对手（一方被腐蚀）的安全性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3077] Beyond Stepwise Transformation: MILP Model for Low-Area Implementations of Linear Layers</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Pengju Zhao, Qun Liu, Jingwen Chen, Qingyuan Yu, Chenhao Jia, Meiqin Wang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3077">论文</a> | <a href="https://eprint.iacr.org/2026/3077.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 多输入异或门在轻量级对称密码学的线性层实现中至关重要，但传统基于逐步变换的启发式框架因搜索空间受限，难以发现更优的低面积电路结构。</p>
+<p><strong>主要贡献:</strong> 本文提出了一种混合整数线性规划（MILP）模型，能够从给定的双输入异或电路出发，联合优化系数向量与可接受的异或实现，以在指定候选空间内构建最小化面积的无环有效电路。</p>
+<p><strong>达到效果:</strong> 该方法重新评估了现有文献中的实现结果，为大多数代表性线性层获得了更低的面积开销；例如在 STM 130 nm 工艺库中，AES MixColumns 的实现面积从之前的 243 GE 降低至 236.99 GE。</p>
+<p><strong>技术梗概:</strong> 该模型通过 MILP 形式化描述电路合成问题，同时选择候选系数向量与合法的异或门实现，确保输出功能正确性并最小化在给定门成本下的总面积。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3078] HCENC: How to Design an Efficient Committing Beyond-Birthday-Bound Accordion from a Block Cipher with n-Bit Blocks and Keys</h3>
 <ul>
 <li>

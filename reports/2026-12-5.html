@@ -100,6 +100,72 @@ code {
 <p class="nav"><a href="2026-12-4.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-6.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-17 14:48</h2>
 <p><em>新增 99 篇论文 (编号 3236--3353)</em></p>
+<section class="paper"><h3>[2026/3267] Lifting HQC to a Module</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Mahir Bilen Can, Eli Coe Naig</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Module-HQC, code-based cryptography, Krawtchouk polynomials, sparse polynomial products, concentration inequalities</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3267">论文</a> | <a href="https://eprint.iacr.org/2026/3267.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 本文针对模块型 HQC（Module-HQC）作为 HQC 在 $\mathbb{F}_2[X]/(X^p-1)$ 上秩为 $k$ 的自由模提升方案，深入分析了其解密残差特性。</p>
+<p><strong>主要贡献:</strong> 研究证明了在稀疏缩放下，具有相同归一化重叠度和错误密度的任意秩族拥有相同的领先残差边际分布，并建立了归一化 Krawtchouk 值的显式下界及严格有界距离逆定理。</p>
+<p><strong>达到效果:</strong> 结果表明对于固定密钥，残差权重均值恒定且呈现次高斯尾部，同时 IND-CPA 安全性可归约至两个模块假设，显著提升了方案的安全分析精度。</p>
+<p><strong>技术梗概:</strong> 主要技术包括利用对称权重下协方差随秩序列趋于零的渐近分析、基于 Krawtchouk 多项式的显式下界推导以及残差分布的傅里叶分解方法。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3268] Quantum Cryptography without Entanglement</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Minki Hhan, Tomoyuki Morimae, Keita Xagawa</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Quantum Cryptography, entanglement</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3268">论文</a> | <a href="https://eprint.iacr.org/2026/3268.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 在量子密码学中，伪随机酉变换（PRUs）及伪随机函数类态生成器（PRFSGs）虽能替代单向函数实现多种应用，但通常依赖高度纠缠的 Haar 随机态，导致实验实现面临巨大挑战。</p>
+<p><strong>主要贡献:</strong> 本文提出了无需单向函数且避免纠缠的新型原语——积伪随机酉变换（⊗PRUs）与积伪随机函数类态生成器（⊗PRUFs），其中⊗PRU 定义为单量子比特酉变换的张量积族，在计算上无法区分于单量子比特 Haar 随机酉变换的张量积。</p>
+<p><strong>达到效果:</strong> 研究证实了在不依赖单向函数且无需操作高度纠缠态的前提下，仍可构建安全的量子密码协议，有效解决了相关实验难题。</p>
+<p><strong>技术梗概:</strong> 核心技术在于构造基于单量子比特操作的张量积结构，通过定义⊗PRU 和⊗PRUF 实现了计算不可区分性，从而在低纠缠资源下保障了 IND-CPA、EUF-CMA 等安全属性。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3272] Sylva: Doubly Oblivious Approximate Nearest Neighbor Search with Proximity Graphs</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Jingwen Shi, Jiayang Chen, Jiahao Huang, Xinle Cao, Hui Li, Jinfei Liu, Jian Liu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Applications</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Oblivious ANN, Double Obliviousness</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3272">论文</a> | <a href="https://eprint.iacr.org/2026/3272.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 随着向量数据库的普及，加密近似最近邻（ANN）搜索成为系统社区的重要方向，数据所有者需将私有向量外包给不可信服务器并防止访问模式泄露。然而，实现兼具实用性与安全性的 oblivious ANN 搜索仍面临严峻挑战。</p>
+<p><strong>主要贡献:</strong> 本文提出了名为 Sylva 的新型 oblivious 向量数据库，通过集成可信硬件并适配基于图的 ANN 搜索算法，显著减少了对昂贵密码原语调用的依赖。</p>
+<p><strong>达到效果:</strong> 实验表明，Sylva 实现了无状态客户端的单轮交互查询，在严格的双重 oblivious 安全性保障下，将查询延迟降低了约一个数量级，同时保持了高准确率并占用更少的内存。</p>
+<p><strong>技术梗概:</strong> 该技术融合了可信执行环境（TEE）与基于图的 ANN 搜索策略，并对底层 obliviousness 引擎进行了深度优化以支持低延迟执行。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3273] Weak Oblivious Hierarchical Identity-Based Encryption: Certified Sanitization, Blind Delegation, and Full-Path Masking</h3>
 <ul>
 <li>
@@ -1290,81 +1356,6 @@ code {
 <p><strong>主要贡献:</strong> 本文基于 Li 等人及 Kahanamoku-Meyer 等人的前期工作，提出了一种改进的整数分解算法，实现了量子比特数量与 Toffoli 门数量减半的资源优化。</p>
 <p><strong>达到效果:</strong> 通过结合非恢复除法预处理、基于 LLL 格约化的同时丢番图逼近重构以及 GCD 归一化后处理，该算法在容错超导架构下预计可在数小时内分解约 960 位整数及最大 320 位的无平方因子部分，显著优于现有需数年时间的经典方法。</p>
 <p><strong>技术梗概:</strong> 核心技术包括利用 Jacobi 符号计算构建分解框架，并引入非恢复除法算法优化预处理流程，同时采用基于 LLL 格约化的同时丢番图逼近进行经典后处理以最小化量子电路迭代开销。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3201] A Generalized Lattice Attack Against Some  RSA Variants</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> lattice</p>
-</li>
-<li>
-<p><strong>作者:</strong> Abdoulaye FAYE, Michel Seck, Abdoul Aziz Ciss, Papa Cheikhou Diop, Oumar Niang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>关键词:</strong> RSA, Cryptanalysis, Coppersmith's method, LLL algorithm, Lattice attack</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3201">论文</a> | <a href="https://eprint.iacr.org/2026/3201.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> RSA 公钥密码系统的安全性依赖于大整数分解的困难性，而针对 RSA 及其多种变体的攻击常利用公钥指数 $e$ 与私钥指数 $d$ 之间的广义密钥方程关系。</p>
-<p><strong>主要贡献:</strong> 本文提出了一种基于格约简技术的通用格攻击方法，能够针对满足特定条件的广义密钥方程 $eu - v\psi_{a,b,c}(N) = w$ 的 RSA 变体进行模数分解。</p>
-<p><strong>达到效果:</strong> 研究证明，当公钥指数 $e$ 满足一定约束时，可在多项式时间内成功分解模数 $N$，从而破解相应的 RSA 变体实例。</p>
-<p><strong>技术梗概:</strong> 该攻击方案核心结合了 Coppersmith 方法与小格基约简算法（Lattice Reduction），通过构造特定格结构并求解短向量来恢复因子信息。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3202] Threshold Tallying from Masked Shamir Shares</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> post-quantum</p>
-</li>
-<li>
-<p><strong>作者:</strong> Pau Escrich, Arnau Cube, Marta Bellés-Muñoz, Roger Baig</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Electronic voting, Post-quantum, Secret sharing</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3202">论文</a> | <a href="https://eprint.iacr.org/2026/3202.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 传统选举方案通常依赖同态加密或复杂的密钥生成仪式，且存在解密密钥泄露风险。</p>
-<p><strong>主要贡献:</strong> 本文提出了一种基于掩码的 Shamir 秘密共享阈值计票协议，在无同态原语、无密钥生成仪式及无选举解密密钥的前提下实现了隐私保护与结果聚合。</p>
-<p><strong>达到效果:</strong> 该方案通过 Lean 4 完成了核心机器验证证明，明确了选票证明需强制执行的检查项，并揭示了重用掩码会导致两票差值泄露的安全边界。</p>
-<p><strong>技术梗概:</strong> 协议利用 KEM 封装的密钥派生掩码对 Shamir 份额进行加扰，由监管者去除掩码后对多张选票份额求和，最终通过阈值插值完成计票结果重构。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3203] NACRE: Non-transferable Anonymous Credentials with optional anonymity Revocation from supersingular Elliptic-curve isogenies</h3>
-<ul>
-<li>
-<p><strong>匹配关键字:</strong> post-quantum</p>
-</li>
-<li>
-<p><strong>作者:</strong> Paulo L. Barreto, Lucas C. Cardoso, Dustin Ray, Marcos A. Simplicio Jr.</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> anonymous credentials, isogenies, SQIsign, MIKE, zero-knowledge, WHIR, blind signatures, post-quantum cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3203">论文</a> | <a href="https://eprint.iacr.org/2026/3203.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 匿名凭证系统通常基于离散对数假设，而等变椭圆曲线（isogeny-based）密码学为后量子安全提供了新的基础。</p>
-<p><strong>主要贡献:</strong> 本文提出了 NACRE 系统，这是首个基于超奇异等变曲线假设（SQIsign 和 MIKE 密钥交换）的不可转让匿名凭证方案，并支持可选的匿名撤销及任意电路谓词验证。</p>
-<p><strong>达到效果:</strong> 该方案实现了凭证的不可链接展示、属性披露与谓词证明，同时提供了轮数最优且并发安全的盲签名机制，并在随机预言机模型下证明了其安全性。</p>
-<p><strong>技术梗概:</strong> NACRE 利用 SQIsign 类签名绑定用户秘密至 MIKE 密钥以实现非转让性，并通过将属性加密至管理员的 MIKE 密钥内实现可选撤销；凭证展示表现为零知识证明，其陈述包含整个 SQIsign 验证过程及二维等变路径检查。</p>
 </blockquote>
 <hr /></section>
 </body>

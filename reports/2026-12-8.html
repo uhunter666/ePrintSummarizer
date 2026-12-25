@@ -100,6 +100,81 @@ code {
 <p class="nav"><a href="2026-12-7.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-9.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-01 17:09</h2>
 <p><em>新增 90 篇论文 (编号 3016--3107)</em></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3036] Dovetail: Group-Action Adaptor Signatures via a Heterogeneous Two-Block Construction</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Kexiang Xiong, Gang Tang, Jie Chen, Debiao He</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Post-quantum cryptography, Adaptor signatures, Cryptographic group actions, Heterogeneous two-block construction</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3036">论文</a> | <a href="https://eprint.iacr.org/2026/3036.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 适配签名将预签名转换为有效签名与见证人披露绑定，支持原子交换等应用，但现有群作用方案面临零知识证明开销大、通信成本高或安全性增强与预签名搜索成本耦合等局限。</p>
+<p><strong>主要贡献:</strong> 本文提出 Dovetail 方案，基于多公钥上的异构双块构造，通过配对大块非作弊区与小块作弊区，将安全性增强与预签名搜索成本解耦，同时保持普通签名格式。</p>
+<p><strong>达到效果:</strong> 在 128 比特安全级别下，Dovetail 在 LESS 等群元素较大的动作上，预签名大小仅为 15.39 kB，生成耗时 16.25 ms，比 Fast ORCAS 快 4.6 倍。</p>
+<p><strong>技术梗概:</strong> 方案在经典随机预言机模型下基于多重群作用逆问题（mGAIP）证明安全性，利用非对称块结构优化挑战响应机制并固定承诺项以加速搜索过程。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3037] LUTune: Automated Lookup Table Optimization for Efficient TFHE-Based ML Inference</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Rostin Shokri, Nektarios Georgios Tsoutsos</p>
+</li>
+<li>
+<p><strong>分类:</strong> Applications</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Fully homomorphic encryption, TFHE, programmable bootstrapping, privacy-preserving machine learning</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3037">论文</a> | <a href="https://eprint.iacr.org/2026/3037.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> TFHE 框架利用可编程自举（PBS）技术通过查找表（LUT）评估量化激活函数，其中 LUT 的输入精度与消费者的噪声容限直接制约着 PBS 延迟及评估密钥的大小。</p>
+<p><strong>主要贡献:</strong> LUTune 提出了一种自动化优化方法，依据 Concrete ML 的近似舍入规则重写激活 LUT，并通过折叠 LUT 降低输入精度、将明文权重分解为有符号数字以减小稠密层的输出噪声方差。</p>
+<p><strong>达到效果:</strong> 在 VGG6 模型上，该方法在保持冻结权重和量化器不变的前提下，相较于最低延迟的 Concrete ML 配置实现了 5.2 倍的速度提升及 17.2 倍的评估密钥大小缩减。</p>
+<p><strong>技术梗概:</strong> 该技术结合了基于近似舍入规则的 LUT 重写、针对稠密层的有符号数字权重分解策略以及基于 Concrete 噪声模型的电路失效边界验证机制。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3039] When Verification Leaks: Breaking and Repairing Verifiable PIR with Small Client Storage</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Ruida Wang, Xinxuan Zhang, Zirui Wang, Yijian Liu, Zhihao Li, Yi Deng, Xianhui Lu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> verifiable PIR, FHE, zero konwledge proof</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3039">论文</a> | <a href="https://eprint.iacr.org/2026/3039.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>研究背景:</strong> 可验证私有信息检索（vPIR）协议允许客户端在保护隐私的同时验证服务器返回的数据，但高效方案如 VeriSimplePIR 需客户端存储大量预处理提示（hint），而 Rathee 等人提出的基于同态加密的改进方案虽降低了存储需求，却声称其不会泄露查询信息。</p>
+<p><strong>主要贡献:</strong> 本文通过两个选择失败攻击推翻了该安全性主张，揭示了恶意服务器可篡改密文以诱导客户端在解密后对猜测的查询位置产生更高接受概率；同时提出了一种修复方案，要求服务器证明返回密文源自规定计算，使客户端能在解密前直接拒绝被操纵的数据。</p>
+<p><strong>达到效果:</strong> 实验表明，在原参数设置下，当猜测正确时单位置测试的客户端接受概率约为 6%，否则可忽略不计，证实了原有协议存在显著信息泄露漏洞；修复后的 vPIR 方案在无需额外客户端存储的前提下，同时保障了查询隐私与答案正确性。</p>
+<p><strong>技术梗概:</strong> 攻击利用同态加密下密文修改导致解密后验证逻辑失效的特性，结合线性结构构造针对提示承诺的紧凑证明；修复方案则通过在线验证计算输出证明替代传统解密后内容校验，从而阻断恶意服务器利用客户端存储不足进行的选择性泄露攻击。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3040] Anamorphism Beyond One-To-One Messaging: PKE with Public-Key Anamorphic Broadcast Encryption</h3>
 <ul>
 <li>
@@ -1337,63 +1412,6 @@ code {
 <p><strong>主要贡献:</strong> 本文利用傅里叶分析及布尔超立方体上的分解技术，证明了对于任意整数模数 $N$ 及固定份额数 $k \geq 3$，该距离上界为 $O_k(n^{-k/2+5/4})$（其中 $n=\lceil\log_2 N\rceil$）。</p>
 <p><strong>达到效果:</strong> 研究成功消除了对模数的特殊限制，在保持指数阶复杂度不变的前提下，将算术掩码的安全性保证推广至所有有限循环群。</p>
 <p><strong>技术梗概:</strong> 核心技术包括基于布尔超立方体的傅里叶分析以及将区间 ${0,\ldots,N-1}$ 分解为长度均为 2 的幂次的子区间。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3074] Aggregation techniques for the SPoCK scheme</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Tarak Ben Youssef</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3074">论文</a> | <a href="https://eprint.iacr.org/2026/3074.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 先前的工作形式化了专门保密知识证明（SPoCK）原语，该方案允许两个独立方在不泄露共同秘密的前提下向第三方证明其持有该秘密，并可用于解决分布式系统中的验证者困境。</p>
-<p><strong>主要贡献:</strong> 本文针对多验证者及多秘密场景，提出了新的多 SPoCK 聚合方案，包括支持多组验证者基于同一秘密生成证明的 Multi-SPoCK 方案，以及进一步将多个秘密的证明聚合成单一证明的 Aggregate Multi-SPoCK 方案。</p>
-<p><strong>达到效果:</strong> 所提方案通过减小证明尺寸和降低验证时间显著提升了分布式系统的可扩展性，并在合适的计算假设下形式化了其安全模型并给出了基于 BLS 多签名的配对构造及安全性证明。</p>
-<p><strong>技术梗概:</strong> 研究采用非交互式证明绑定机制、BLS 多签名配对构建技术以及形式化安全建模方法，实现了从多个独立证明到单个聚合证明的高效转换与验证。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3075] Lightning-fast Two-Party Secure Sampling Protocol for Arbitrary Public Discrete Distributions</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Masanobu Kii</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3075">论文</a> | <a href="https://eprint.iacr.org/2026/3075.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 安全采样允许在安全计算中执行随机化机制，而无需泄露生成的随机性。然而，现有方法通常针对特定分布进行优化，或在支持通用离散分布时产生高昂成本。</p>
-<p><strong>主要贡献:</strong> 本文提出了一种两方协议，用于从任意公共离散分布中进行安全采样，该方法通过将目标分布编译为基于表可表示混合及确定性变换的表示形式来实现。</p>
-<p><strong>达到效果:</strong> 在局域网设置下，针对生成 (1.0, 10^-10)-差分隐私所需的离散拉普拉斯噪声，每样本运行时间为 0.0616 ms，通信量为 2.690 KiB，速度约为最快基线的 706 倍。</p>
-<p><strong>技术梗概:</strong> 该协议将目标分布转化为表可表示混合与确定性变换的表示，并在构造近似过程中引入误差，随后生成样本的算术份额，同时证明了针对静态半诚实对手（一方被腐蚀）的安全性。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3077] Beyond Stepwise Transformation: MILP Model for Low-Area Implementations of Linear Layers</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Pengju Zhao, Qun Liu, Jingwen Chen, Qingyuan Yu, Chenhao Jia, Meiqin Wang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3077">论文</a> | <a href="https://eprint.iacr.org/2026/3077.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 多输入异或门在轻量级对称密码学的线性层实现中至关重要，但传统基于逐步变换的启发式框架因搜索空间受限，难以发现更优的低面积电路结构。</p>
-<p><strong>主要贡献:</strong> 本文提出了一种混合整数线性规划（MILP）模型，能够从给定的双输入异或电路出发，联合优化系数向量与可接受的异或实现，以在指定候选空间内构建最小化面积的无环有效电路。</p>
-<p><strong>达到效果:</strong> 该方法重新评估了现有文献中的实现结果，为大多数代表性线性层获得了更低的面积开销；例如在 STM 130 nm 工艺库中，AES MixColumns 的实现面积从之前的 243 GE 降低至 236.99 GE。</p>
-<p><strong>技术梗概:</strong> 该模型通过 MILP 形式化描述电路合成问题，同时选择候选系数向量与合法的异或门实现，确保输出功能正确性并最小化在给定门成本下的总面积。</p>
 </blockquote>
 <hr /></section>
 </body>

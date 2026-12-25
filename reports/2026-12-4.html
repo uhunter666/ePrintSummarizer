@@ -100,6 +100,66 @@ code {
 <p class="nav"><a href="2026-12-3.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-5.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-21 17:23</h2>
 <p><em>新增 45 篇论文 (编号 3355--3403)</em></p>
+<section class="paper"><h3>[2026/3385] Formal Semantics for the Tamarin Prover's Language in Lean, enabling Effective Proof Methods and Tamarin Proof Certification</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Cas Cremers, Kevin Milner, Théophile Wallez</p>
+</li>
+<li>
+<p><strong>分类:</strong> Unknown</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3385">论文</a> | <a href="https://eprint.iacr.org/2026/3385.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 在 Lean 4 中形式化 Tamarin 证明器的语言语义，构建 DSL 实现语法直译，并通过嵌入 Bob DyLean 语义及等价性证明，使 Tamarin 语句可直接利用现代证明方法验证。</p>
+<p><strong>关键结果:</strong> 针对包含 SPDM 1.2 全模式及蓝牙跨传输密钥推导等在内的最大公开模型，自动证明或反驳了 9,865 个选定引理实例，无需用户干预或代码代理额外输入。</p>
+<p><strong>创新点:</strong> 相对 Tamarin 原生验证流程：属于新工具类，具体是构建了 Lean 4 中的领域特定语言（DSL）及嵌入 Bob DyLean 语义的机制，支持直接证明或证伪 Tamarin 语句。</p>
+<p><strong>实际价值:</strong> 可立即用：在安全协议分析环节实现无需信任 Tamarin 或 Maude 实现的自动引理验证与证明认证。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3386] Sub-Kilobyte X448 Implementations for ARM Cortex-M33</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Milos Drutarovsky, Nikita Kuropatkin</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3386">论文</a> | <a href="https://eprint.iacr.org/2026/3386.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对ARM Cortex-M33微控制器，提出三种X448椭圆曲线迪菲 - 赫尔曼密钥交换的紧凑汇编实现，通过指令解释器与共享计算单元将代码体积压缩至1KB以下。</p>
+<p><strong>关键结果:</strong> micro变体占用468字节闪存（比Lenngren优化版节省69.8%），peak stack为504字节；mini变体占用604字节闪存，small变体占用1412字节。</p>
+<p><strong>创新点:</strong> 相对X25519等主流实现：属于新实现，具体是利用指令解释器与紧凑命令表在ARM Cortex-M33上实现恒时汇编的超小体积X448。</p>
+<p><strong>实际价值:</strong> 可立即用，适用于引导加载程序等闪存资源极度受限且密钥交换频率较低的场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3388] Which Required Checks Can ACVP Detect? Mutation Analysis of the ML-KEM and ML-DSA Validation Vectors</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Yuxiang Ji</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3388">论文</a> | <a href="https://eprint.iacr.org/2026/3388.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 通过突变分析验证 ACVP 测试向量能否检测 ML-KEM/ML-DSA 实现中缺失的系数范围、签名提示格式等关键检查，揭示掩码效应导致的漏检。</p>
+<p><strong>关键结果:</strong> 在三个实现和 NIST Demo 服务器的十一种状态下，发现三项 ML-DSA 验证检查存在故障无法被现有向量集检测，其中包含 CVE-2026-24850 背后的提示排序漏洞。</p>
+<p><strong>创新点:</strong> 相对传统静态分析：属于新工具类，具体是利用 ACVP 向量集与突变实现进行对比复现，量化评估测试覆盖率盲区。</p>
+<p><strong>实际价值:</strong> 可立即用：用于指导 NIST 更新 ACVP 向量集以覆盖当前漏检的检查项，提升联邦标准合规验证的完备性。</p>
+<p><strong>研究机会:</strong> 未见作者明确指出的未做工作，但摘要暗示需进一步研究边界过严导致的偶然捕获机制及掩码效应的通用缓解方案。</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3389] SAS: Swift and Secure First-Order Masked Dot Product for Deep Neural Networks</h3>
 <ul>
 <li>
@@ -1394,72 +1454,6 @@ code {
 <p><strong>主要贡献:</strong> 本研究针对 ESP32-C3 微控制器实测了 SLH-DSA 验证性能，揭示了调用厂商哈希驱动程序的开销（约 3000 周期）远超硬件压缩成本（最多 150 周期），并提出了基于寄存器直接驱动外设的优化方案。</p>
 <p><strong>达到效果:</strong> 通过仅使用外设文档化行为将 ESP32-C3 上的 SLH-DSA-SHA2-128s 验证时间从 45.7 ms 降至 12.0 ms（提升 3.8 倍），若利用未明确记载的消息寄存器特性则进一步降至 5.8 ms（提升 7.8 倍），同时为设置启动超时提供了分析上界。</p>
 <p><strong>技术梗概:</strong> 主要技术包括直接组装每个可调哈希调用的单块数据并通过寄存器驱动外设、实验验证消息寄存器保持块数据的属性，以及使用 Lean 4 构建具有机器检查证明的验证器以确立成本分析上界。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3267] Lifting HQC to a Module</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Mahir Bilen Can, Eli Coe Naig</p>
-</li>
-<li>
-<p><strong>分类:</strong> Public-key cryptography</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Module-HQC, code-based cryptography, Krawtchouk polynomials, sparse polynomial products, concentration inequalities</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3267">论文</a> | <a href="https://eprint.iacr.org/2026/3267.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 本文针对模块型 HQC（Module-HQC）作为 HQC 在 $\mathbb{F}_2[X]/(X^p-1)$ 上秩为 $k$ 的自由模提升方案，深入分析了其解密残差特性。</p>
-<p><strong>主要贡献:</strong> 研究证明了在稀疏缩放下，具有相同归一化重叠度和错误密度的任意秩族拥有相同的领先残差边际分布，并建立了归一化 Krawtchouk 值的显式下界及严格有界距离逆定理。</p>
-<p><strong>达到效果:</strong> 结果表明对于固定密钥，残差权重均值恒定且呈现次高斯尾部，同时 IND-CPA 安全性可归约至两个模块假设，显著提升了方案的安全分析精度。</p>
-<p><strong>技术梗概:</strong> 主要技术包括利用对称权重下协方差随秩序列趋于零的渐近分析、基于 Krawtchouk 多项式的显式下界推导以及残差分布的傅里叶分解方法。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3268] Quantum Cryptography without Entanglement</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Minki Hhan, Tomoyuki Morimae, Keita Xagawa</p>
-</li>
-<li>
-<p><strong>分类:</strong> Foundations</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Quantum Cryptography, entanglement</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3268">论文</a> | <a href="https://eprint.iacr.org/2026/3268.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 在量子密码学中，伪随机酉变换（PRUs）及伪随机函数类态生成器（PRFSGs）虽能替代单向函数实现多种应用，但通常依赖高度纠缠的 Haar 随机态，导致实验实现面临巨大挑战。</p>
-<p><strong>主要贡献:</strong> 本文提出了无需单向函数且避免纠缠的新型原语——积伪随机酉变换（⊗PRUs）与积伪随机函数类态生成器（⊗PRUFs），其中⊗PRU 定义为单量子比特酉变换的张量积族，在计算上无法区分于单量子比特 Haar 随机酉变换的张量积。</p>
-<p><strong>达到效果:</strong> 研究证实了在不依赖单向函数且无需操作高度纠缠态的前提下，仍可构建安全的量子密码协议，有效解决了相关实验难题。</p>
-<p><strong>技术梗概:</strong> 核心技术在于构造基于单量子比特操作的张量积结构，通过定义⊗PRU 和⊗PRUF 实现了计算不可区分性，从而在低纠缠资源下保障了 IND-CPA、EUF-CMA 等安全属性。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3272] Sylva: Doubly Oblivious Approximate Nearest Neighbor Search with Proximity Graphs</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Jingwen Shi, Jiayang Chen, Jiahao Huang, Xinle Cao, Hui Li, Jinfei Liu, Jian Liu</p>
-</li>
-<li>
-<p><strong>分类:</strong> Applications</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Oblivious ANN, Double Obliviousness</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3272">论文</a> | <a href="https://eprint.iacr.org/2026/3272.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>研究背景:</strong> 随着向量数据库的普及，加密近似最近邻（ANN）搜索成为系统社区的重要方向，数据所有者需将私有向量外包给不可信服务器并防止访问模式泄露。然而，实现兼具实用性与安全性的 oblivious ANN 搜索仍面临严峻挑战。</p>
-<p><strong>主要贡献:</strong> 本文提出了名为 Sylva 的新型 oblivious 向量数据库，通过集成可信硬件并适配基于图的 ANN 搜索算法，显著减少了对昂贵密码原语调用的依赖。</p>
-<p><strong>达到效果:</strong> 实验表明，Sylva 实现了无状态客户端的单轮交互查询，在严格的双重 oblivious 安全性保障下，将查询延迟降低了约一个数量级，同时保持了高准确率并占用更少的内存。</p>
-<p><strong>技术梗概:</strong> 该技术融合了可信执行环境（TEE）与基于图的 ANN 搜索策略，并对底层 obliviousness 引擎进行了深度优化以支持低延迟执行。</p>
 </blockquote>
 <hr /></section>
 </body>

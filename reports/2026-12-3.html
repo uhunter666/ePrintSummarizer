@@ -100,6 +100,75 @@ code {
 <p class="nav"><a href="2026-12-2.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-4.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-22 09:36</h2>
 <p><em>新增 43 篇论文 (编号 3404--3452)</em></p>
+<section class="paper"><h3>[2026/3407] Quantum Cryptanalysis on Grain-128 Stream Cipher</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Avijit Maity, Ranjit Haldar, SK Hafizul Islam, Debasis Giri, Ambrish Awasthi, Sumanta Chakraborty</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Grover's algorithm, Grain-128, Stream cipher, Quantum cryptanalysis, Quantum resource estimation, Qiskit</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3407">论文</a> | <a href="https://eprint.iacr.org/2026/3407.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 本文构建了 Grain-128 流密码的完全可逆量子电路，利用 Grover 搜索算法对未知密钥位进行恢复，并评估了攻击全 128 比特密钥的资源成本。</p>
+<p><strong>关键结果:</strong> 在 256 轮初始化下，成功恢复 3 至 6 个未知密钥位的概率分别达到 0.9492 至 1.000；7 个未知位时，50 次和 100 次 Grover 迭代成功率分别为 0.9951 和 0.9883；全密钥搜索成本低于 NIST Level 1 安全阈值。</p>
+<p><strong>创新点:</strong> 相对现有经典分析：属于新实现类，具体是提供了覆盖密钥加载、256 轮初始化及输出反馈的 Grain-128 完整可逆量子电路实现。</p>
+<p><strong>实际价值:</strong> 需工程化：该结果可用于评估流密码在量子环境下的实际安全边界，为 NIST Level 1 标准下的参数调整提供依据。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3409] SamplerZAC: Rejection-Free Gaussian Sampling for Fixed-Point Falcon</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Sunyeop Kim, Hanbeom Shin, Insung Kim</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Falcon, Gaussian sampling, Fixed-point arithmetic</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3409">论文</a> | <a href="https://eprint.iacr.org/2026/3409.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对定点 Falcon 签名算法，提出 SamplerZAC 一种无拒绝的离散高斯采样器，通过预计算单位区间划分与利用 SHAKE256 输出实现高效候选整数选择。</p>
+<p><strong>关键结果:</strong> 在 x86-64 架构上，相比 Pornin 的定点签名器，将中位签名时间降低 40.6%–43.0%（便携 C 代码）及 51.8%–53.9%（AVX2 指令集）。</p>
+<p><strong>创新点:</strong> 相对 SamplerZ：属于新实现类，具体是在处理依赖先前样本的中心时，通过区间划分与位前缀比较机制实现了无拒绝采样。</p>
+<p><strong>实际价值:</strong> 可立即用：直接替换现有定点 Falcon 签名器中的采样模块以提升硬件性能。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3>[2026/3412] Transparent Constant-Size Range Proofs in Hidden-Order Groups</h3>
+<ul>
+<li>
+<p><strong>作者:</strong> Shihui Fu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> range proof, inner-product argumet, Hadamard-product argument, zero-knowledge proof</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3412">论文</a> | <a href="https://eprint.iacr.org/2026/3412.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 在透明设置下，利用子群不可区分性假设及新的内积论证工具，构建了首个证明大小与区间宽度无关的常数级范围证明方案。</p>
+<p><strong>关键结果:</strong> 实现了证明大小、验证复杂度均独立于见证长度和区间大小的常数级性能，并满足标准知识健全性。</p>
+<p><strong>创新点:</strong> 相对现有透明设置下证明大小随区间对数增长的方案：属于组合优化类，通过引入子群不可区分性及新的整数内积论证工具实现突破。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于电子投票、匿名凭证及隐私保护加密货币等大规模系统中对范围证明尺寸敏感的场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3>[2026/3414] VDF-Based Challenge–Response for Denial-of-Service Mitigation</h3>
 <ul>
 <li>
@@ -1375,66 +1444,6 @@ code {
 <p><strong>创新点:</strong> 相对传统仅关注渐进复杂度分析：属于新实现，具体提供了基于 liboqs 与 OpenSSL 的真实环境基准测试数据。</p>
 <p><strong>实际价值:</strong> 可立即用：为工程迁移提供具体的性能与带宽成本参考，辅助决策量子抗算法替换方案。</p>
 <p><strong>研究机会:</strong> 未见：作者明确未做跨架构平台验证、不同安全等级下的精细对比及针对 ML-KEM 代码库的独立实现复现。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3385] Formal Semantics for the Tamarin Prover's Language in Lean, enabling Effective Proof Methods and Tamarin Proof Certification</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Cas Cremers, Kevin Milner, Théophile Wallez</p>
-</li>
-<li>
-<p><strong>分类:</strong> Unknown</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3385">论文</a> | <a href="https://eprint.iacr.org/2026/3385.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 在 Lean 4 中形式化 Tamarin 证明器的语言语义，构建 DSL 实现语法直译，并通过嵌入 Bob DyLean 语义及等价性证明，使 Tamarin 语句可直接利用现代证明方法验证。</p>
-<p><strong>关键结果:</strong> 针对包含 SPDM 1.2 全模式及蓝牙跨传输密钥推导等在内的最大公开模型，自动证明或反驳了 9,865 个选定引理实例，无需用户干预或代码代理额外输入。</p>
-<p><strong>创新点:</strong> 相对 Tamarin 原生验证流程：属于新工具类，具体是构建了 Lean 4 中的领域特定语言（DSL）及嵌入 Bob DyLean 语义的机制，支持直接证明或证伪 Tamarin 语句。</p>
-<p><strong>实际价值:</strong> 可立即用：在安全协议分析环节实现无需信任 Tamarin 或 Maude 实现的自动引理验证与证明认证。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3386] Sub-Kilobyte X448 Implementations for ARM Cortex-M33</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Milos Drutarovsky, Nikita Kuropatkin</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3386">论文</a> | <a href="https://eprint.iacr.org/2026/3386.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对ARM Cortex-M33微控制器，提出三种X448椭圆曲线迪菲 - 赫尔曼密钥交换的紧凑汇编实现，通过指令解释器与共享计算单元将代码体积压缩至1KB以下。</p>
-<p><strong>关键结果:</strong> micro变体占用468字节闪存（比Lenngren优化版节省69.8%），peak stack为504字节；mini变体占用604字节闪存，small变体占用1412字节。</p>
-<p><strong>创新点:</strong> 相对X25519等主流实现：属于新实现，具体是利用指令解释器与紧凑命令表在ARM Cortex-M33上实现恒时汇编的超小体积X448。</p>
-<p><strong>实际价值:</strong> 可立即用，适用于引导加载程序等闪存资源极度受限且密钥交换频率较低的场景。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3388] Which Required Checks Can ACVP Detect? Mutation Analysis of the ML-KEM and ML-DSA Validation Vectors</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Yuxiang Ji</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3388">论文</a> | <a href="https://eprint.iacr.org/2026/3388.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 通过突变分析验证 ACVP 测试向量能否检测 ML-KEM/ML-DSA 实现中缺失的系数范围、签名提示格式等关键检查，揭示掩码效应导致的漏检。</p>
-<p><strong>关键结果:</strong> 在三个实现和 NIST Demo 服务器的十一种状态下，发现三项 ML-DSA 验证检查存在故障无法被现有向量集检测，其中包含 CVE-2026-24850 背后的提示排序漏洞。</p>
-<p><strong>创新点:</strong> 相对传统静态分析：属于新工具类，具体是利用 ACVP 向量集与突变实现进行对比复现，量化评估测试覆盖率盲区。</p>
-<p><strong>实际价值:</strong> 可立即用：用于指导 NIST 更新 ACVP 向量集以覆盖当前漏检的检查项，提升联邦标准合规验证的完备性。</p>
-<p><strong>研究机会:</strong> 未见作者明确指出的未做工作，但摘要暗示需进一步研究边界过严导致的偶然捕获机制及掩码效应的通用缓解方案。</p>
 </blockquote>
 <hr /></section>
 </body>

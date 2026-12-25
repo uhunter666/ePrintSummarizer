@@ -5,6 +5,73 @@
 
 ---
 
+## 更新: 2026-12-25 11:29
+
+*新增 3 篇论文 (编号 3557--3559)*
+
+### [推荐] [2026/3557] Fully Homomorphic Encryption from Product Reed–Muller LPN
+
+- **匹配关键字:** homomorphic encryption
+
+- **作者:** Binwu Xiang, Sihang Pu, Hongrui Cui, Songyu Wu
+
+- **分类:** Cryptographic protocols
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3557) | [PDF](https://eprint.iacr.org/2026/3557.pdf)
+
+
+> **核心思想:** 基于 Product Reed-Muller LPN 假设构建全同态加密，利用低噪声二元 LPN 进行新鲜加密及准多项式 PRM-LPN 实现密钥切换。
+>
+> **关键结果:** 在奇因子次数及有限噪声项下存在多项式时间代数攻击；偶因子次数及对数级噪声项下具备准多项式硬度，支持任意布尔电路的多跳全同态加密且密文亚多项式大小。
+>
+> **创新点:** 相对传统二元 LPN：属于新工具类，提出结构化噪声假设 PRM-LPN 并建立其与标准 LPN 在受限视图下的等价性及不同参数下的复杂度界限。
+>
+> **实际价值:** 可立即用：适用于构建无需圆安全性的任意深度多项式同态加密方案及支持任意布尔电路的多跳全同态加密系统。
+>
+> **研究机会:** 未见：作者未讨论 PRM-LPN 在更大噪声项数量或不同因子分解下的具体攻击边界，也未探索非二元域上的推广可能性。
+
+---
+### [2026/3558] Proving Integral Divisibility from Cipher Structure
+
+- **作者:** Hosein Hadipour, Gregor Leander
+
+- **分类:** Attacks and cryptanalysis
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3558) | [PDF](https://eprint.iacr.org/2026/3558.pdf)
+
+
+> **核心思想:** 针对 AES 及 Rijndael 变体，利用密文结构自动证明积分区分器中输出比特和的整除性阶数提升。
+>
+> **关键结果:** AES 3 轮下激活对角线任意两字节时计数被 4 整除，三字节时被 8 整除；Rijndael-192/256 在相同数据量下将整除因子从 2 提升至 8 或 4。
+>
+> **创新点:** 相对传统积分分析：属于新工具类，提出追踪单omial掩码汉明权重的字级模型以自动推导整除性界。
+>
+> **实际价值:** 可立即用：直接用于评估 AES 及 Rijndael 算法在特定输入结构下的积分区分器强度与数据复杂度。
+>
+> **研究机会:** 未见：文中未明确讨论该字级模型在更高轮数（如超过 8 轮）或更复杂 S 盒替换下的扩展性。
+
+---
+### [2026/3559] One-Wayness of the Sponge in the Quantum Advice Model
+
+- **作者:** Wentao Li, Chun Guo, Yu Yu, Tairong Shi, Hongwei Li
+
+- **分类:** Foundations
+
+- **链接:** [论文](https://eprint.iacr.org/2026/3559) | [PDF](https://eprint.iacr.org/2026/3559.pdf)
+
+
+> **核心思想:** 针对量子建议模型下海绵构造的单轮与多轮单向性，证明在任意 S 量子比特的预处理建议态及 T 次在线查询下的成功概率上界 O(ST/R+T^2/L)。
+>
+> **关键结果:** 单轮海绵在 S=O(√L) 时达到 Grover 尺度下界；多轮分析允许 b 个预指定位置使用逆查询，成功概率由建议态规模 R 与在线搜索规模 L 共同决定。
+>
+> **创新点:** 相对 Carolan et al. (CiC 2026)：属于新证明类，通过间接转移随机函数反演界避免加性统计模拟损失，并引入度受限成功算子、输入置换及谱矩消除输出补全损失。
+>
+> **实际价值:** 需工程化：为 SHA-3/SHAKE 的海绵构造在量子预处理场景下的安全参数选取提供理论依据与复杂度评估。
+>
+> **研究机会:** 未见
+
+---
+
 ## 更新: 2026-12-24 10:52
 
 *新增 6 篇论文 (编号 3551--3556)*
