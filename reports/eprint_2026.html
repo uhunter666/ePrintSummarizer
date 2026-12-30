@@ -886,9 +886,11 @@ code {
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {"core_idea": "该文确定性地在$\widetilde{O}(n^3\log(n|A|_{\max}))$比特运算内计算非奇异整数矩阵及其伴随矩阵的逆与符号行列式，通过移除大循环子群恢复分数部分并选取列确定整数部分。", "key_results": "相比此前确定性界限指数 3.125+$\varepsilon$，新算法节省$n^{1/8+\varepsilon}$因子；对多项式矩阵，运算量与最坏情况输出规模匹配至对数因子。", "novelty": "相对传统整数矩阵求逆方法：属于组合优化类，具体是利用移除大循环子群恢复分数部分再选取列确定整数部分的策略。", "value</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对非奇异整数矩阵及多项式矩阵，通过移除大循环子群与随机升阶技术，实现确定性或拉斯维加斯算法的逆运算与行列式计算。</p>
+<p><strong>关键结果:</strong> 整数矩阵求逆复杂度为 O~(n^3 log(n||A||_max))，相比此前 3.125+ε 次方界限节省 n^{1/8+ε} 因子；多项式矩阵运算匹配最坏情况输出规模且与条件数无关。</p>
+<p><strong>创新点:</strong> 相对传统确定性算法：属于组合优化类，具体是通过移除大循环子群恢复分数部分并逐步选取列确定整数部分。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要严格确定性或期望时间界定的矩阵求逆、行列式计算及线性方程组求解环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3564] Refuting the Noisy k-LIN Conjecture</h3>
@@ -1282,13 +1284,18 @@ code {
 <p><strong>分类:</strong> Attacks and cryptanalysis</p>
 </li>
 <li>
+<p><strong>关键词:</strong> BN254, pairing-friendly elliptic curves, Special Tower Number Field Sieve, Groth16, KZG, Ethereum</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3598">论文</a> | <a href="https://eprint.iacr.org/2026/3598.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error\nROCm error: unspecified launch failure"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对 BN254 曲线，利用其十二重代数对称性优化数域筛法预处理阶段，将椭圆曲线工作量降至 67.8 比特，使预计算成本大幅下降。</p>
+<p><strong>关键结果:</strong> BN254 一次预计算成本降至 67.8 比特（基准校准下为 66.2 比特），生成的查找表仅需单块 30TB SSD 存储，即可在数小时至数天内伪造七类 BN254 协议证明。</p>
+<p><strong>创新点:</strong> 相对现有数域筛法攻击：属于组合优化类，具体是利用 BN254 特有的十二重代数对称性将线性代数矩阵规模缩减十二倍，并采用无大整数乘法的稀疏线性代数技术。</p>
+<p><strong>实际价值:</strong> 需工程化：该成果揭示了利用共享预计算表进行大规模证明伪造的可行性，为评估以太坊主网合约及零知识基础设施的实际安全边界提供了关键依据。</p>
+<p><strong>研究机会:</strong> 未见（摘要中未明确提及作者认为尚未解决的具体问题或自陈局限，仅指出当前主网合约仍安全但需警惕未来硬件成本降低后的风险）</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3600] SZK = PZK with Expected-Time Simulation</h3>
@@ -1618,13 +1625,18 @@ code {
 <p><strong>分类:</strong> Secret-key cryptography</p>
 </li>
 <li>
+<p><strong>关键词:</strong> AEAD, ARX, lightweight cryptography, permutation-based cryptography, Cortex-M0+, RP2040, RV32, cryptanalysis</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3621">论文</a> | <a href="https://eprint.iacr.org/2026/3621.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error\nROCm error: unspecified launch failure"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对资源受限微控制器，提出基于置换的 AEAD 构造 PLAQUE-256，通过修改行更新与域常量消除 v0.3.0 的四轮初始化区分器等结构弱点。</p>
+<p><strong>关键结果:</strong> 在 N=2*10^9 样本量及 16 GiB PractRand 测试下未发现偏离零假设的现象；相比 v0.3.0，新行 V04_Y2 在 RP2040 上的加密开销增加 13.5%~27.1%。</p>
+<p><strong>创新点:</strong> 相对现有微控制器 AEAD 方案：属于组合优化类，通过调整置换行更新策略与引入数据依赖旋转来修复 v0.3.0 的四个红队测试失败点。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于对安全性有更高要求且需严格通过红队审计的资源受限嵌入式设备加密环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3622] BORA: Bulk Zero-Knowledge Discharging of Regex Collections via Tiered Approximation (Extended Version)</h3>
@@ -1656,17 +1668,18 @@ code {
 <p><strong>分类:</strong> Cryptographic protocols</p>
 </li>
 <li>
+<p><strong>关键词:</strong> private set intersection, fuzzy PSI, malicious security</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3623">论文</a> | <a href="https://eprint.iacr.org/2026/3623.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "针对恶意双方及任意输入场景，提出基于承诺路径绑定无状态 PRF 的 L_\infty 距离模糊 PSI 协议 Ariadne，解决半诚实模型局限。",<br />
-"key_results": "恶意发送方仅能缩小匹配区域并增加点数（至 O((log\delta)^d) 倍），恶意接收方学习点数不超过承诺值；单次一致性检查独立于接收方输入以排除选择失败。",<br />
-"novelty": "相对现有半诚实模糊 PSI 协议：属于新实现，核心创新在于引入承诺路径绑定无状态 PRF 结构以支持恶意环境下的安全计算。",<br />
-"value": "可立即用：适用于银行转账、空间时间观测等需防</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对恶意双方模型下任意输入的 L_infty 模糊私有集交集，提出基于承诺路径界限 oblivious PRF 的 Ariadne 协议，防止选择性故障并限制恶意方行为。</p>
+<p><strong>关键结果:</strong> 恶意发送者最多可将匹配区域缩小 O((log delta)^d) 倍，恶意接收者学习到的匹配点不超过其承诺数量，单次一致性检查结果独立于接收者输入。</p>
+<p><strong>创新点:</strong> 相对现有半诚实模型及假设点对距离较远的协议：属于新工具类，核心创新在于设计了 committed path-bound oblivious PRF 以同时应对双方恶意攻击。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于银行转账近似匹配、空间时间观测比较等需防作弊且输入任意的实际场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3626] Trustworthy agents via formally specified deterministic cryptographic guardrails and audits</h3>
@@ -1758,17 +1771,18 @@ code {
 <p><strong>分类:</strong> Foundations</p>
 </li>
 <li>
+<p><strong>关键词:</strong> QR, Gram--Schmidt orthogonalization, bit complexity</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3631">论文</a> | <a href="https://eprint.iacr.org/2026/3631.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {<br />
-"core_idea": "针对满秩整数矩阵，提出确定性算法计算无分数 QR 分解与 Gram-Schmidt 正交化，在 \widetilde(mn^2b) 比特操作内完成。",<br />
-"key_results": "平方矩阵复杂度为 \widetilde(n^3b)，输入构造证明下界为 \Omega(mn^2(b+\log m))，算法输出大小匹配最坏情况至对数因子。",<br />
-"novelty": "相对传统浮点或分数 QR 分解：属于新实现类，通过有限阿贝尔群配对逐列恢复投影矩阵并控制群规模以精确处理整数。",<br />
-"value": "可立即用：适用于需严格保持整数精度的格基规约、符号计算及密码学</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对满秩整数矩阵，提出确定性算法进行精确 QR 分解与 Gram-Schmidt 正交化，在有限阿贝尔群配对上逐列恢复投影矩阵以控制群大小。</p>
+<p><strong>关键结果:</strong> b 位条目 m×n 矩阵计算复杂度为~(mn²b)比特操作；方阵成本为~(n³b)；输出大小下界为Ω(mn²(b+log m))，算法匹配最坏情况尺寸至多相差对数因子。</p>
+<p><strong>创新点:</strong> 相对现有浮点或分数自由方法：属于新实现类，具体是利用有限阿贝尔群配对机制在整数域精确控制中间量规模并保留列序。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要严格有理数精度且无法容忍舍入误差的代数计算环节，如格基约化预处理。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3633] How to Guess in Key-Recovery Attacks</h3>

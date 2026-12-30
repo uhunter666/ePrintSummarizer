@@ -888,9 +888,11 @@ code {
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> {"core_idea": "该文确定性地在$\widetilde{O}(n^3\log(n|A|_{\max}))$比特运算内计算非奇异整数矩阵及其伴随矩阵的逆与符号行列式，通过移除大循环子群恢复分数部分并选取列确定整数部分。", "key_results": "相比此前确定性界限指数 3.125+$\varepsilon$，新算法节省$n^{1/8+\varepsilon}$因子；对多项式矩阵，运算量与最坏情况输出规模匹配至对数因子。", "novelty": "相对传统整数矩阵求逆方法：属于组合优化类，具体是利用移除大循环子群恢复分数部分再选取列确定整数部分的策略。", "value</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对非奇异整数矩阵及多项式矩阵，通过移除大循环子群与随机升阶技术，实现确定性或拉斯维加斯算法的逆运算与行列式计算。</p>
+<p><strong>关键结果:</strong> 整数矩阵求逆复杂度为 O~(n^3 log(n||A||_max))，相比此前 3.125+ε 次方界限节省 n^{1/8+ε} 因子；多项式矩阵运算匹配最坏情况输出规模且与条件数无关。</p>
+<p><strong>创新点:</strong> 相对传统确定性算法：属于组合优化类，具体是通过移除大循环子群恢复分数部分并逐步选取列确定整数部分。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要严格确定性或期望时间界定的矩阵求逆、行列式计算及线性方程组求解环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3564] Refuting the Noisy k-LIN Conjecture</h3>
@@ -1284,13 +1286,18 @@ code {
 <p><strong>分类:</strong> Attacks and cryptanalysis</p>
 </li>
 <li>
+<p><strong>关键词:</strong> BN254, pairing-friendly elliptic curves, Special Tower Number Field Sieve, Groth16, KZG, Ethereum</p>
+</li>
+<li>
 <p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3598">论文</a> | <a href="https://eprint.iacr.org/2026/3598.pdf">PDF</a></p>
 </li>
 </ul>
 <blockquote>
-<p><strong>研究背景:</strong> [LLM error: litellm.APIConnectionError: OllamaException - {"error":"an error was encountered while running the model: ROCm error\nROCm error: unspecified launch failure"}]</p>
-<p><strong>主要贡献:</strong> [Summary generation failed - see abstract]<br />
-</p>
+<p><strong>核心思想:</strong> 针对 BN254 曲线，利用其十二重代数对称性优化数域筛法预处理阶段，将椭圆曲线工作量降至 67.8 比特，使预计算成本大幅下降。</p>
+<p><strong>关键结果:</strong> BN254 一次预计算成本降至 67.8 比特（基准校准下为 66.2 比特），生成的查找表仅需单块 30TB SSD 存储，即可在数小时至数天内伪造七类 BN254 协议证明。</p>
+<p><strong>创新点:</strong> 相对现有数域筛法攻击：属于组合优化类，具体是利用 BN254 特有的十二重代数对称性将线性代数矩阵规模缩减十二倍，并采用无大整数乘法的稀疏线性代数技术。</p>
+<p><strong>实际价值:</strong> 需工程化：该成果揭示了利用共享预计算表进行大规模证明伪造的可行性，为评估以太坊主网合约及零知识基础设施的实际安全边界提供了关键依据。</p>
+<p><strong>研究机会:</strong> 未见（摘要中未明确提及作者认为尚未解决的具体问题或自陈局限，仅指出当前主网合约仍安全但需警惕未来硬件成本降低后的风险）</p>
 </blockquote>
 <hr /></section>
 <section class="paper"><h3>[2026/3600] SZK = PZK with Expected-Time Simulation</h3>

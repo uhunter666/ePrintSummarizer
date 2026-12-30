@@ -272,5 +272,34 @@ __ROWS__
 <p class="note"><a href="eprint___YEAR__.html">完整版（单页，较慢）</a></p>
 </body></html>
 """.replace("__YEAR__", year).replace("__LATEST__", latest_txt).replace("__ROWS__", chr(10).join(rows))
-    (out_dir / "index.html").write_text(index, encoding="utf-8")
+    (out_dir / f"index_{year}.html").write_text(index, encoding="utf-8")
+
+    # 年份总目录：index.html 只列各年度入口，年度页在 index_<year>.html
+    year_entries = sorted(out_dir.glob("index_2[0-9][0-9][0-9].html"), reverse=True)
+    yrows = "".join(
+        f'<li><a href="{f.name}">{f.stem.split("_")[1]} 年</a></li>'
+        for f in year_entries
+    )
+    landing = """<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IACR ePrint 论文摘要</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.7; color: #333; max-width: 720px; margin: 0 auto; padding: 28px 20px; background: #f9f9f9; }
+h1 { color: #1a5276; border-bottom: 2px solid #1a5276; padding-bottom: 8px; }
+ul { list-style: none; padding: 0; }
+li { background: #fff; border: 1px solid #e3e8ee; border-radius: 6px; padding: 10px 14px; margin-bottom: 8px; }
+a { color: #1a5276; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+.note { color: #666; font-size: 0.9em; }
+</style></head><body>
+<h1>IACR ePrint 论文摘要</h1>
+<p class="note">按年份分目录，每年再按月分页，单页不超过 60 条。</p>
+<ul>
+__YROWS__
+</ul>
+</body></html>
+""".replace("__YROWS__", yrows)
+    (out_dir / "index.html").write_text(landing, encoding="utf-8")
     logger.info("monthly pages written: %d months", len(month_pages))
