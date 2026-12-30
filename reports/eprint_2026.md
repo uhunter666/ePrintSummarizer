@@ -1335,13 +1335,20 @@
 
 - **分类:** Cryptographic protocols
 
+- **关键词:** Privacy-Preserving Machine Learning, Multi-Party Computation, Pseudorandom Correlation Generators
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3613) | [PDF](https://eprint.iacr.org/2026/3613.pdf)
 
 
-> **研究背景:** {"core_idea": "提出基于伪随机相关生成器（PCG）的 Silent Convolution 协议，利用卷积移位不变性将全卷积转化为单通道张量积加局部置换，实现环$\mathbb{Z}_{2^k}$上的恶意安全卷积三元组生成。", "key_results": "相比通用矩阵乘法三元组，张量积数量减少$(2\rho+1)^2$倍；在$k=64$时离线成本降低$1.95\times$；支持 ResNet-50 的$17$个非$1\times 1$卷积层。", "novelty": "相对现有 PPML 协议：属于新实现，首次将 PCG 应用于恶意安全卷积三元组生成并复用种子以大幅降低
+> **核心思想:** 提出 Silent Convolution 协议，利用伪随机相关生成器（PCG）在 Z_{2^k} 上实现恶意安全卷积三元组生成，通过复用种子显著降低预处理开销。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在 k=64 时，相比通用矩阵乘法三元组，将张量积数量减少 (2ρ+1)^2 倍（ρ为核维度），ResNet-50 的 17 个非 1x1 卷积层离线成本大幅降低。
 >
+> **创新点:** 相对现有基于 PCG 的矩阵乘法协议：属于新实现，首次将 PCG 应用于卷积三元组生成并复用种子至所有核位置。
+>
+> **实际价值:** 可立即用：适用于隐私保护机器学习（PPML）中 CNN、RNN 及 Transformer 模型的卷积层安全计算环节。
+>
+> **研究机会:** 未见
 
 ---
 ### [2026/3614] A QROM security proof of (a variant of) SQIsign
