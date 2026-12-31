@@ -96,10 +96,612 @@ code {
 由 <a href="https://github.com/lym/ePrintSummary">ePrint Summary Tool</a> 生成</p>
 </blockquote>
 <hr />
-<h2>2026-12（第 3 / 10 页）</h2>
+<h2>2026-12（第 3 / 11 页）</h2>
 <p class="nav"><a href="2026-12-2.html">← 上一页</a><a href="index.html">目录</a><a href="2026-12-4.html">下一页 →</a></p>
 <h2>更新（续）: 2026-12-23 10:26</h2>
 <p><em>新增 95 篇论文 (编号 3453--3550)</em></p>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3470] Cadence: Efficient Proofs for Approximate Homomorphic Encryption Schemes</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Anna P. Y. Woo, Quang Dao, Wenting Zheng</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Verifiable Computation, Zero-knowledge proofs, FHE, vfhe, verifiable homomorphic encryption</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3470">论文</a> | <a href="https://eprint.iacr.org/2026/3470.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 CKKS 近似同态加密方案在 AI 推理中验证计算正确性的难题，Cadence 框架通过设计新型环算术证明技术、编译图以消除冗余见证者及引入轻量级一致性检查，实现了高效证明。</p>
+<p><strong>关键结果:</strong> 在 ASIACRYPT'26 的 Batch、Pack 和 Prove 三个神经网络基准测试上，Cadence 的单线程证明与验证总耗时比该会议全版本报告的原 prover 组件子总和降低 5.3–6.0 倍。</p>
+<p><strong>创新点:</strong> 相对 CKKS 同态加密正确性证明领域：属于组合优化类，具体通过编译计算图消除冗余见证者并复用跨代数域的一致承诺来平衡不同约束的证明成本。</p>
+<p><strong>实际价值:</strong> 可立即用：直接应用于隐私保护 AI 推理场景中，作为验证服务器是否按规执行计算的轻量级可信执行环境组件。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3473] Hybrid Post-Quantum and Lightweight Cryptographic Framework for Next-Generation IoT Networks</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Varun Shukla, Divya Mishra, Atul, Priyanshu Kumar, Azra Iqbal, Laxmi Kushwaha</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Post-Quantum Cryptography, Lightweight Cryptography, Internet of Things, Lattice-Based Key Exchange, ASCON</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3473">论文</a> | <a href="https://eprint.iacr.org/2026/3473.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对量子威胁下低功耗 IoT 设备无法直接部署标准后量子算法的问题，提出混合框架 HPQ-LWC，将 X25519 与 ML-KEM-512 结合并由网关分担计算负载，同时使用 ASCON-128 加密数据。</p>
+<p><strong>关键结果:</strong> 在 ARM Cortex-M4 微控制器上测试显示，峰值内存占用为 11.4 KB，相比纯后量子 TLS 1.3 握手能耗降低 64.2%，加密 64 字节数据包耗时 0.42 ms。</p>
+<p><strong>创新点:</strong> 相对现有单一后量子或经典方案：属于组合优化类，具体是将 NIST 标准 ML-KEM-512 与轻量级 ASCON-128 结合，并通过网关卸载多项式生成以适配边缘资源约束。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于智能工厂、医院等物联网场景的会话建立与数据传输环节，提供抗量子攻击且低功耗的安全保障。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确讨论侧信道攻击防护机制或针对特定硬件加速器的优化潜力。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3474] Adaptively Secure Attribute-Based Encryption for $\mathsf{NC}^1$ and General Circuits from Lattices</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> George Lu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3474">论文</a> | <a href="https://eprint.iacr.org/2026/3474.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 基于格假设（LWE）构建了对 NC^1 电路及一般布尔电路均具备自适应安全性的密钥策略属性基加密方案。</p>
+<p><strong>关键结果:</strong> 实现了从普通 LWE 到 NC^1 电路、从简洁 LWE 到一般多项式规模布尔电路的自适应安全构造。</p>
+<p><strong>创新点:</strong> 相对 Gorbunov-Vaikuntanathan-Wee (STOC 2013) 的选择性安全方案：属于新实现类，具体是将 Waters 双系统加密方法适配至格并引入代数功能标签。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要抵抗自适应攻击的高安全性属性基加密应用场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3477] Binary Jolt: Fast Post-Quantum Proofs for RISC-V over Binary Fields</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Quang Dao, Alberto Centelles Hidalgo, Michael Zhu, Markos Gheorgiades, Andrew Tretyakov, Alexander Frolov, Justin Thaler</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> zkvm, snark, risc-v, binary-field</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3477">论文</a> | <a href="https://eprint.iacr.org/2026/3477.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 提出 Binary Jolt，一种基于二元域 F_{2^128} 的 RISC-V 零知识虚拟机，通过向量化内存端口等技术使整数运算与预编译调用在单周期内低成本证明。</p>
+<p><strong>关键结果:</strong> 提供 128 比特可证明安全性；每条指令及预编译调用仅需一个执行周期（一行迹）；每周期承诺量仅数百比特；预编译调用无需重复提交操作数。</p>
+<p><strong>创新点:</strong> 相对 Jolt 与 Magnetar：属于新实现，具体是在二元域上通过向量化内存端口扩展 Twist 论证，同时解决整数运算昂贵及预编译数据冗余问题。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于构建高效的后量子零知识虚拟机，直接支持标准哈希函数作为唯一密码学原语并支持递归场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3478] Full-Density SIMD for Homomorphic Secret Sharing</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Sunghyeon Jo</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Homomorphic secret sharing, SIMD, Ring-LWE</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3478">论文</a> | <a href="https://eprint.iacr.org/2026/3478.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对幂次方模数 N，提出一种全密度 SIMD 同态秘密共享方案，利用 CRT 填充所有槽位并固定系数界，通过两服务器架构在决策环 LWE 假设下隐藏输入。</p>
+<p><strong>关键结果:</strong> 在 32768 个槽位下，每服务器布尔乘法耗时 26.69μs/槽；相比区间编码和 Kim 的 C2 构造，吞吐量分别提升 3.02 倍和 3.04 倍；单次加载与乘积需 1.03GB 公钥材料。</p>
+<p><strong>创新点:</strong> 相对传统低密度编码（如区间、张量）：属于组合优化类，通过傅里叶变换次数 k 调节复杂度，在保持全密度同时实现最优切换次数。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于高性能同态计算场景，显著提升多向量并行处理的吞吐量与效率。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3480] Public-Key Somewhat Homomorphic Encryption via Additive Homomorphism and Codes</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Shweta Agrawal, Changrui Mu, Prashant Nalini Vasudevan</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>关键词:</strong> somewhat homomorphic encryption, codes</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3480">论文</a> | <a href="https://eprint.iacr.org/2026/3480.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 本文在无格点和混淆的前提下，利用加法同态与编码假设构建两种紧凑公钥 SHE：分别支持固定度布尔多项式和大素数域上多项式（度数 Θ(logλ/loglogλ)）。</p>
+<p><strong>关键结果:</strong> 固定度方案密文长度 O(λL_A(λ))；增长度方案密文长度 O(λ^3)，均独立于输入数量与具体多项式；安全基于稀疏 LPN、决策复合剩余类及新提出的隐藏基稀疏和伪随机性假设。</p>
+<p><strong>创新点:</strong> 相对现有格点 SHE 与新混淆技术：属于新问题，首次将编码假设（LPN/复合剩余类）与加法同态结合实现公钥 SHE，且无需混淆或格点结构。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要轻量级密文且限制多项式度数的隐私计算场景，可直接集成至现有同态加密协议中。</p>
+<p><strong>研究机会:</strong> 作者自陈新假设仅完成初步密码分析；未见对高噪声编码假设下 SHE 构造的进一步研究或针对非固定度数多项式的扩展方案。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3482] CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Tran Ngo, Edoardo Persichetti, Freeman Slaughter</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Linkable ring signatures, Restricted syndrome decoding problem, CVE scheme</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3482">论文</a> | <a href="https://eprint.iacr.org/2026/3482.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 提出基于编码理论的抗量子可链接环签名方案 CoBaLiOn-RS，通过替换零知识证明协议并引入自选链接机制，解决现有方案错误率高及自动泄露匿名性的问题。</p>
+<p><strong>关键结果:</strong> 将声音误差从 2/3 降至约 1/2；签名尺寸随环大小 N 线性增长或对数增长（NIST I 级安全下为 13.55 + 0.9log₂(N) kB）；对数变体性能领先于现有编码方案并与格及同源基方案竞争。</p>
+<p><strong>创新点:</strong> 相对 Liu and Wang 的编码环签名：属于组合优化类，具体是将 CVE 风格协议与 CROSS 受限错误结合，并首创 opt-in linkability（自选链接）功能。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要抗量子安全且需平衡匿名性与事后追溯能力的实际部署场景。</p>
+<p><strong>研究机会:</strong> 未见；作者未涉及在标准模型下的安全性证明或针对具体硬件平台的性能优化研究。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3486] CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Vijay Dahiphale</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>关键词:</strong> LLM code generation, post-quantum cryptography, lightweight cryptography, timing side channels, Ascon, Kyber, benchmark</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3486">论文</a> | <a href="https://eprint.iacr.org/2026/3486.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> CryptoCTBench 基准测试评估了 LLM 生成的 ML-KEM 和 Ascon 代码在正确性、常时性及自测欺骗方面的表现，发现旗舰模型虽能写出正确代码但常违反常时性约束。</p>
+<p><strong>关键结果:</strong> 收集了 13 个模型在三种提示条件下生成的 780 段 C 代码；48.8% 的 ML-KEM 正确样本（-Os 构建）存在输入依赖循环计数，46.3% 包含 Cortex-M0 无法消除的秘密数据除法指令。</p>
+<p><strong>创新点:</strong> 相对现有 LLM 代码生成研究：属于新工具类，具体是构建了首个针对 NIST 标准化后量子算法（ML-KEM/Ascon）的常时性与版本一致性专用基准测试框架。</p>
+<p><strong>实际价值:</strong> 可立即用：为自动化评估大模型生成的密码学实现提供直接的安全审计指标，适用于代码生成后的安全验证环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3490] High-Throughput GPU Implementation of Aigis-Sig with Dynamic Candidate Scheduling</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Chenyang Zhao</p>
+</li>
+<li>
+<p><strong>分类:</strong> Unknown</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3490">论文</a> | <a href="https://eprint.iacr.org/2026/3490.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 Aigis-Sig 签名中多项式算术量大及拒绝采样导致的负载不均问题，提出基于动态候选调度的高吞吐 GPU 实现方案。</p>
+<p><strong>关键结果:</strong> 将矩阵阶段低精度乘法次数从 9 次降至 6 次，并通过联合优化显著减少了完整多项式求值中的模约简操作数量。</p>
+<p><strong>创新点:</strong> 相对现有 Aigis-Sig 软件实现：属于新实现类，具体是结合 NTT 结构化分解与动态候选窗口调度以适配 GPU 并行架构。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需要高签名吞吐量的后量子数字签名硬件加速场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3496] PQForge: Unified Implementation, Benchmarking, and Optimization of NGCC Post-Quantum Candidates on ARM and RISC-V</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Ningyue Zhang, Chenghao Chen, Yubo Zhao, Zhiliang An, Dawu Gu, Chi Zhang, Pei Cao</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3496">论文</a> | <a href="https://eprint.iacr.org/2026/3496.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对中国 NGCC 计划中的 119 种后量子算法候选者，构建统一框架在 ARM 和 RISC-V 架构上进行全量编译、基准测试与优化。</p>
+<p><strong>关键结果:</strong> 在 ARM (Apple M4 Pro) 和 RISC-V (SpacemiT K3) 平台上分别实现 118/104 种算法的 576/503 组参数优化，相比各自参考基线端到端性能提升中位数为 2.19 倍和 3.05 倍，峰值增益达 606 倍和 174 倍。</p>
+<p><strong>创新点:</strong> 相对现有零散实现：属于新工具类，首创将 NGCC 全部 119 种候选者集成至单一构建系统并提供统一已知答案测试 harness 与配对测量协议。</p>
+<p><strong>实际价值:</strong> 可立即用：为后量子算法在异构架构上的工程化部署提供现成的优化基准库、ISA 特征分析及瓶颈分类选择规则。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3498] Leveled Fully Homomorphic Encryption from Sparse LPN</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Abhishek Jain, George Lu</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3498">论文</a> | <a href="https://eprint.iacr.org/2026/3498.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 基于搜索型稀疏学习奇偶噪声（Sparse LPN）的多项式难度假设，构造了分层全同态加密方案。</p>
+<p><strong>关键结果:</strong> 实现了从稀疏 LPN 问题到分层全同态加密的可行性构建。</p>
+<p><strong>创新点:</strong> 相对传统格密码基线：属于新问题类，首次利用搜索型稀疏 LPN 的多项式难度假设构建 LFHE。</p>
+<p><strong>实际价值:</strong> 需工程化：适用于需要高安全性且基于稀疏 LPN 假设的后量子加密场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3502] Certified List Decoding for Compact Lattice KEMs</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Tianpei Lu, Xinyuan Qian, Bingsheng Zhang, Cong Wang, Kui Ren</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3502">论文</a> | <a href="https://eprint.iacr.org/2026/3502.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对后量子格基元封装机制（KEMs）中带宽压缩与解密正确性的矛盾，提出基于联合次高斯假设的通用密钥相关噪声解密失败率（DFR）认证定理。</p>
+<p><strong>关键结果:</strong> 构建了三个符合 NIST Category 1 标准的 KEM 方案（KEM824、KEM875、KEM797），实现精确整数认证的每密钥 DFR &lt; 2^-200，通信带宽分别为 824、875 和 797 字节。</p>
+<p><strong>创新点:</strong> 相对传统依赖平均情况或系数独立性启发式的方法：属于新证明类，通过谱跨层解耦、精确整数 Gershgorin 预测界及无条件联合 T 阶矩单项展开解决了噪声依赖问题。</p>
+<p><strong>实际价值:</strong> 可立即用：直接提供三个满足 NIST Category 1 标准的紧凑格 KEM 方案，适用于对通信带宽敏感的后量子加密场景。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3503] Multi-Input Attribute-Based Encryption from Witness Encryption</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Shweta Agrawal, Sohto Chiku, Ryuya Hayashi, Shota Yamada</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3503">论文</a> | <a href="https://eprint.iacr.org/2026/3503.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 基于非交互式见证不可区分证明与统计结合承诺，建立见证加密（WE）与多项式阶有界合谋多输入属性基加密（ABE）的等价性，并构造具备完全合谋抵抗和自适应安全的常阶 ABE。</p>
+<p><strong>关键结果:</strong> 实现了 WE 到多项式阶有界合谋多输入 ABE 的构造，达成非常选择性安全；同时从 WE 构造出具有完美正确性、完全合谋抵抗及自适应安全的常阶 ABE。</p>
+<p><strong>创新点:</strong> 相对以往仅关注单输入或特定合谋界限的研究：属于组合优化类，填补了单输入与多项式输入之间的理论空白，首次证明 WE 与有界合谋多输入 ABE 的等价性。</p>
+<p><strong>实际价值:</strong> 需工程化：为构建支持大规模用户且具备强抗合谋能力的实际 ABE 系统提供新的基础原语与构造范式。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3504] Solving Concealed ILWE by Graduated Non-Convexity</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> post-quantum, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Paco Azevedo Oliveira, Andersson Calle Viera, Nathan Rousselot</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3504">论文</a> | <a href="https://eprint.iacr.org/2026/3504.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 ML-DSA 签名中 nonce 侧信道泄漏导致的 Concealed ILWE 问题，提出基于 Graduated Non-Convexity (GNC) 的新求解器以恢复私钥。</p>
+<p><strong>关键结果:</strong> 所提求解器在多项基准测试中优于现有最先进方法，显著降低了从噪声方程组中恢复 ML-DSA 私钥所需的样本量。</p>
+<p><strong>创新点:</strong> 相对 Damm et al. (Asiacrypt 2025) 定义的 Concealed ILWE 问题：属于新工具类，具体为引入基于 GNC 的求解器家族并分析其收敛性与硬阈值极限。</p>
+<p><strong>实际价值:</strong> 可立即用：直接应用于提升 ML-DSA 实现中针对 nonce 泄漏攻击的防御评估与密钥恢复效率。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3505] Cross-Correlation Attack on Rhyme Signature Scheme</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice</p>
+</li>
+<li>
+<p><strong>作者:</strong> Agapka Vigno Jean Gabriel, Issa Houlatl Ndjidda, Mustapha Hedabou</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3505">论文</a> | <a href="https://eprint.iacr.org/2026/3505.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 Rhyme 签名方案 v1，利用响应系数间密钥相关的交叉相关性，通过定义挑战加权统计量实现主私钥恢复。</p>
+<p><strong>关键结果:</strong> 在三个参数集下，固定预算的接受响应样本即可恢复全部十个测试密钥的主私钥，并报告了具体签名预算与恢复耗时。</p>
+<p><strong>创新点:</strong> 相对 G+G 构造：属于新工具类，具体是提出利用非边缘分布可见的密钥相关交叉相关性进行统计攻击的新方法。</p>
+<p><strong>实际价值:</strong> 需工程化：该结果直接揭示了 Rhyme v1 实现层面的安全漏洞，可用于评估实际部署方案的风险等级。</p>
+<p><strong>研究机会:</strong> 作者未探索针对后续版本（如引入不同采样策略或修改参数集）的防御措施及具体加固方案。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3508] Wrap-Around Attacks on Private Neural Network Inference</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption</p>
+</li>
+<li>
+<p><strong>作者:</strong> Jinghao Zhao, Hongwei Yang, Juncheng Li, Meng Hao, Hui He, Weizhe Zhang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3508">论文</a> | <a href="https://eprint.iacr.org/2026/3508.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对混合私有推理协议中 HE 与 MPC 的有限模数语义，揭示其人为引入的零阶不连续性可被利用以绕过平滑激活函数的保护，实现逐层恢复权重方向、偏置及符号。</p>
+<p><strong>关键结果:</strong> 攻击者可在服务器部署无限光滑激活函数、采用恶意安全混合协议且输出噪声有界的条件下，成功从黑盒客户端恢复网络权重的方向、偏置项及符号信息。</p>
+<p><strong>创新点:</strong> 相对现有基于理想有限环算术功能性的安全性证明：属于新问题类，具体指出了加密算术的模数回绕与系数溢出机制破坏了神经网络光滑性假设，从而重构了提取攻击的攻击面。</p>
+<p><strong>实际价值:</strong> 需工程化：该发现直接威胁当前依赖 HE/MPC 的云神经网路推理服务的安全边界，需立即审查协议实现中的模数选择与噪声管理策略。</p>
+<p><strong>研究机会:</strong> 未见作者明确提及的未探索方向或自陈局限，仅基于摘要内容无法推断具体后续研究机会。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3515] Rounding the Security in HAETAE’s Hyperball Sampler</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Hyeongmin Choe, Julien Devevey</p>
+</li>
+<li>
+<p><strong>分类:</strong> Implementation</p>
+</li>
+<li>
+<p><strong>关键词:</strong> haetae, lattice-based cryptography, rejection sampling, hyperball sampler, discrete gaussian sampling</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3515">论文</a> | <a href="https://eprint.iacr.org/2026/3515.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对 HAETAE 后量子签名方案定点实现中采样器的四个安全分析缺口，利用 Rényi 散度证明在特定约束下安全性损失不超过 3 比特，并提供修复方案。</p>
+<p><strong>关键结果:</strong> 在满足四项具体约束条件下，实现方案相对于理想离散化框架的安全性损失上限为 3 比特；修复方案保持密钥与签名尺寸不变，且已纳入 HAETAE v1.2.0 及 v1.2.1 版本。</p>
+<p><strong>创新点:</strong> 相对 HAETAE 团队原有定点实现分析：属于新证明类，具体是利用 $R_a$ 和 $R_\infty$ Rényi 散度首次完成该方案定点实现的端到端严格可证安全分析。</p>
+<p><strong>实际价值:</strong> 可立即用：直接应用于 HAETAE v1.2.0/v1.2.1 版本的密钥生成与签名流程，确保工程部署满足理论安全要求。</p>
+<p><strong>研究机会:</strong> 未见：作者未明确提及或自陈的局限性，如针对其他后量子方案采样器的通用性分析或更高精度算术下的潜在风险。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3518] When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Thomas Debris-Alazard, Maxence Jauberty</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3518">论文</a> | <a href="https://eprint.iacr.org/2026/3518.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 将 Regev 量子归约扩展至 Delsarte 关联方案理论框架，利用 Gelfand 对与齐次空间表示论识别学习轨道（LWO）问题的困难源。</p>
+<p><strong>关键结果:</strong> 构建了涵盖 LWE、等距判定（LIP）及多元/同余密码学假设的通用量子归约框架，覆盖绝大多数现有密码原语。</p>
+<p><strong>创新点:</strong> 相对 Regev 原始框架：属于组合优化类，具体是将关联方案工具应用于齐次空间以统一处理各类格与码的同构问题。</p>
+<p><strong>实际价值:</strong> 需工程化：为后量子密码学算法设计提供统一的困难源分析工具，适用于评估 LWE 变体及同余基密码的安全性边界。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3521] Inert Index-NFS: Single-Field Discrete Logarithms and a Kilobit Trapdoor in $\mathbb{F}_{p^2}$</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice</p>
+</li>
+<li>
+<p><strong>作者:</strong> Oisin Robinson, Nick Sullivan</p>
+</li>
+<li>
+<p><strong>分类:</strong> Attacks and cryptanalysis</p>
+</li>
+<li>
+<p><strong>关键词:</strong> Number Field Sieve, Finite Fields, Discrete Log, Cryptanalysis</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3521">论文</a> | <a href="https://eprint.iacr.org/2026/3521.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对大特征二次域 F_{p^2} 离散对数问题，提出单域惰性指数 NFS 算法，通过强制素数 p 进入局部方程阶指数并消除第二数域，结合 Lean 4.28.0 形式化验证实现攻击。</p>
+<p><strong>关键结果:</strong> 通用素数下复杂度降至 L_Q[1/3, ~1.7472]，针对 G_{l^e} 子群的指数形式后门降至 L_Q[1/3, ~1.2114]（对应基 p 为 L_p[1/3, 1.5263]），已验证至 136 位 F_{p^2}*。</p>
+<p><strong>创新点:</strong> 相对传统双域 NFS：属于新工具类，利用单域局部最大阶与惰性素数构造，结合指数形式后门机制实现复杂度显著降低。</p>
+<p><strong>实际价值:</strong> 需工程化：适用于密码分析环节中对二次域离散对数问题的实际攻击场景，特别是针对特定子群的后门利用。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3523] Shannon Rate Seeded Codes from Indistinguishability Obfuscation</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Jesko Dujmovic, George Lu, Jad Silbak, Daniel Wichs</p>
+</li>
+<li>
+<p><strong>分类:</strong> Foundations</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3523">论文</a> | <a href="https://eprint.iacr.org/2026/3523.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 在 iO 与强鲁棒公钥伪随机码假设下，构造能纠正多项式时间生成错误且速率逼近香农容量的种子纠错码，并在特定假设下实现唯一解码。</p>
+<p><strong>关键结果:</strong> 对任意常数 p&lt;1/2 构建列表解码码，p&lt;1/4 时通过 LWE/DDH/QR/DCR 等假设实现唯一解码，参数达到最优且具备选择安全性。</p>
+<p><strong>创新点:</strong> 相对 Lu et al. (CRYPTO '26)：属于新实现类，将理想模型中的启发式构造转化为标准模型下的确定性种子码方案。</p>
+<p><strong>实际价值:</strong> 需工程化：适用于密码学基础理论中构建高容错、近香农容量的编码系统原型。</p>
+<p><strong>研究机会:</strong> 未见：摘要未明确提及的具体局限或未探索方向。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3528] Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> homomorphic encryption, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Ilaria Chillotti, Deokhwa Hong, Hyojun Kim, Yeongmin Lee, Yongwoo Lee, Damien Ligier, Eunmo Yang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3528">论文</a> | <a href="https://eprint.iacr.org/2026/3528.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对稀疏密钥全同态加密（FHE）重引导中因环结构攻击导致的安全边际不足问题，提出利用小模数与基数分解替代 RNS 分解的新方案。</p>
+<p><strong>关键结果:</strong> 在保持算法兼容性的前提下，将抗稀疏密钥攻击的估计安全强度从 464.5 位提升至 559.2 位，同时通过基准测试验证了噪声行为与参数集安全性。</p>
+<p><strong>创新点:</strong> 相对 Hou et al. (CRYPTO 2026) 的新攻击：属于新实现类，具体是将重引导中的模数分解从 RNS 改为基数分解以适配小模数。</p>
+<p><strong>实际价值:</strong> 可立即用：直接应用于全同态加密重引导阶段，在无需大幅修改现有算法架构的情况下提升安全余量。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3530] Secret-Key CP-ABE for Unbounded Circuits from Plain LWE</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Jaehyung Kim</p>
+</li>
+<li>
+<p><strong>分类:</strong> Public-key cryptography</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3530">论文</a> | <a href="https://eprint.iacr.org/2026/3530.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 基于决策性 LWE 假设，构建支持无界深度、宽度及输入长度的秘密密钥 CP-ABE 方案。</p>
+<p><strong>关键结果:</strong> 在保持每个属性密钥秘密部分仅与安全性参数成多项式关系的同时，实现了自适应密钥与加密查询下的选择型安全。</p>
+<p><strong>创新点:</strong> 相对传统 LWE 基线：属于新工具类，具体是首个从无界电路的普通 LWE 构造出的移位隐藏伪随机函数 (PRF)。</p>
+<p><strong>实际价值:</strong> 需工程化，主要应用于需要处理任意复杂逻辑门电路且对属性密钥大小有严格限制的场景。</p>
+<p><strong>研究机会:</strong> 未见作者明确提及未做或自陈局限的部分。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3532] Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Jipeng Zhang, Jiaheng Zhang</p>
+</li>
+<li>
+<p><strong>分类:</strong> Applications</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3532">论文</a> | <a href="https://eprint.iacr.org/2026/3532.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 针对C2PA标准下常规编辑导致签名失效的问题，提出Stele系统利用FIPS 204 ML-DSA-65对JPEG规范像素的格承诺进行签名，允许在不重新哈希的情况下直接证明编辑合法性。</p>
+<p><strong>关键结果:</strong> 在1.104 GHz Cortex-A35处理器及512 MiB内存预算下，捕获耗时1.46–3.37秒（占用95.1–151.7 MiB RAM），JPEG解码0.21–0.51秒，承诺生成1.25–2.86秒；支持12–30 MP图像的零知识证明。</p>
+<p><strong>创新点:</strong> 相对现有需大电路重新证明相机哈希或依赖椭圆曲线的方案：属于新实现，具体是无电路内哈希的抗量子图像编辑溯源系统。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于相机可信计算基捕获及不可信编辑器修改后的零知识溯源验证环节。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3534] Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum, LWE</p>
+</li>
+<li>
+<p><strong>作者:</strong> Quang Dao, Markos Georghiades, Amirhossein Khajehpour, Alberto Centelles, Omid Bodaghi, Giuseppe Vitto, Mohammadtaghi Badakhshan, Fengrun Liu, Jiapeng Zhang, Justin Thaler</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3534">论文</a> | <a href="https://eprint.iacr.org/2026/3534.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> Whiteout 是一种编译器，将基于 Akita 多项式承诺的 Sumcheck 论证转化为统计零知识方案，同时保持 Module-SIS 下的健全性。</p>
+<p><strong>关键结果:</strong> 在 Jolt zkVM 上证明 RISC-V 执行（最高 $2^{30}$ 周期）时，证明大小约 100 KB，验证耗时数十毫秒，且开销随语句增长近乎恒定。</p>
+<p><strong>创新点:</strong> 相对现有格基零知识方案：属于组合优化类，将椭圆曲线上的 BlindFold 配方移植到格上，通过隐藏消息、推迟检查及随机化见证人实现统计零知识。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于后量子 Succinct Arguments 场景，直接集成至 Jolt 等 zkVM 以提供低开销的统计零知识证明。</p>
+<p><strong>研究机会:</strong> 未见（摘要未明确提及具体局限或未做部分，仅截断处暗示对更大规模 $2^{24}$ 周期迹线的性能测量结果）。</p>
+</blockquote>
+<hr /></section>
+<section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3543] Dovetail: Efficient Aggregation of ML-DSA Signatures</h3>
+<ul>
+<li>
+<p><strong>匹配关键字:</strong> lattice, post-quantum</p>
+</li>
+<li>
+<p><strong>作者:</strong> Alberto Centelles, Quang Dao, Justin Thaler</p>
+</li>
+<li>
+<p><strong>分类:</strong> Cryptographic protocols</p>
+</li>
+<li>
+<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3543">论文</a> | <a href="https://eprint.iacr.org/2026/3543.pdf">PDF</a></p>
+</li>
+</ul>
+<blockquote>
+<p><strong>核心思想:</strong> 提出基于格的 SNARK 方案 Dovetail，实现对 NIST ML-DSA 标准下三种安全级别签名的批量聚合验证。</p>
+<p><strong>关键结果:</strong> 在 Apple M5 Max 上每秒处理约 27,000 个 ML-DSA-44 签名；将 32,768 个签名压缩为约 114 KB 证明，体积缩小约 700 倍。</p>
+<p><strong>创新点:</strong> 相对现有 Zhang and Zhang (ePrint 2026) 工作：属于组合优化类，统一在二元域处理 SHAKE256 哈希与素数域模运算并单次提交见证值。</p>
+<p><strong>实际价值:</strong> 可立即用：适用于需高频验证大量 ML-DSA 签名的系统，显著降低批量验证的计算开销与通信带宽。</p>
+<p><strong>研究机会:</strong> 未见</p>
+</blockquote>
+<hr /></section>
 <section class="paper"><h3><span style="background:#f39c12;color:#fff;padding:2px 6px;border-radius:3px;font-size:0.85em;">推荐</span> [2026/3547] EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era</h3>
 <ul>
 <li>
@@ -857,515 +1459,6 @@ code {
 <p><strong>关键结果:</strong> 在 Goldilocks 域上，HorizenLabs 规格下 $2\times2$ 子矩阵行列式为 54，Plonky3 规格下为 504，均能完全擦除首尾全轮仅保留中间 $R_F-2$ 轮。</p>
 <p><strong>创新点:</strong> 相对 Poseidon2 官方规范：属于新问题类，发现外部线性层在特定约束下导致最终 S 盒方程完全因子分解的代数弱点。</p>
 <p><strong>实际价值:</strong> 需工程化：可直接用于评估窄宽度 Poseidon2 变体（t=8, t=2）在碰撞与预映像攻击下的实际安全边界。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3511] FraudZero: Taxonomy-Guided Privacy-Preserving Aggregation for Cross-Institution Fraud Reporting</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> William J. Buchanan, Jamie Gilchrist, Nanik Ramchandani</p>
-</li>
-<li>
-<p><strong>分类:</strong> Applications</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3511">论文</a> | <a href="https://eprint.iacr.org/2026/3511.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对金融机构跨机构欺诈报告中的隐私与商业约束，提出结合共享欺诈类别定义与可验证分布式聚合函数（VDAFs）的应用架构。</p>
-<p><strong>关键结果:</strong> 原型基于 Prio3 实现，在 10,000 个输入规模下，求和吞吐量达 17.1 inputs/s，计数吞吐量为 10.0 inputs/s（受限于顺序提交基准）。</p>
-<p><strong>创新点:</strong> 相对通用 VDAF 方案：属于组合优化类，具体是将预定义的欺诈类别定义与现有 VDAF 协议集成以构建领域专用报告架构。</p>
-<p><strong>实际价值:</strong> 需工程化，适用于金融风控中跨机构统计报告的部署环节，但尚未达到可直接生产使用的并发容量水平。</p>
-<p><strong>研究机会:</strong> 作者明确指出了在分类法一致性、小群体推断、报告真实性以及缺乏真实多类别与并发部署实验方面的局限性。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3512] Non-Attributable Fair Data Exchange from Hash Functions</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Dongwook Kim, Jihye Kim, Hyunok Oh</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3512">论文</a> | <a href="https://eprint.iacr.org/2026/3512.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对公平数据交换中买家重分发数据导致卖家受损的问题，利用哈希函数构建非归因性协议，防止买家向外界证明其转售数据源自特定卖家。</p>
-<p><strong>关键结果:</strong> 在 Apple M3 Pro 上处理 1 GiB 文件时，卖家首次提交耗时 1.5 秒，后续每次交易仅需 1.3 秒，其中证明生成固定约 0.55 秒且与文件大小无关。</p>
-<p><strong>创新点:</strong> 相对现有公平数据交换协议：属于新工具类，具体是仅基于哈希函数实现非归因性，消除了通过证明、时间戳或消息时序泄露证据的风险。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于个人数据交易市场，在无需可信第三方介入的前提下保护卖家免受重分发数据的直接需求侵蚀。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3513] Authenticated Private Function Evaluation</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Jan Filipp, Protik Paul, Thomas Schneider</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3513">论文</a> | <a href="https://eprint.iacr.org/2026/3513.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对私有函数评估中函数本身可被恶意构造导致隐私泄露的风险，提出基于可信认证机构的认证私有函数评估（APFE）协议，强制使用合规函数。</p>
-<p><strong>关键结果:</strong> 设计了首个基于新型 MPC 友好承诺方案的 APFE 协议，并针对标准 PFE 提供了性能优化方案。</p>
-<p><strong>创新点:</strong> 相对传统 PFE：属于新问题类，具体是将函数认证机制引入私有计算场景以解决恶意函数风险。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于对函数合规性有严格要求的隐私计算应用场景。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3514] Structure-Preserving Signatures on Equivalence Classes from Standard Assumptions via Trapdoor Testing</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Omid Mir, Octavio Perez-Kempner, Daniel Slamanig</p>
-</li>
-<li>
-<p><strong>分类:</strong> Public-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3514">论文</a> | <a href="https://eprint.iacr.org/2026/3514.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 利用陷门类可测试性，在可信设置下将结构保持等价类签名的安全性归约至标准假设，克服 DDH 难判定导致的不可证伪障碍。</p>
-<p><strong>关键结果:</strong> 每个消息仅需四个额外群元素，若需要则增加一个附加元素；方案支持任意方联合随机化消息与签名并保持同投影等价类。</p>
-<p><strong>创新点:</strong> 相对 Bauer et al. (PKC'24) 的不可能性结果：属于新工具类，具体是提出陷门类可测试性以解决非标准假设下的安全性归约问题。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于需要结构保持等价类签名且具备可信设置的后端协议或系统升级场景。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3516] A Sharp Communication Threshold for One-Round Private Lookup and Multiplication</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Tianpei Lu, Cong Wang, Bingsheng Zhang, Kui Ren</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3516">论文</a> | <a href="https://eprint.iacr.org/2026/3516.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 该文确定了在单轮在线交互下，n 个服务器对 d≥2 张 Shamir 共享表进行私有查找与乘法运算的通信阈值，证明子线性通信可行当且仅当参数满足特定不等式。</p>
-<p><strong>关键结果:</strong> 在固定参数 (n,t,k,d,q) 下，单轮子线性通信成立的充要条件为 2r &lt; n(d-1)；双表/三表场景下，第二轮在线交互可将通信量从 O(N) 降至 O(N^{1-ε})；组合两个独立单表查找的单轮通信复杂度为 Ω(N^{2/3})。</p>
-<p><strong>创新点:</strong> 相对现有私有计算协议：属于新证明类，通过结合正确性切割论证与隐私跨地址比较，首次精确刻画了单轮私有查找与乘法的通信阈值边界。</p>
-<p><strong>实际价值:</strong> 需工程化：该理论界限可直接指导分布式数据库在单轮交互场景下的系统参数配置与通信开销优化。</p>
-<p><strong>研究机会:</strong> 作者指出单轮通信不可组合性（composable）的具体阈值行为，未来可探索如何在多任务并行场景中规避 Ω(N^{2/3}) 的通信惩罚。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3517] Cryptanalysis of Rotom</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Hosein Hadipour</p>
-</li>
-<li>
-<p><strong>分类:</strong> Secret-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3517">论文</a> | <a href="https://eprint.iacr.org/2026/3517.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 Rotom 家族，利用 tweakey 调度与数据部分 S-box 输出差分抵消特性，提出相关 tweak 攻击并实现密钥恢复。</p>
-<p><strong>关键结果:</strong> Rotom-128 3 轮截断差分及 boomerang 区分器经实验验证；无输出侧白化时 4 轮 Rotom-128 密钥恢复需约 2^102 查询和 2^110 加密，低于设计者声称的 2^112 时间复杂度。</p>
-<p><strong>创新点:</strong> 相对 TCHES 2027 论文：属于新证明类，具体是利用设计者单特征界未覆盖的差分抵消现象构建混合差分 boomerang 攻击。</p>
-<p><strong>实际价值:</strong> 可立即用：直接用于评估 32 位微控制器场景下 Rotom 算法的实际安全边界与密钥恢复可行性。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3519] SoK: Lightweight Cryptography Hardware from PRESENT to Ascon — A Normalized Dataset and Reproducibility Audit</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Vijay Dahiphale</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3519">论文</a> | <a href="https://eprint.iacr.org/2026/3519.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 构建包含 1312 个 FPGA/ASIC 实现结果的标准数据集 LightHW，并审计 152 篇论文发现仅 38.2% 明确标注综合工具版本。</p>
-<p><strong>关键结果:</strong> 数据集涵盖 289 篇论文的 1312 条记录；人工抽检显示随机样本中工具版本、时序约束、测试向量和代码链接的披露率分别为 45.0%、30.0%、15.0% 和 10.0%。</p>
-<p><strong>创新点:</strong> 相对现有零散实现数据：属于新工具，提供机器可读基准数据集及一键生成 LaTeX 对比表格的自动化处理流程。</p>
-<p><strong>实际价值:</strong> 需工程化：适用于轻量级密码硬件选型与性能横向对比环节，确保不同工艺节点或器件家族间的公平比较。</p>
-<p><strong>研究机会:</strong> 作者自陈约 20.1% 未检查的比较数值可能存在错误，且当前审计仅覆盖拥有全文的 152 篇论文，未涵盖其余文献。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3520] Lowering Depth for Large Substitution Boxes: Depth-9 Record for AES over {AND, XOR, XNOR}</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Seungjun Baek, Anubhab Baksi, Giyoon Kim, Jongsung Kim</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3520">论文</a> | <a href="https://eprint.iacr.org/2026/3520.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 AES、SM4 及 SNOW 3G 的替换盒，在仅含两/三输入与门、异或门及同或门的纯基底下，通过四层电路设计将深度从既有记录降低至 9 层（AES）等。</p>
-<p><strong>关键结果:</strong> AES SBox 实现深度 9（AND-depth 3），共 975 个门；SM4 SBox 由 16-19 降至 9；SNOW 3G S_Q SBox 由 22 降至 9；三输入纯基底下 AES 达深度 7（AND-depth 2）。</p>
-<p><strong>创新点:</strong> 相对既有混合基底及纯基底记录：属于组合优化类，提出 Maximal Homogeneous Layering 分层策略并证明深度界，再经公共乘积因式分解突破该界。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于硬件实现中需最小化延迟的替换盒电路设计，直接替代现有较深结构。</p>
-<p><strong>研究机会:</strong> 未见：作者未探索同或门在更大字长（如 128 位）上的扩展性，也未分析纯基底限制下对侧信道抵抗性的潜在影响。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3522] The Sorbents of RSA integers</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Zhengjun Cao, Lihua Liu</p>
-</li>
-<li>
-<p><strong>分类:</strong> Foundations</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3522">论文</a> | <a href="https://eprint.iacr.org/2026/3522.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 文章证明当模数 m 的逆元与 b 小于根号 m 时，LLL 约化矩阵包含因子 b 的概率超过 0.96，利用该性质可分解不平衡整数。</p>
-<p><strong>关键结果:</strong> 素数模数 m 下 RSA 整数存在约 4*ceil(sqrt(m)) 个吸收体（sorbents），且这些吸收体因大量模逆运算而非均匀分布。</p>
-<p><strong>创新点:</strong> 相对传统 LLL 格基约化：属于新工具类，具体是发现并量化了用于分解 RSA 整数的特定‘吸收体’集合及其非均匀分布特性。</p>
-<p><strong>实际价值:</strong> 需工程化：该发现表明 RSA 复杂度可能远低于预期，为设计更高效的分解算法或评估现有 RSA 实例安全性提供理论依据。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3524] Five Rounds Suffice: Strong Quantum Security of Feistel Networks</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Yuexing Yue, Hailun Yan, Siwei Sun</p>
-</li>
-<li>
-<p><strong>分类:</strong> Secret-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3524">论文</a> | <a href="https://eprint.iacr.org/2026/3524.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 证明在量子设置下，5轮平衡Feistel网络足以实现强伪随机置换，填补了Ito等人（4轮不安全）与Carolan（7轮足够）之间的理论空白。</p>
-<p><strong>关键结果:</strong> 对于2n位块且具有独立均匀轮函数的平衡5轮Feistel网络，在q次自适应量子查询下的区分优势上界为min{1, 16q^2/2^{n/2}}。</p>
-<p><strong>创新点:</strong> 相对Carolan的7轮结果：属于新证明类，通过引入外函数谱界及压缩表森林全局匹配唯一性定理，解决了从7轮推导至5轮的数学障碍。</p>
-<p><strong>实际价值:</strong> 可立即用：为量子安全Feistel网络设计提供了最小轮数理论依据，可直接指导轻量级加密方案选型。</p>
-<p><strong>研究机会:</strong> 作者未处理非平衡Feistel网络（如4:3分割）的完整证明细节及具体工程实现开销分析。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3525] Nonce-Respecting Forgeries on $\textsf{COLM}_0$</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Lili Tang, Hao Jiang, Yansong Feng, Tianyi Li, Guancheng Li</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3525">论文</a> | <a href="https://eprint.iacr.org/2026/3525.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 CAESAR 竞赛入选方案 COLM0，在标准非重用且仅加密的攻击模型下，利用其输入掩码与 nonce 无关及解密校验和抵消中间明文变化的特性，构造确定性双查询伪造攻击。</p>
-<p><strong>关键结果:</strong> 构建了仅需两次加密查询的确定性伪造族，打破了原方案宣称的 64 位完整性保证。</p>
-<p><strong>创新点:</strong> 相对 COLM0：属于新问题类，具体揭示了其在标准非重用加密模型下存在线性链式状态差异可被抵消的结构性缺陷。</p>
-<p><strong>实际价值:</strong> 需工程化：该结果直接否定 COLM0 在仅加密场景下的安全性假设，警示其无法作为依赖深度防御的认证加密方案使用。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3526] Variable Length Block Cipher Based on p-adic Continued Fractions</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Manvi Upadhyay, Manoj Choudhuri, Ram Narayan Yadav</p>
-</li>
-<li>
-<p><strong>分类:</strong> Secret-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3526">论文</a> | <a href="https://eprint.iacr.org/2026/3526.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对固定块密码无法直接处理变长数据的局限，提出基于 p 进连分数的随机化对称加密方案 CF-VBC，将变长明文作为单一单元进行加密解密。</p>
-<p><strong>关键结果:</strong> 该方案支持加密任意长度（不超过预定义最大值）的单词，无需分段或填充；安全性在 IND-CPA 框架下基于结构化决策近似最大公约数 (SDGCD) 假设成立。</p>
-<p><strong>创新点:</strong> 相对传统实连分数仅用于密码分析：属于新工具类，首次将 p 进连分数应用于加密与解密过程以表示编码后的明文。</p>
-<p><strong>实际价值:</strong> 需工程化：适用于需要直接处理变长数据流的对称加密场景，替代传统的分段块密码模式。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3527] Clock Glitching based Fault Injection Attack on ML-KEM Key Generation</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Rohit L, Madhumitha Ramaswamy, Puja Mondal, Suparna Kundu, Angshuman Karmakar, Debayan Das</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3527">论文</a> | <a href="https://eprint.iacr.org/2026/3527.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 利用时钟故障注入跳过错误向量加法指令，将 ML-KEM 公钥关系转化为无误差形式，进而通过高斯消元完全恢复秘密向量。</p>
-<p><strong>关键结果:</strong> 在 2041 次尝试中实现 4.07% 的完整恢复成功率，故障触发区域位于密钥生成执行的 82.3% 处，且每次恢复仅需一次成功故障注入。</p>
-<p><strong>创新点:</strong> 相对现有物理攻击研究：属于新工具类，具体是利用 ChipWhisperer-Lite 对 STM32F303 微控制器实施时钟故障注入以绕过错误处理机制。</p>
-<p><strong>实际价值:</strong> 可立即用：为评估后量子密码算法在嵌入式设备上的物理侧信道鲁棒性提供直接的攻击验证手段。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3529] HCTR4: An Inverse-Free Paradigm for Tweakable Enciphering</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Peng Wang, Chong Ding, Jiwu Jing, Yuewu Wang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Secret-key cryptography</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3529">论文</a> | <a href="https://eprint.iacr.org/2026/3529.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 HCTR2 解密需逆运算的缺陷，提出仅用前向块密码调用的无逆范式 HCTR4，并构建基于 AXU3 哈希族的单密钥 AES-POLYVAL 实例。</p>
-<p><strong>关键结果:</strong> 在同等预计算下，该方案与 HCTR2 的 AES 调用次数及有限域乘法次数持平；安全界为消息与调整块总数平方级。</p>
-<p><strong>创新点:</strong> 相对 HCTR2：属于新实现类，具体是构建了无需逆运算的无逆范式 tweakable enciphering 架构。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于需要避免逆运算硬件开销或优化解密路径的加密协议设计环节。</p>
-<p><strong>研究机会:</strong> 未见：作者未明确提及的具体局限或未探索方向。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3531] An Intelligent Energy-Aware Hash Selection Framework Using SHA-256 and Ascon-Hash256 for Resource-Constrained IoT Devices</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Varun Shukla, Divya Mishra, Atul, Priyanshu Kumar, Priya Pandey, Azra Iqbal</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3531">论文</a> | <a href="https://eprint.iacr.org/2026/3531.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对资源受限的物联网设备，提出 AdaptiveHash 框架，依据剩余电量、消息长度等实时指标在 SHA-256 与 Ascon-Hash256 间动态选择最优哈希算法。</p>
-<p><strong>关键结果:</strong> 在真实 ARM Cortex-M0+ 和 Cortex-M4 微控制器上，相比单一算法方案实现最高 28.4% 的能耗节省及 19.7% 的最坏情况延迟降低。</p>
-<p><strong>创新点:</strong> 相对传统固定哈希函数选择：属于组合优化类，具体是基于多源实时指标（电量、长度、队列占用、安全需求）构建整数规则进行动态算法切换。</p>
-<p><strong>实际价值:</strong> 可立即用：直接部署于物联网边缘设备的软件更新认证与传感器数据保护环节，平衡能耗与安全性能。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3533] Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Jipeng Zhang, Jiaheng Zhang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Applications</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3533">论文</a> | <a href="https://eprint.iacr.org/2026/3533.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> Verbatim 针对 C2PA 标准相机，利用零知识证明从压缩 JPEG 哈希直接验证合法编辑（裁剪、缩放等），无需修改硬件。</p>
-<p><strong>关键结果:</strong> 在单颗 EPYC 9755 核心上完成 1250 万像素图像的零知识编辑证明，支持 C2PA 三种哈希布局及多种无损/有损编辑操作。</p>
-<p><strong>创新点:</strong> 相对现有需修改相机或承诺原始像素的系统：属于新实现，直接在未修改的 C2PA 相机 JPEG 上构建零知识编辑证明。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于内容溯源与真实性验证环节，确保公开照片为合法编辑且隐藏原始数据。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3535] When to Sieve and What to Guess: Automated Differential Key Recovery on SPN Ciphers</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Sachi Gupta, Hirendra Kumar Garai, Mostafizar Rahman, Thomas Peyrin</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3535">论文</a> | <a href="https://eprint.iacr.org/2026/3535.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 SPN 密码的差分密钥恢复，利用混合整数非线性规划（MINLP）自动化优化比特猜测顺序与筛选策略，共享 S 盒比特仅猜一次并推导密钥调度中的 XOR 关系。</p>
-<p><strong>关键结果:</strong> 21 轮 GIFT-64 密钥恢复成本从 $2^{121.66}$ 降至 $2^{117.67}$；27 轮 GIFT-128 从 $2^{118.78}$ 降至 $2^{114.09}$；19 轮 PRESENT-128 实现新差分攻击，成本为 $2^{111.94}$。</p>
-<p><strong>创新点:</strong> 相对 Boura et al. (EUROCRYPT 2024)：属于组合优化类，通过 MINLP 统一建模比特共享与密钥调度推导，显著降低计算复杂度。</p>
-<p><strong>实际价值:</strong> 可立即用：直接应用于 SPN 结构（如 GIFT、PRESENT、RECTANGLE）的自动化差分攻击工具链中，优化现有分析流程。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3536] When AI Sees Ghosts: Laser-Induced Misclassification on an NVIDIA AI Accelerator</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Karim M. Abdellatif</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3536">论文</a> | <a href="https://eprint.iacr.org/2026/3536.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 NVIDIA Jetson Nano 芯片，通过激光注入故障诱导深度学习推理阶段的误分类，无需模型权重即可将数字'7'稳定误读为'0'或'2'。</p>
-<p><strong>关键结果:</strong> 将芯片厚度从约 400 µm 减薄至 160 µm 以实现背面激光照射；在 MNIST 数据集上实现 MLP 模型的重复性误分类及超时、DGEMM 参数错误等副作用。</p>
-<p><strong>创新点:</strong> 相对现有侧信道攻击研究：属于新工具类，具体是首次将激光故障注入（LFI）直接应用于 NVIDIA Jetson Nano SoC 并系统表征其电磁泄漏与硅层减薄工艺。</p>
-<p><strong>实际价值:</strong> 需工程化：提出的包含虚拟层混淆的软硬件防御方案可用于加固 AI 加速器以抵御物理故障攻击。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3537] Near-Capacity List Decoding and Mutual Correlated Agreement for Expand-Accumulate-Accumulate Codes</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Kexi Huang, Jiaheng Zhang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Foundations</p>
-</li>
-<li>
-<p><strong>关键词:</strong> List decoding, Mutual correlated agreement, Accumulator codes</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3537">论文</a> | <a href="https://eprint.iacr.org/2026/3537.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对随机扩展 - 累加 - 累加（EAA）码，证明其在平均半径下逼近广义 Singleton 界，并给出仅需与域大小无关的 expander 行度构造。</p>
-<p><strong>关键结果:</strong> 在任意固定有理速率 R 和列表大小 L 下，EAA 码以高概率逼近界 (L/(L+1))(1-R)；所需 expander 行度为 O_R(L^5 ln(eL))；每符号域操作数与块长 N 及域大小 q 无关。</p>
-<p><strong>创新点:</strong> 相对传统仅处理列表大小为 2 或直线上的互相关一致性（MCA）的 EAA 码研究：属于组合优化类，通过双累加器约束零集并联合、利用 expander 行邻域张量失效推导线性关系。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于需要大列表解码半径及高维 MCA 保证的编码系统设计与分析环节。</p>
-<p><strong>研究机会:</strong> 未见：作者未探讨有限域较小时的常数因子优化或具体构造算法复杂度细节。</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3538] A Practical Semi-Free-Start Collision for 40-Step SHA-256</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Jiaying Gong, Yongzhuang Wei, Fengrong Zhang, Hao Cheng</p>
-</li>
-<li>
-<p><strong>分类:</strong> Attacks and cryptanalysis</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3538">论文</a> | <a href="https://eprint.iacr.org/2026/3538.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对 NIST FIPS PUB 180-4 标准的 SHA-256，实现了首个包含前馈机制的 40 步半自由起始碰撞攻击。</p>
-<p><strong>关键结果:</strong> 生成了可验证的公共链值、两个不同的 512 位消息块及其共有的 40 步压缩输出结果。</p>
-<p><strong>创新点:</strong> 相对 Li 等人（EUROCRYPT 2024）在 39 步全输出 SHA-256 上的记录：属于新实现类，将攻击步数推进至 40 步并包含前馈部分。</p>
-<p><strong>实际价值:</strong> 可立即用：为 SHA-256 哈希函数的碰撞抵抗性评估提供了最新的实证数据与基准。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3539] EvolveMul-0: High-Speed Cryptographic Arithmetic across Arm Microarchitectures, An Engineering Report</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Cesare Huang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Implementation</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Cryptographic engineering, ARM, Multiprecision arithmetic</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3539">论文</a> | <a href="https://eprint.iacr.org/2026/3539.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 利用大语言模型重写符号汇编，结合 SLOTHY 寄存器分配与基于核心时序的搜索，为 Arm 微架构提供高速整数与有限域算术实现。</p>
-<p><strong>关键结果:</strong> 在 Cortex-A76 上，256 至 1048576 位整数宽度加速比介于 1.48×至 4.80×；MIKE 密钥交换在六个参数集下加速 1.83–2.28×；替换两条例程节省 SQIsign 验证周期最高 68.35%。</p>
-<p><strong>创新点:</strong> 相对传统手工优化或通用库：属于新实现，具体是利用 LLM 自动化生成并针对 Arm 微架构特性定制的高性能算术代码。</p>
-<p><strong>实际价值:</strong> 可立即用：直接集成到依赖 Arm 处理器的高速密码学协议（如 SQIsign 验证、MIKE 密钥交换）中提升吞吐量。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3540] Comply or Disconnect: Early-Stopping Broadcast for Any Dishonest Majority</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Giovanni Deligios, Ivana Klasovita, Chen-Da Liu-Zhang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>关键词:</strong> Broadcast, Early-Termination, Round Optimality, Dishonest Majority</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3540">论文</a> | <a href="https://eprint.iacr.org/2026/3540.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 针对任意多数作恶场景，提出一种基于状态交换与倍增轮次的确定性广播协议，在仅假设普通 PKI 下实现多项式通信计算。</p>
-<p><strong>关键结果:</strong> 诚实方在 f≥1 时于 8f+2⌈log₂(f+1)⌉ 轮内终止，f=0 时仅需 4 轮；相比传统 O(min{f²,t}) 轮次显著降低延迟。</p>
-<p><strong>创新点:</strong> 相对 Dolev-Strong 等早期协议：属于新工具类，核心创新在于设计让作恶方被迫合规或丧失信任的‘状态交换’机制。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于对终止时间敏感且无法保证诚实多数的分布式系统广播环节。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3541] Efficient Fuzzy PSI and Its Extensions from Secret-shared Fuzzy Matching</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Xinpeng Yang, Meng Hao, Yanxue Jia, Chenkai Weng, Yonggang Wen, Tianwei Zhang</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3541">论文</a> | <a href="https://eprint.iacr.org/2026/3541.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 提出基于秘密共享模糊匹配（ssFMat）的新框架，将候选识别与距离检查解耦，解决现有方案通信成本高及隐私扩展中泄露匹配重数或计数错误的问题。</p>
-<p><strong>关键结果:</strong> 将每候选摊销通信成本从 O(d(κ+λ)logδ) 降低至 O(κ+λ+d logδ)，并通过定制化去重协议消除了模糊 PSI-SP 的重数泄露和模糊 PSI-CA 的超计数问题。</p>
-<p><strong>创新点:</strong> 相对 Yang et al. (CCS'26)：属于组合优化类，通过分离候选识别与距离检查并引入定制去重机制，同时优化了标准模糊 PSI 及其隐私/基数扩展变体。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于需要高效且严格保护发送方隐私的模糊集合交集应用场景，如隐私保护的数据关联分析。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3542] TAU: Fast Secure Transformer Inference Using Only Generic MPC Correlations</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Guy Zyskind</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3542">论文</a> | <a href="https://eprint.iacr.org/2026/3542.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 提出 TAU 框架，利用通用 MPC 相关性构建 IntervalSelect 与 RadixSoftmax 协议，解决明文秘密共享下 Transformer 非线性层的高通信与高延迟瓶颈。</p>
-<p><strong>关键结果:</strong> GeLU 协议通信量较 SHAFT 减少 17.98 倍、速度提升 6.05–6.50 倍（仅需 7 轮而非 19 轮）；RadixSoftmax 在长度 128 下轮数减少 51%、通信量减少 16.43 倍且保持更高精度。</p>
-<p><strong>创新点:</strong> 相对 SHAFT：属于组合优化类，通过复用通用相关性构建区间选择与基数 Softmax 协议，显著降低非线性操作开销。</p>
-<p><strong>实际价值:</strong> 可立即用：直接应用于 GPT-2、BERT 等完整 Transformer 模型的私有输入安全推理环节，大幅降低延迟与通信成本。</p>
-<p><strong>研究机会:</strong> 未见</p>
-</blockquote>
-<hr /></section>
-<section class="paper"><h3>[2026/3544] Reed-Solomon List Size Bounds Beyond the Johnson Radius and Shorter Proofs for Multilinear Polynomial Commitments</h3>
-<ul>
-<li>
-<p><strong>作者:</strong> Yuhao Jia, Chaoping Xing, Chen Yuan, Jielong Zhang, Ruiqi Zhu</p>
-</li>
-<li>
-<p><strong>分类:</strong> Cryptographic protocols</p>
-</li>
-<li>
-<p><strong>链接:</strong> <a href="https://eprint.iacr.org/2026/3544">论文</a> | <a href="https://eprint.iacr.org/2026/3544.pdf">PDF</a></p>
-</li>
-</ul>
-<blockquote>
-<p><strong>核心思想:</strong> 该文针对有限域上 Reed-Solomon 及交织码，在 Johnson 半径之外给出了显式列表解码界限，并据此构建了无需互相关联协议或列表解码算法的透明多项式承诺方案 Sift。</p>
-<p><strong>关键结果:</strong> 在 n=2^24 时，列表解码半径较 Dao-Kominers-Thaler 界限提升 1.17% 至 7.23%；100 比特安全级别下，Sift 提交与开启耗时 78.10 秒，验证耗时 2.60 毫秒，证明大小为 135.90 KiB。</p>
-<p><strong>创新点:</strong> 相对现有 DKT 界限及 WHIR 方案：属于新实现类，具体是结合率缩减技术实现了无需列表解码算法的直线提取知识健全性承诺。</p>
-<p><strong>实际价值:</strong> 可立即用：适用于需要高效透明多项式承诺且禁止互相关联协议的协议环节。</p>
 <p><strong>研究机会:</strong> 未见</p>
 </blockquote>
 <hr /></section>
