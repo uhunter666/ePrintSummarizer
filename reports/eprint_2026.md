@@ -61,13 +61,20 @@
 
 - **分类:** Public-key cryptography
 
+- **关键词:** Isogenies, Quaternion algebras, Ideal-to-isogeny, Gram matrix, SQIsign, Class group actions, Constant-time algorithm
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3657) | [PDF](https://eprint.iacr.org/2026/3657.pdf)
 
 
-> **研究背景:** {"core_idea": "针对理想基类群作用算法中格约化次数波动及链长约束导致的非恒定时间问题，提出基于格拉姆矩阵的 Glapoty 方法求解范数方程。", "key_results": "将理想至同构映射的链长 $e$ 从 $\log_2 p$ 降低至约 $\tfrac{2}{3}\log_2 p$，并通过跨候选重用约化基实现恒定时间执行。", "novelty": "相对 Qlapoti、Qlapoti+、Qlapoty 及 qt-Pegasis：属于新工具类，具体是利用格拉姆矩阵替代传统搜索策略以优化范数方程求解。", "value": "可立即用：适用于同构密码方案中理想至同构翻译
+> **核心思想:** 针对理想基类群作用算法中格约化次数波动及链长约束问题，提出基于 Gram 矩阵的 Glapoty 方法以优化理想到同构的转换。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 将同构链长度从近似 log_2 p 降低至约 2/3 log_2 p，并在各搜索阶段重用约化基以稳定执行时间。
 >
+> **创新点:** 相对 Qlapoti、Qlapoti+、Qlapoty 及 qt-Pegasis：属于组合优化类，通过 Gram 矩阵求解范数方程并复用约化基。
+>
+> **实际价值:** 需工程化，适用于同构密码方案中理想到同构转换环节以消除侧信道漏洞并提升效率。
+>
+> **研究机会:** 未见
 
 ---
 ### [推荐] [2026/3662] Post-Quantum Cryptography: Taxonomy and Terms
@@ -320,13 +327,20 @@
 
 - **分类:** Public-key cryptography
 
+- **关键词:** subgroup Diffie-Hellman, discrete logarithm problem, finite fields, pairing-based cryptography, theta functions
+
 - **链接:** [论文](https://eprint.iacr.org/2026/3652) | [PDF](https://eprint.iacr.org/2026/3652.pdf)
 
 
-> **研究背景:** {"core_idea": "利用有限域乘法子群中的高斯和，在无离散对数及$r-1$整除假设下，以$L_r[1/2]$复杂度直接求解平方DH与CDH问题。", "key_results": "在27条标准化配对友好曲线上，目标群求值优于Cold Special TNFS（覆盖12条）和Pollard's $\rho$（覆盖11条），且将Subgroup-DLP复杂度降至$L_r[1/2] \cdot \mathrm{poly}(\log q)$。", "novelty": "相对传统离散对数求解器：属于新工具类，具体是通过形式$\theta$加倍与Galois配对圆特征实现无条件子指数时间求和
+> **核心思想:** 利用有限域加法律将高斯和转化为平方 Diffie-Hellman 值，进而无条件计算子群离散对数并解决 CDH 问题。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 在无需整除假设下，以仅依赖 r 的次指数时间 L_r[1/2] 求解子群 DLP；针对 27 条标准配对友好曲线，目标群评估在 12 条上优于 Cold Special TNFS，11 条上优于 Pollard's rho。
 >
+> **创新点:** 相对传统离散对数算法：属于新工具类，具体是通过形式 theta 倍增与伽罗瓦配对的圆函数 CRT 字符实现无条件次指数求解。
+>
+> **实际价值:** 需工程化，可直接应用于评估并提升配对密码体制（如 BLS24/48）在目标群上的实际安全强度。
+>
+> **研究机会:** 未见
 
 ---
 ### [2026/3653] $NEXP \not\subseteq TC^0_{nu}$, $NSUBEXP \not\subseteq NC^1_{nu}$
@@ -338,13 +352,15 @@
 - **链接:** [论文](https://eprint.iacr.org/2026/3653) | [PDF](https://eprint.iacr.org/2026/3653.pdf)
 
 
-> **研究背景:** {
-"core_idea": "文章利用确定性算法在 2^(n-√n) 时间内计数非均匀多项式大小对数深度电路的满足赋值，以此证明 NEXP 不包含于非均匀 TC^0 且 NSUBEXP 不包含于非均匀 NC^1。",
-"key_results": "实现了复杂度为 2^(n-⌊√n⌋)·poly(n) 的满足赋值计数算法，确立了 NEXP ⊈ TC^0_nu 及 NSUBEXP ⊈ NC^1_nu 两类非包含关系。",
-"novelty": "相对传统对角化方法：属于新工具类，具体引入了基于数论的“Ranked subset convolution"（排名子集卷积）结合局部检查求和协议来高效
+> **核心思想:** 证明非均匀 NEXP 不包含于非均匀 TC^0，并扩展至 NSUBEXP 不包含于 NC^1，核心手段是设计确定性算法在亚指数时间内计数多项式大小对数深度电路的满足赋值。
 >
-> **主要贡献:** [Summary generation failed - see abstract]
+> **关键结果:** 提出的确定性算法能在 2^(n - floor(sqrt(n))) * poly(n) 时间内完成 n 输入、对数深度、有界扇入电路的满足赋值计数，实现了从 NEXP 到 NSUBEXP 的层级分离。
 >
+> **创新点:** 相对现有非均匀电路复杂度分离结果：属于新工具类，具体是利用“数字在前额”协议将电路输出转化为局部检查乘积之和，结合分级子集卷积递归修正非对角项，实现高效计数。
+>
+> **实际价值:** 需工程化：该确定性计数算法可作为验证器或证明系统组件，用于构建基于电路复杂度的密码学原语或零知识证明方案。
+>
+> **研究机会:** 作者未探讨该计数算法在随机化设置下的扩展性，也未分析其对非均匀 NC^1 中更深层级（如 AC^0）的潜在分离能力。
 
 ---
 ### [2026/3654] Near-Capacity List-Decoding and Polynomial Commitment Schemes via Augmented and Projected Reed-Solomon Codes

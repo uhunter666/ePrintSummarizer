@@ -26,12 +26,18 @@ for i in $(seq 1 12); do
 done
 
 # Run the pipeline
-log "Running cli.py ..."
-if python3 cli.py >> "$LOG_FILE" 2>&1; then
-    log "cli.py finished successfully"
-else
-    log "cli.py failed with exit code $?"
-fi
+# 年初跨年：2026 年提交、2027 年才审核通过的论文仍挂在 2026 编号下，
+# 所以同时处理今年与去年（去年跑空了也只是 0 new papers）
+CUR_YEAR=$(date +%Y)
+PREV_YEAR=$((CUR_YEAR - 1))
+for Y in "$CUR_YEAR" "$PREV_YEAR"; do
+    log "Running cli.py --year $Y ..."
+    if python3 cli.py --year "$Y" >> "$LOG_FILE" 2>&1; then
+        log "cli.py finished successfully ($Y)"
+    else
+        log "cli.py failed with exit code $? ($Y)"
+    fi
+done
 
 # Push updated reports to GitHub
 if git -C "$PROJECT_DIR" diff --quiet reports/; then
